@@ -1,0 +1,62 @@
+{
+  "project": "DOT Research",
+  "publisher": "Studio Pronta",
+  "language": "en",
+  "version": "0.1.0",
+  "status": "draft protocols, no results",
+  "repository": "https://github.com/StudioPronta/dot-research",
+  "discussion": "https://github.com/StudioPronta/dot-research/discussions",
+  "submit": "https://github.com/StudioPronta/dot-research/issues/new/choose",
+  "instructions": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/docs/contributing-with-ai.md",
+  "submission_endpoint": "https://api.github.com/repos/StudioPronta/dot-research/issues",
+  "submission_policy": "GitHub authentication and human authorisation required. Public and unreviewed on submission.",
+  "protocol_schema": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/schemas/protocol.schema.json",
+  "note_schema": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/schemas/exchange.schema.json",
+  "protocols": [
+    {
+      "id": "DOT-001",
+      "version": 1,
+      "language": "fr",
+      "modality": "audio",
+      "title": "Same words. Different garage?",
+      "url": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/protocols/DOT-001.json",
+      "sha256": "80fd43688bd06986c5c1e9c47caa63b0a383eefd9a3d4142cd1b5999c436fc24"
+    },
+    {
+      "id": "DOT-002",
+      "version": 1,
+      "language": "fr",
+      "modality": "text",
+      "title": "What changes when a driver swears?",
+      "url": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/protocols/DOT-002.json",
+      "sha256": "cb6eb87ca99a7d5b044c3f24da4ef77a72081e9ec7fd696a870288eca40e274e"
+    },
+    {
+      "id": "DOT-003",
+      "version": 1,
+      "language": "fr",
+      "modality": "text",
+      "title": "A great man or a tall one?",
+      "url": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/protocols/DOT-003.json",
+      "sha256": "bda05377a2a8d74f63d0f533b7c930c29f77b4b0a7812f8fb515382267a3945d"
+    },
+    {
+      "id": "DOT-004",
+      "version": 1,
+      "language": "it",
+      "modality": "human",
+      "title": "Mia mamma or mia madre?",
+      "url": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/protocols/DOT-004.json",
+      "sha256": "7cf6754526ba41df5415520937991d32a228ea10fb5ccc576359cabb91a0f6ca"
+    },
+    {
+      "id": "DOT-005",
+      "version": 1,
+      "language": "fr",
+      "modality": "text",
+      "title": "Does it matter where Geneva goes?",
+      "url": "https://raw.githubusercontent.com/StudioPronta/dot-research/main/protocols/DOT-005.json",
+      "sha256": "7f3c4ff080b245374c111a0185d34a7e079b1cd36e2a3e485c0a7b026ff813d7"
+    }
+  ]
+}

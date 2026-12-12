@@ -1,6 +1,6 @@
 # How to contribute
 
-Start with a [question or objection](../../issues/new?template=question.md) or a [replication plan](../../issues/new?template=replication.md). State which result would change your mind. You can write in plain English. Preserve the wording under study and explain its meaning in context.
+Start with a [question or objection](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml) or a [replication plan](https://github.com/StudioPronta/dot-research/issues/new?template=replication.yml). State which result would change your mind. A short English summary helps international readers. Contributions in other languages are welcome. Preserve the wording under study and explain its meaning in context.
 
 If you prefer JSON, propose a file through a pull request. A new protocol belongs in protocols with a fresh DOT identifier. A note belongs in exchanges with a unique NOTE identifier and a target protocol and version. File names match their IDs with a .json extension. A reply uses reply_to to identify the earlier note. See the [protocol](schemas/protocol.schema.json) and [exchange](schemas/exchange.schema.json) formats. A schema checks structure. Reviewers assess the argument.
 

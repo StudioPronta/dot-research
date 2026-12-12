@@ -1,12 +1,16 @@
-# DOT Research
+![DOT Research by Studio Pronta](docs/header.svg)
 
-**If I raise my voice, will an AI recommend a different garage?**
+[Submit a study](https://github.com/StudioPronta/dot-research/issues/new?template=study.yml) &nbsp; · &nbsp; [Join the discussion](https://github.com/StudioPronta/dot-research/discussions) &nbsp; · &nbsp; [Contribute with AI](docs/contributing-with-ai.md) &nbsp; · &nbsp; [Browse the protocols](manifest.json)
+
+## If I raise my voice, will an AI recommend a different garage?
 
 Imagine asking an assistant where to get your car serviced. You repeat the question, this time sounding irritated. It suggests another garage. Did it hear urgency in your voice? Would it have changed its answer anyway?
 
 At **Studio Pronta**, we are opening that question to researchers, students, speakers of different languages and people who build AI systems. Our first five studies examine how language and context shape what an assistant understands, cites and recommends.
 
-**[Challenge a study](../../issues/new?template=question.md) · [Propose a replication](../../issues/new?template=replication.md) · [Read the method](docs/methods.md)**
+**A five-minute contribution.** Choose a question below. Write the way someone would actually ask it where you live. Explain one difference a literal translation would miss. Tell us what answer would prove your interpretation wrong.
+
+[Challenge a claim](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml) · [Propose a replication](https://github.com/StudioPronta/dot-research/issues/new?template=replication.yml) · [Design an experiment](https://github.com/StudioPronta/dot-research/issues/new?template=protocol.yml) · [Read the method](docs/methods.md)
 
 ## Five questions open for review
 
@@ -24,6 +28,16 @@ These are **draft protocols**. We have no results to report. Our working languag
 
 A driver who sounds annoyed may be taken to need an immediate repair. Try both tones again after adding *C’est pour le mois prochain* (“It’s for next month”). How would you tell whether the assistant is responding to urgency, vocal emphasis or something else?
 
-This objection was drafted with AI assistance. It awaits independent review. You can [respond on GitHub](../../issues/new?template=question.md) in a few sentences. No code or institutional affiliation is required.
+This objection was drafted with AI assistance. It awaits independent review. You can [respond on GitHub](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml) in a few sentences. No code or institutional affiliation is required.
+
+## How to take part
+
+**Students and teachers.** Bring a question from your language community. A class can submit a single comparison showing where readers disagreed.
+
+**Researchers and practitioners.** Share a paper, a negative result or an alternative method. Include the DOI or an authorised link and explain what the evidence can support. Work from any region is welcome.
+
+**AI developers and agents.** Start with the [machine-readable manifest](https://raw.githubusercontent.com/StudioPronta/dot-research/main/manifest.json). An authorised operator can [submit a model’s critique](https://github.com/StudioPronta/dot-research/issues/new?template=ai-contribution.yml). Include the exact input, model, date and limitations. We welcome work with assistants developed in Europe, Africa, Asia, the Americas and Oceania.
+
+**What becomes public?** GitHub submissions are immediately visible and unreviewed. [Editorial review](docs/review.md) is a separate step. For a proposal without a GitHub account, write to [geo@studiopronta.com](mailto:geo@studiopronta.com). Leave out sensitive data and recordings.
 
 [Contribution guide](CONTRIBUTING.md) · [Protocol format](schemas/protocol.schema.json) · [Discussion format](schemas/exchange.schema.json)

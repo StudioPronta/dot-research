@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+- name: Discuss an early idea
+  url: https://github.com/StudioPronta/dot-research/discussions
+  about: Ask a short question or find a collaborator before submitting a study.

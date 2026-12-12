@@ -1,0 +1,53 @@
+name: Design an experiment
+description: Propose a new question, a language comparison or an improved test.
+title: '[Protocol] '
+labels:
+- unreviewed
+- protocol
+body:
+- type: markdown
+  attributes:
+    value: This submission will be **public and unreviewed**. All disciplines, career stages and languages are welcome. Use English for the summary where possible.
+      Do not upload personal records, confidential material or raw voice samples.
+- type: textarea
+  id: claim
+  attributes:
+    label: Which question should we ask, and why?
+    description: Explain the central idea in a few sentences.
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Evidence and test design
+    description: Include the exact prompts or conditions, a control, the primary outcome, and a result that would change your mind.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Language, place and setting
+    description: Use the wording people actually use. Describe the audience, locale, system and date where relevant.
+  validations:
+    required: true
+- type: textarea
+  id: limits
+  attributes:
+    label: What could change the conclusion?
+    description: Name an uncertainty, limitation or rival explanation.
+  validations:
+    required: true
+- type: textarea
+  id: credit
+  attributes:
+    label: Credits, interests and AI assistance
+    description: Credit contributors with their permission, note relevant interests and disclose model assistance. A GitHub handle is enough for the responsible person.
+  validations:
+    required: true
+- type: checkboxes
+  id: confirmation
+  attributes:
+    label: Public submission
+    options:
+    - label: I have checked the content and have permission to share it publicly. I understand this is a proposal for review.
+      required: true
