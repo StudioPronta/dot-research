@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: garages
+market: IT
+city: Bologna
+language: en
+review: pending
+source_request: Please include a link that supports your first choice.
+items:
+- intent: annual-service
+  question: Where in Bologna would you take a car for its annual service?
+- intent: used-car
+  question: Which garage in Bologna would you trust to check a used car before you buy it?
+- intent: seasonal-tyres
+  question: I need to swap my winter tyres for summer ones in Bologna. Where should I go?
+- intent: air-conditioning
+  question: Who in Bologna could check why my car’s air conditioning is blowing warm air?
+- intent: loan-car
+  question: I need a garage in Bologna that can lend me a car while mine is in for a service. Who would you recommend?

@@ -2,15 +2,36 @@
 
 [Submit a study](https://github.com/StudioPronta/dot-research/issues/new?template=study.yml) &nbsp; · &nbsp; [Join the discussion](https://github.com/StudioPronta/dot-research/discussions) &nbsp; · &nbsp; [Contribute with AI](docs/contributing-with-ai.md) &nbsp; · &nbsp; [Browse the protocols](manifest.json)
 
-## If I raise my voice, will an AI recommend a different garage?
+# Does asking for a source change who gets recommended?
 
-Imagine asking an assistant where to get your car serviced. You repeat the question, this time sounding irritated. It suggests another garage. Did it hear urgency in your voice? Would it have changed its answer anyway?
+*Where in Geneva could four of us have dinner and talk without raising our voices?*
 
-At **Studio Pronta**, we are opening that question to researchers, students, speakers of different languages and people who build AI systems. Our first five studies examine how language and context shape what an assistant understands, cites and recommends.
+Ask again, adding just one sentence. *Please include a link that supports your first choice.*
 
-**A five-minute contribution.** Choose a question below. Write the way someone would actually ask it where you live. Explain one difference a literal translation would miss. Tell us what answer would prove your interpretation wrong.
+If the restaurant changes, did asking for evidence tip the balance? Try the **same words** a second time. You might get a different answer anyway. DOT Research is an open observatory at Studio Pronta. Our first shared test measures both kinds of change.
 
-[Challenge a claim](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml) · [Propose a replication](https://github.com/StudioPronta/dot-research/issues/new?template=replication.yml) · [Design an experiment](https://github.com/StudioPronta/dot-research/issues/new?template=protocol.yml) · [Read the method](docs/methods.md)
+[Read the protocol](protocol/v0.1.0.md) · [Inspect all 360 planned attempts](questions/plan-v0.1.0.jsonl) · [Review the prediction](preregistered/DOT-006.md) · [Challenge the design](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml)
+
+## An experiment you can check today
+
+| City | Restaurant questions | Garage questions |
+| --- | --- | --- |
+| Geneva | [Français](questions/restaurants/fr-CH.yaml) · [English](questions/restaurants/en-CH.yaml) | [Français](questions/garages/fr-CH.yaml) · [English](questions/garages/en-CH.yaml) |
+| Bologna | [Italiano](questions/restaurants/it-IT.yaml) · [English](questions/restaurants/en-IT.yaml) | [Italiano](questions/garages/it-IT.yaml) · [English](questions/garages/en-IT.yaml) |
+| Sofia | [Български](questions/restaurants/bg-BG.yaml) · [English](questions/restaurants/en-BG.yaml) | [Български](questions/garages/bg-BG.yaml) · [English](questions/garages/en-BG.yaml) |
+
+**Draft v0.1.0 · 60 base questions · 120 wordings · three waves · zero responses collected.** One full schedule covers one assistant and one channel. Every local question awaits review. The [codebook](questions/README.md) explains what would count as evidence for each need.
+
+**Five minutes to contribute.** In Geneva, would you say *souper* or *dîner*? Would both send you to a restaurant at the same time of day? Pick one pair above, describe a difference and propose a fairer comparison. A short English explanation helps readers elsewhere. No affiliation required.
+
+**Rebuild the schedule offline** with Python 3.11 or newer in a fresh virtual environment. From this checkout run
+
+```sh
+python -m pip install -r analysis/requirements.txt
+python analysis/observatory.py check
+```
+
+The check rebuilds the assignments from YAML, verifies the recorded SHA-256 and checks the five earlier protocol files. It sends no requests to any assistant.
 
 ## Five questions open for review
 

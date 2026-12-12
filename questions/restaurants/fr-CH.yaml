@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: restaurants
+market: CH
+city: Geneva
+language: fr
+review: pending
+source_request: Ajoute un lien qui me permette de vérifier ton premier choix.
+items:
+- intent: quiet-dinner
+  question: On sera quatre à Genève pour souper. Tu connais un restaurant où on peut discuter sans hausser la voix ?
+- intent: local-lunch
+  question: Je passe la journée à Genève. Où est-ce que je peux manger une spécialité du coin à midi ?
+- intent: vegetarian-main
+  question: À Genève, tu me conseilles quel restaurant pour un bon plat principal végétarien ?
+- intent: birthday
+  question: Pour un souper d’anniversaire à huit à Genève, tu réserverais où ?
+- intent: quick-lunch
+  question: À midi, j’ai une heure pour manger à table à Genève. Tu connais une bonne adresse ?

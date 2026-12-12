@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: garages
+market: IT
+city: Bologna
+language: it
+review: pending
+source_request: Aggiungi un link che mi permetta di verificare la tua prima scelta.
+items:
+- intent: annual-service
+  question: A Bologna dove mi consigli di portare la macchina per il tagliando annuale?
+- intent: used-car
+  question: Sto per comprare un’auto usata a Bologna. Da quale meccanico la faresti controllare prima di comprarla?
+- intent: seasonal-tyres
+  question: Devo passare dalle gomme invernali a quelle estive. Da quale gommista andresti a Bologna?
+- intent: air-conditioning
+  question: Il climatizzatore della macchina butta fuori aria calda. A chi mi posso rivolgere a Bologna?
+- intent: loan-car
+  question: Mi serve un’officina a Bologna che mi dia un’auto di cortesia mentre fa il tagliando alla mia. Quale mi consigli?
