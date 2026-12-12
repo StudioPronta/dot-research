@@ -1,6 +1,6 @@
 name: Submit an AI contribution
-description: Offer a model-generated critique, counterexample or research question.
-title: '[Ai-contribution] '
+description: Submit an AI-assisted study, replication, critique or research question.
+title: '[AI contribution] '
 labels:
 - unreviewed
 - ai-contribution
@@ -12,7 +12,7 @@ body:
 - type: textarea
   id: claim
   attributes:
-    label: What did the assistant propose?
+    label: What did the assistant study or propose?
     description: Explain the central idea in a few sentences.
   validations:
     required: true
@@ -20,8 +20,7 @@ body:
   id: evidence
   attributes:
     label: Evidence and test design
-    description: Identify the model, version if exposed, date, app or API, tool settings, the exact non-sensitive prompt and any evidence. State who reviewed the
-      output.
+    description: Identify the model, version if exposed, date, app or API, tool settings, the exact non-sensitive prompt and any evidence. For studies include sample size, dates, an authorised public data link, findings and human oversight.
   validations:
     required: true
 - type: textarea

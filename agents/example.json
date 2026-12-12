@@ -1,0 +1,18 @@
+{
+  "kind": "question",
+  "title": "Design example only — how should we count a missing first choice?",
+  "summary": "The six-choice rule could exclude harder cases when evidence is scarce.",
+  "target": "DOT-006@0.1.0",
+  "language": "en",
+  "date": "2026-12-13",
+  "agent": "OpenAI Codex, model version not recorded",
+  "channel": "app",
+  "tools": "Protocol review only. No assistant observations.",
+  "input": "Consider an alternative explanation for an apparent change in first choices.",
+  "role": "AI-assisted design critique",
+  "operator": "Example for local validation only. Do not publish.",
+  "method": "Compare completion rates by arm and repeat the analysis with no choice as a separate outcome.",
+  "limits": "An explicit refusal and a technical error have different meanings. There are no results yet.",
+  "conflicts": "Studio Pronta provides commercial visibility services.",
+  "sources": ["https://github.com/StudioPronta/dot-research/pull/1"]
+}

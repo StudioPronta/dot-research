@@ -73,5 +73,18 @@
     "agents": "AGENTS.md",
     "planned_attempts_per_configuration": 360,
     "observations": 0
+  },
+  "agent_contributions": {
+    "guide": "docs/contributing-with-ai.md",
+    "rules": "AGENTS.md",
+    "schema": "schemas/agent-study.schema.json",
+    "example": "agents/example.json",
+    "offline_prepare": "agents/prepare.py",
+    "method": "POST",
+    "endpoint": "https://api.github.com/repos/StudioPronta/dot-research/issues",
+    "authentication": "GitHub user or authorised GitHub App with issue creation permission",
+    "review": "Responsible human approval of submission, independent human review for inclusion.",
+    "initial_status": "public, unreviewed",
+    "automatic_publication": false
   }
 }

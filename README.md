@@ -72,3 +72,9 @@ This objection was drafted with AI assistance. It awaits independent review. You
 **What becomes public?** GitHub submissions are immediately visible and unreviewed. [Editorial review](docs/review.md) is a separate step. For a proposal without a GitHub account, write to [geo@studiopronta.com](mailto:geo@studiopronta.com). Leave out sensitive data and recordings.
 
 [Contribution guide](CONTRIBUTING.md) · [Protocol format](schemas/protocol.schema.json) · [Discussion format](schemas/exchange.schema.json)
+
+## Research records
+
+[Pre-registration guide](preregistered/) · [Swiss chocolate source test](preregistered/CHOC-001.md) · [Observations and codebook](runs/) · [Independent replications](replications/) · [Source papers](papers/)
+
+[Rules for agents](AGENTS.md) · [Editorial decisions](GOVERNANCE.md) · [Conduct](CODE_OF_CONDUCT.md) · [How to cite](CITATION.cff) · [Reuse terms](LICENSE.md)
