@@ -41,6 +41,8 @@ python -m pip install -r analysis/requirements.txt
 python analysis/observatory.py check
 ```
 
+[Open the reproducible notebook](analysis/replay.ipynb) to check a published figure and count the assignments. Run `python -m unittest discover -s tests` for the offline tests.
+
 The check rebuilds the assignments from YAML, verifies the recorded SHA-256 and checks the five earlier protocol files. It sends no requests to any assistant.
 
 ## Five questions open for review

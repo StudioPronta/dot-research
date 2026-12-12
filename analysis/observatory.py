@@ -100,7 +100,7 @@ def validate(rows, plan):
             parts = urlsplit(url)
             require(parts.hostname and not (parts.username or parts.password)
                     and not parts.query and not parts.fragment, "Check public URL")
-        require(not re.search(r"[\w.+-]+@[\w.-]+\.\w+|\b(?:sk-|ghp_)\w{10,}",
+        require(not re.search(r"[\w.+-]+@[\w.-]+\.[a-zA-Z]{2,}|\b(?:sk-|ghp_)\w{10,}",
                               json.dumps(r, ensure_ascii=False)), "Review possible identifiers")
     return rows
 
@@ -135,7 +135,14 @@ def summarise(rows, plan):
             result.update(within=within, across=across, excess=across - within)
         report.append(result)
     values = [r["excess"] for r in report if "excess" in r]
+    sensitivity = {}
+    for intent in sorted({p["case"].split(".")[-1] for p in plan}):
+        rest = [r["excess"] for r in report
+                if "excess" in r and r["case"].split(".")[-1] != intent]
+        sensitivity[intent] = mean(rest) if rest else None
     return dict(complete_cases=len(values), total_cases=len(report),
+                observed_range=[min(values), max(values)] if values else None,
+                omit_one_intent=sensitivity,
                 mean_excess=mean(values) if values else None, cases=report)
 
 
