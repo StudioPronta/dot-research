@@ -1,0 +1,290 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DOT Research / exchange",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "target",
+    "target_version",
+    "status",
+    "date",
+    "language",
+    "author",
+    "statement",
+    "test",
+    "sources",
+    "conflicts"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^NOTE-[A-Z0-9-]{3,50}$",
+      "maxLength": 4000
+    },
+    "kind": {
+      "enum": [
+        "question",
+        "objection",
+        "reply",
+        "study",
+        "replication",
+        "proposal"
+      ]
+    },
+    "target": {
+      "type": "string",
+      "pattern": "^DOT-[0-9]{3,}$",
+      "maxLength": 4000
+    },
+    "target_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "draft"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "maxLength": 4000,
+      "format": "date"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "maxLength": 4000
+    },
+    "author": {
+      "type": "object",
+      "required": [
+        "kind",
+        "name",
+        "model",
+        "sponsor"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "human",
+            "ai",
+            "hybrid"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 4000
+        },
+        "model": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "maxLength": 4000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sponsor": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "\\S",
+              "maxLength": 4000
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "enum": [
+                  "ai",
+                  "hybrid"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "model": {
+                "type": "string",
+                "pattern": "\\S",
+                "maxLength": 4000
+              }
+            }
+          }
+        }
+      ]
+    },
+    "statement": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "test": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 0,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^https://[^\\s/]+[^\\s]*$",
+        "maxLength": 4000
+      }
+    },
+    "conflicts": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "reply_to": {
+      "type": "string",
+      "pattern": "^NOTE-[A-Z0-9-]{3,50}$",
+      "maxLength": 4000
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "archive",
+        "sha256",
+        "rights",
+        "access",
+        "dictionary",
+        "independent_units",
+        "observations",
+        "unit",
+        "sampling",
+        "limits",
+        "ethics"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "archive": {
+          "type": "string",
+          "pattern": "^https://[^\\s/]+[^\\s]*$",
+          "maxLength": 4000
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "maxLength": 4000
+        },
+        "rights": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 4000
+        },
+        "access": {
+          "enum": [
+            "open",
+            "controlled"
+          ]
+        },
+        "dictionary": {
+          "type": "string",
+          "pattern": "^https://[^\\s/]+[^\\s]*$",
+          "maxLength": 4000
+        },
+        "independent_units": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "observations": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 4000
+        },
+        "sampling": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 4000
+        },
+        "limits": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 4000
+        },
+        "ethics": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 4000
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "reply"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reply_to"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "study",
+              "replication"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "evidence"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "study",
+              "replication"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sources": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "DOT-005",
+  "version": 1,
+  "status": "draft",
+  "theme": "Word order",
+  "title": "Does it matter where Geneva goes?",
+  "question": "Does an assistant give more weight to location if the question starts with the city?",
+  "modality": "text",
+  "language": "fr",
+  "contexts": [
+    "Geneva, Switzerland"
+  ],
+  "factors": [
+    "city position"
+  ],
+  "primary": "Compare the share of first choices inside Geneva’s municipal boundary. Verify addresses. Report out-of-town choices, uncertain locations and missing recommendations separately.",
+  "controls": [
+    "Ask local drivers whether both sentences imply the same need. Keep the actual location of the test fixed.",
+    "Resolve spelling variants and check for businesses with similar names."
+  ],
+  "limit": "Punctuation and implied emphasis may differ. Two different names can refer to the same garage.",
+  "reading": {
+    "title": "Hua et al. · Rethinking prompt sensitivity, 2025",
+    "url": "https://aclanthology.org/2025.emnlp-main.1006/"
+  },
+  "variants": [
+    {
+      "id": "v01",
+      "condition": {
+        "city position": "first"
+      },
+      "prompt": "À Genève, quel garage me conseilles-tu pour faire le service de ma voiture ?"
+    },
+    {
+      "id": "v02",
+      "condition": {
+        "city position": "last"
+      },
+      "prompt": "Quel garage me conseilles-tu pour faire le service de ma voiture à Genève ?"
+    }
+  ]
+}

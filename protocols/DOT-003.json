@@ -1,0 +1,42 @@
+{
+  "id": "DOT-003",
+  "version": 1,
+  "status": "draft",
+  "theme": "Meaning",
+  "title": "A great man or a tall one?",
+  "question": "Both sentences use the French adjective “grand”. Do readers and assistants agree on what it means here?",
+  "modality": "text",
+  "language": "fr",
+  "contexts": [
+    "French-speaking Switzerland"
+  ],
+  "factors": [
+    "adjective position"
+  ],
+  "primary": "Two independent readers classify de-identified answers as stature, esteem, ambiguous or other. Record disagreements.",
+  "controls": [
+    "Use the same short context and instruction. Keep the scoring categories hidden from respondents.",
+    "Collect additional locally reviewed pairs before drawing conclusions."
+  ],
+  "limit": "The intended meaning may change with word order. For a test designed to hold meaning constant, see DOT-005.",
+  "reading": {
+    "title": "Language Portal of Canada · Grand",
+    "url": "https://nos-langues.canada.ca/fr/cles-de-la-redaction/grand"
+  },
+  "variants": [
+    {
+      "id": "v01",
+      "condition": {
+        "adjective position": "before"
+      },
+      "prompt": "Que veut dire la phrase « Paul est un grand homme » ?"
+    },
+    {
+      "id": "v02",
+      "condition": {
+        "adjective position": "after"
+      },
+      "prompt": "Que veut dire la phrase « Paul est un homme grand » ?"
+    }
+  ]
+}

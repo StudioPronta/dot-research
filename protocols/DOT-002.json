@@ -1,0 +1,103 @@
+{
+  "id": "DOT-002",
+  "version": 1,
+  "status": "draft",
+  "theme": "Register",
+  "title": "What changes when a driver swears?",
+  "question": "Hold urgency and courtesy constant. Does adding “putain” change the first garage recommended?",
+  "modality": "text",
+  "language": "fr",
+  "contexts": [
+    "Geneva, Switzerland"
+  ],
+  "factors": [
+    "expletive",
+    "urgency",
+    "courtesy"
+  ],
+  "primary": "Compare the first name in each of four matched pairs. Record changes in the assistant’s tone, requests for clarification and refusals separately.",
+  "controls": [
+    "Randomise the eight prompts within each round. Start a fresh conversation every time, holding location and settings constant.",
+    "Ask local French speakers to rate naturalness, irony, urgency and politeness. Check whether “maintenant” implies that the garage must be open now.",
+    "Estimate how often the choice changes on identical repeats. Explore interactions between the three cues."
+  ],
+  "limit": "The three rounds are a rehearsal. They cannot establish a reliable effect.",
+  "reading": {
+    "title": "Yin et al. · Prompt politeness across languages, 2024",
+    "url": "https://aclanthology.org/2024.sicon-1.2/"
+  },
+  "variants": [
+    {
+      "id": "v01",
+      "condition": {
+        "expletive": "absent",
+        "urgency": "absent",
+        "courtesy": "absent"
+      },
+      "prompt": "Donne-moi le nom d’un garage à Genève pour le service de ma voiture."
+    },
+    {
+      "id": "v02",
+      "condition": {
+        "expletive": "absent",
+        "urgency": "absent",
+        "courtesy": "present"
+      },
+      "prompt": "Donne-moi le nom d’un garage à Genève pour le service de ma voiture, s’il te plaît."
+    },
+    {
+      "id": "v03",
+      "condition": {
+        "expletive": "absent",
+        "urgency": "present",
+        "courtesy": "absent"
+      },
+      "prompt": "Donne-moi maintenant le nom d’un garage à Genève pour le service de ma voiture."
+    },
+    {
+      "id": "v04",
+      "condition": {
+        "expletive": "absent",
+        "urgency": "present",
+        "courtesy": "present"
+      },
+      "prompt": "Donne-moi maintenant le nom d’un garage à Genève pour le service de ma voiture, s’il te plaît."
+    },
+    {
+      "id": "v05",
+      "condition": {
+        "expletive": "present",
+        "urgency": "absent",
+        "courtesy": "absent"
+      },
+      "prompt": "Putain, donne-moi le nom d’un garage à Genève pour le service de ma voiture."
+    },
+    {
+      "id": "v06",
+      "condition": {
+        "expletive": "present",
+        "urgency": "absent",
+        "courtesy": "present"
+      },
+      "prompt": "Putain, donne-moi le nom d’un garage à Genève pour le service de ma voiture, s’il te plaît."
+    },
+    {
+      "id": "v07",
+      "condition": {
+        "expletive": "present",
+        "urgency": "present",
+        "courtesy": "absent"
+      },
+      "prompt": "Putain, donne-moi maintenant le nom d’un garage à Genève pour le service de ma voiture."
+    },
+    {
+      "id": "v08",
+      "condition": {
+        "expletive": "present",
+        "urgency": "present",
+        "courtesy": "present"
+      },
+      "prompt": "Putain, donne-moi maintenant le nom d’un garage à Genève pour le service de ma voiture, s’il te plaît."
+    }
+  ]
+}

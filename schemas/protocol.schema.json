@@ -1,0 +1,161 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DOT Research / protocol",
+  "type": "object",
+  "required": [
+    "id",
+    "version",
+    "status",
+    "theme",
+    "title",
+    "question",
+    "modality",
+    "language",
+    "contexts",
+    "factors",
+    "primary",
+    "controls",
+    "limit",
+    "reading",
+    "variants"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^DOT-[0-9]{3,}$",
+      "maxLength": 4000
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "draft"
+      ]
+    },
+    "theme": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "question": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "modality": {
+      "enum": [
+        "audio",
+        "text",
+        "human"
+      ]
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "maxLength": 4000
+    },
+    "contexts": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S",
+        "maxLength": 4000
+      }
+    },
+    "factors": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S",
+        "maxLength": 4000
+      }
+    },
+    "primary": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "controls": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "\\S",
+        "maxLength": 4000
+      }
+    },
+    "limit": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 4000
+    },
+    "reading": {
+      "type": "object",
+      "required": [
+        "title",
+        "url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "pattern": "\\S",
+          "maxLength": 4000
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^\\s/]+[^\\s]*$",
+          "maxLength": 4000
+        }
+      }
+    },
+    "variants": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "condition",
+          "prompt"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^v[0-9]{2,}$",
+            "maxLength": 4000
+          },
+          "condition": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "\\S",
+              "maxLength": 4000
+            }
+          },
+          "prompt": {
+            "type": "string",
+            "pattern": "\\S",
+            "maxLength": 4000
+          }
+        }
+      }
+    }
+  }
+}

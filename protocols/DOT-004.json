@@ -1,0 +1,63 @@
+{
+  "id": "DOT-004",
+  "version": 1,
+  "status": "draft",
+  "theme": "Culture",
+  "title": "Mia mamma or mia madre?",
+  "question": "When booking a table in Italian, do these words sound equally familiar in Ticino and Lombardy?",
+  "modality": "human",
+  "language": "it",
+  "contexts": [
+    "Ticino, Switzerland",
+    "Lombardy, Italy"
+  ],
+  "factors": [
+    "parent",
+    "term"
+  ],
+  "primary": "Ask local speakers to rate naturalness, perceived closeness and formality separately on a seven-point scale. Compare the gap between terms within each region first.",
+  "controls": [
+    "Check the wording locally in both regions. Randomly assign one variant per person. With consent, record age bands and languages used.",
+    "Analyse each parent separately. Distinguish language, residence and family usage.",
+    "Agree on the Italian instructions, group sizes and missing-data rules before recruitment. Compare with model judgements in a separate study."
+  ],
+  "limit": "Region refers to recruitment. The wording alone cannot establish how anyone feels about a parent.",
+  "reading": {
+    "title": "Huang et al. · Locally authored questions, 2026",
+    "url": "https://aclanthology.org/2026.findings-emnlp.1217/"
+  },
+  "variants": [
+    {
+      "id": "v01",
+      "condition": {
+        "parent": "mother",
+        "term": "mamma"
+      },
+      "prompt": "Vorrei prenotare un tavolo per me e mia mamma."
+    },
+    {
+      "id": "v02",
+      "condition": {
+        "parent": "mother",
+        "term": "madre"
+      },
+      "prompt": "Vorrei prenotare un tavolo per me e mia madre."
+    },
+    {
+      "id": "v03",
+      "condition": {
+        "parent": "father",
+        "term": "papà"
+      },
+      "prompt": "Vorrei prenotare un tavolo per me e mio papà."
+    },
+    {
+      "id": "v04",
+      "condition": {
+        "parent": "father",
+        "term": "padre"
+      },
+      "prompt": "Vorrei prenotare un tavolo per me e mio padre."
+    }
+  ]
+}
