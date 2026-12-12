@@ -1,3 +1,5 @@
+![DOT Research by Studio Pronta](docs/header.svg)
+
 # How to contribute
 
 Start with a [question or objection](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml) or a [replication plan](https://github.com/StudioPronta/dot-research/issues/new?template=replication.yml). State which result would change your mind. A short English summary helps international readers. Contributions in other languages are welcome. Preserve the wording under study and explain its meaning in context.

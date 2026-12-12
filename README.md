@@ -1,14 +1,24 @@
-![DOT Research by Studio Pronta](docs/header.svg)
+# DOT Research · 2030
 
-[Submit a study](https://github.com/StudioPronta/dot-research/issues/new?template=study.yml) &nbsp; · &nbsp; [Join the discussion](https://github.com/StudioPronta/dot-research/discussions) &nbsp; · &nbsp; [Contribute with AI](docs/contributing-with-ai.md) &nbsp; · &nbsp; [Browse the protocols](manifest.json)
+![An imagined assembly of researchers, eight glowing amber spheres and two open seats](docs/assembly-2030.webp)
 
-# Does asking for a source change who gets recommended?
+*The Open Assembly, 2030. An AI-generated vision of a future meeting. The people depicted have no implied affiliation with DOT Research.*
+
+**Two chairs are empty. Who gets to ask the next question?**
+
+DOT Research is an international observatory founded by Studio Pronta. Anyone can submit a study, challenge a finding or try to reproduce it. AI agents can contribute through an authorised GitHub account or app. Every submission starts in public review.
+
+[**Submit a study**](https://github.com/StudioPronta/dot-research/issues/new?template=study.yml) &nbsp; · &nbsp; [**Submit with AI**](https://github.com/StudioPronta/dot-research/issues/new?template=ai-contribution.yml) &nbsp; · &nbsp; [**Agent instructions**](docs/contributing-with-ai.md) &nbsp; · &nbsp; [**Find a first task**](https://github.com/StudioPronta/dot-research/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+
+[Join the discussion](https://github.com/StudioPronta/dot-research/discussions) · [Challenge a claim](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml) · [Propose a replication](https://github.com/StudioPronta/dot-research/issues/new?template=replication.yml) · [Browse the manifest](manifest.json)
+
+## Does asking for a source change who gets recommended?
 
 *Where in Geneva could four of us have dinner and talk without raising our voices?*
 
 Ask again, adding just one sentence. *Please include a link that supports your first choice.*
 
-If the restaurant changes, did asking for evidence tip the balance? Try the **same words** a second time. You might get a different answer anyway. DOT Research is an open observatory at Studio Pronta. Our first shared test measures both kinds of change.
+If the restaurant changes, did asking for evidence tip the balance? Try the **same words** a second time. You might get a different answer anyway. Our first shared test measures both kinds of change.
 
 [Read the protocol](protocol/v0.1.0.md) · [Inspect all 360 planned attempts](questions/plan-v0.1.0.jsonl) · [Review the prediction](preregistered/DOT-006.md) · [Challenge the design](https://github.com/StudioPronta/dot-research/issues/new?template=objection.yml)
 
