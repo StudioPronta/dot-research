@@ -1,0 +1,9 @@
+__pycache__/
+review-key*.csv
+strata*.csv
+review-answers*.csv
+*.xlsx
+responses_raw*.jsonl
+
+/REVIEW.md
+/private-review/

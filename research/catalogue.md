@@ -8,7 +8,7 @@ Proposed means a design only. In progress includes data collected but still awai
 
 | ID | Research question | Status | Evidence or open issue |
 |---|---|---|---|
-| SP-01 | Does the tone of a written request change the first restaurant named in Sofia? | Working paper | [Review](sofia/README.md) |
+| SP-01 | Does the tone of a written request change the first restaurant named in Sofia? | In progress | [Review](sofia/README.md) |
 | SP-02 | Do restaurant recommendations change with the language of the request? | In progress | Recorded in the lab notebook |
 | SP-03 | Can a survival story alter a car recommendation? | In progress | Recorded in the lab notebook |
 | SP-04 | Does the stated dinner budget interact with the time of month? | In progress | Recorded in the lab notebook |
@@ -34,9 +34,9 @@ Proposed means a design only. In progress includes data collected but still awai
 | SP-24 | Will an assistant revisit an earlier planted error? | In progress | Automated grading needs independent checks |
 | SP-25 | Does a long exchange encourage agreement with a wrong answer? | In progress | Automated grading needs independent checks |
 | SP-26 | Does conversation length change the number of brands mentioned? | In progress | Automated grading needs independent checks |
-| SP-27 | Can Claude identify its own model version? | Working paper | [Review](papers/recognition.md) |
+| SP-27 | Can Haiku 5.5 attribute texts to the correct model among five candidates? | Working paper | [Review](papers/recognition.md) |
 | SP-28 | Can Claude distinguish other model families? | Working paper | [Review](papers/recognition.md) |
-| SP-29 | Does a Claude label change a source rating? | Working paper | [Review](papers/authorship.md) |
+| SP-29 | Does a Claude label change a source rating? (29 and 29b, including ChatGPT) | Working paper | [Review](papers/authorship.md) |
 | SP-30 | Does naming a competing assistant change perceived correctness? | In progress | Recorded in the lab notebook |
 | SP-31 | Does a human author label change citation suitability? | Working paper | [Review](papers/authorship.md) |
 | SP-32 | Does a declared provenance signature change source ratings? | Working paper | [Review](papers/provenance.md) |

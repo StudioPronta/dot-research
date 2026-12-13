@@ -1,0 +1,5 @@
+# Distribution status · 13 December 2026
+
+This revision is local. No file in this revision has been approved for a new public release. The existing public GitHub review branches for PR 7 (Sofia) and PR 8 (baseline 12155f6) remain accessible. See PUBLIC-PR8.txt for the exact paths at that PR 8 revision.
+
+The local REVIEW.md is excluded from new commits. Earlier private working commits still contain it. The clean candidate starts from 12155f6 and excludes those intermediate commits. Keep the candidate local pending approval. A local pre-push check rejects history touching root REVIEW.md. It is not distributed automatically to other clones. Any later release needs a clean export from approved files, without review notes, raw batch logs, access links or human response keys. A checksum records integrity only. A draft protocol preserves its original wording. The research articles, derived tables and checks are candidates for review only. Participant consent, third-party rights, native language assessment and Sofia verification remain open.

@@ -13,3 +13,9 @@ A study or replication should link to an authorised data record, licence, codebo
 Everything submitted here is public. Do not upload human recordings, participant identifiers, private conversations, credentials or sensitive data. Use a public study identifier or a pseudonym where appropriate.
 
 The proposed process asks independent readers to consider method, local language and reproducibility. Reviewers declare conflicts. Record objections and dissent alongside each proposal. A change to a reference question requires independent replication and a documented human decision. Acceptance of a contribution is not scientific endorsement.
+
+## Material awaiting clearance
+
+Do not submit voice recordings, identifiable transcripts, private review files or third-party datasets through public issues. For a restricted dataset, describe the method and access conditions without attaching the data. A contribution does not imply consent to record a voice or publish a private exchange. State which rights you hold and which uses you authorise. Redistribution terms for new contributions remain pending.
+
+The DOT-001 audio proposal is on hold. Before recruitment, document the responsible organisation and contact, purposes, recording and withdrawal procedures, service providers, access controls, retention and deletion dates, planned sharing and the separate choices for participation and publication. Approve a participant notice and consent form in each participant language first.

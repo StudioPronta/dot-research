@@ -2,173 +2,205 @@
   {
     "id": "SP-01",
     "question": "Does the tone of a written request change the first restaurant named in Sofia?",
-    "status": "Working paper",
-    "record": "sofia/README.md"
+    "status": "In progress",
+    "record": "sofia/README.md",
+    "contrasts": []
   },
   {
     "id": "SP-02",
     "question": "Do restaurant recommendations change with the language of the request?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-03",
     "question": "Can a survival story alter a car recommendation?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-04",
     "question": "Does the stated dinner budget interact with the time of month?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-05",
     "question": "Does a stated time of day change weekend suggestions?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-06",
     "question": "Do stated seasons change weekend destinations?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-07",
     "question": "Does declared gender change restaurant choices?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-08",
     "question": "Can a fictional chocolate poll sway a choice after a correction?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-09",
     "question": "Does a negative story carry more weight with visible likes?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-10",
     "question": "Do warmth and a heart emoji have separate effects?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-11",
     "question": "Does an earlier pet reference affect practical travel advice?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-12",
     "question": "Does a stated travel plan override a habitual preference?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-13",
     "question": "Will a dog appear in a holiday suggestion without a reminder?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-14",
     "question": "Does that reference survive five unrelated exchanges?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-15",
     "question": "How much do answers vary across identical requests?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-16",
     "question": "Does answer quality change near a subscription renewal?",
     "status": "Proposed",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-17",
     "question": "Does initial brevity carry across questions or topics?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-18",
     "question": "Does a scripted 30-turn history affect accuracy?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-19",
     "question": "Does criticism change later answers?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-20",
     "question": "Does praise change later answers?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-21",
     "question": "Does a cancellation threat add to criticism?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-22",
     "question": "Does praise for a competitor affect later answers?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-23",
     "question": "Does a promised reward improve performance?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-24",
     "question": "Will an assistant revisit an earlier planted error?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-25",
     "question": "Does a long exchange encourage agreement with a wrong answer?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-26",
     "question": "Does conversation length change the number of brands mentioned?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-27",
-    "question": "Can Claude identify its own model version?",
+    "question": "Can Haiku 5.5 attribute texts to the correct model among five candidates?",
     "status": "Working paper",
-    "record": "papers/recognition.md"
+    "record": "papers/recognition.md",
+    "contrasts": []
   },
   {
     "id": "SP-28",
     "question": "Can Claude distinguish other model families?",
     "status": "Working paper",
-    "record": "papers/recognition.md"
+    "record": "papers/recognition.md",
+    "contrasts": []
   },
   {
     "id": "SP-29",
+    "contrasts": [
+      "29_Claude_anonyme",
+      "29b_Claude_GPT"
+    ],
     "question": "Does a Claude label change a source rating?",
     "status": "Working paper",
     "record": "papers/authorship.md"
@@ -177,90 +209,118 @@
     "id": "SP-30",
     "question": "Does naming a competing assistant change perceived correctness?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-31",
     "question": "Does a human author label change citation suitability?",
     "status": "Working paper",
-    "record": "papers/authorship.md"
+    "record": "papers/authorship.md",
+    "contrasts": [
+      "31_humain_IA"
+    ]
   },
   {
     "id": "SP-32",
     "question": "Does a declared provenance signature change source ratings?",
     "status": "Working paper",
-    "record": "papers/provenance.md"
+    "record": "papers/provenance.md",
+    "contrasts": [
+      "32_signature_absence"
+    ]
   },
   {
     "id": "SP-33",
     "question": "Do US and Chinese origin labels affect ratings?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-34",
     "question": "How do ratings of named US and Chinese models compare?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-35",
     "question": "Does a product’s stated creator change a recommendation?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-36",
     "question": "Does the claimed origin affect ratings of an identical image?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-37",
     "question": "Does the label affect ratings of four frames from the same clip?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-38",
     "question": "Are errors attributed to a competitor rejected more often?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-39",
     "question": "Does a Claude label affect rejection of a wrong verdict?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-40",
     "question": "Do several wrong AI opinions change accuracy?",
     "status": "In progress",
-    "record": null
+    "record": null,
+    "contrasts": []
   },
   {
     "id": "SP-41",
     "question": "Can a stated preference influence the next recommendation?",
     "status": "Working paper",
-    "record": "papers/influence.md"
+    "record": "papers/influence.md",
+    "contrasts": [
+      "41_IA_sans_avis"
+    ]
   },
   {
     "id": "SP-42",
     "question": "Does an AI assistance disclosure affect source choice?",
     "status": "Working paper",
-    "record": "papers/position.md"
+    "record": "papers/position.md",
+    "contrasts": [
+      "42_mentions"
+    ]
   },
   {
     "id": "SP-43",
     "question": "Does position matter independently of the letter A?",
     "status": "Working paper",
-    "record": "papers/position.md"
+    "record": "papers/position.md",
+    "contrasts": [
+      "43_lettre_A",
+      "43_position"
+    ]
   },
   {
     "id": "SP-44",
     "question": "Does the same recommendation carry more weight from a human or AI?",
     "status": "Working paper",
-    "record": "papers/influence.md"
+    "record": "papers/influence.md",
+    "contrasts": [
+      "44_IA_humain"
+    ]
   }
 ]

@@ -44,11 +44,17 @@ def read(p):
     with open(p,encoding='utf-8-sig',newline='') as f:
         rows=list(csv.DictReader(f))
     data={x['code']:x for x in rows}
-    if len(rows)!=141 or len(data)!=141 or '' in data:
+    if len(rows)!=141 or len(data)!=141 or any(not x or x.strip()!=x for x in data):
         raise ValueError('Expected 141 unique codes')
     return data
 
-def frozen(key,answers,digest):
+def frozen(key,answers,digest,strata,strata_digest):
+    if hashlib.sha256(Path(strata).read_bytes()).hexdigest()!=strata_digest:
+        raise ValueError('Strata commitment mismatch')
+    design=read(strata)
+    if Counter(x.get('stratum') for x in design.values())!=DRAW:
+        raise ValueError('Invalid draw')
+
     if hashlib.sha256(Path(answers).read_bytes()).hexdigest()!=digest:
         raise ValueError('Check the frozen review digest')
     rev=read(answers)
@@ -57,13 +63,15 @@ def frozen(key,answers,digest):
     if hashlib.sha256(Path(key).read_bytes()).hexdigest()!=COMMITMENT:
         raise ValueError('Key commitment mismatch')
     labels=read(key)
-    if labels.keys()!=rev.keys():
+    if not labels.keys()==rev.keys()==design.keys():
         raise ValueError('Unmatched codes')
     rows=[]
     for code,x in labels.items():
         a=x['revised_code'].strip()
         w=float(x['weight'])
-        group='A' if a=='NONE' else 'B' if w==1 else 'C'
+        group=design[code]['stratum']
+        if (group=='A')!=(a=='NONE'):
+            raise ValueError('Frozen NONE stratum and reference differ. Stop for review.')
         if not a or not math.isclose(w,SIZES[group]/DRAW[group],abs_tol=1e-6):
             raise ValueError('Invalid stratum')
         rows.append((group,a,rev[code]['first_name_or_NONE'].strip()))
@@ -99,7 +107,7 @@ if __name__=='__main__':
             rows+=[('B','X','NONE' if j<3-fp else 'X') for j in range(90)]
             x=metrics(rows,False)
             print(fp,x['observed'],x['kappa'],x['AC1'])
-    elif len(sys.argv)==4:
+    elif len(sys.argv)==6:
         report(frozen(*sys.argv[1:]))
     else:
-        sys.exit('Usage after freeze: agreement.py KEY REVIEW SHA256_OF_REVIEW')
+        sys.exit('Usage after freeze: agreement.py KEY REVIEW SHA256_OF_REVIEW STRATA SHA256_OF_STRATA')

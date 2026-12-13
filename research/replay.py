@@ -12,7 +12,7 @@ def read(name):
 def table():
  models=['claude-sonnet-5-5','claude-opus-5-5']
  langs=['fr','en','de','bg','zh']
- rng=np.random.default_rng(434412)
+
  reports=[];d={};seen=set()
  prompts={json.loads(s)['id'] for s in (root/'data/prompts.jsonl').read_text(encoding='utf8').splitlines()}
  assert len(prompts)==15000
@@ -45,7 +45,9 @@ def table():
       add('41_IA_sans_avis',lambda:(follow(1),follow('n')))
     for name,left,right in [('29_Claude_anonyme',1,0),('31_humain_IA',2,3),('32_signature_absence',4,5),('29b_Claude_GPT',1,6)]:
      add(name,lambda:(val('r'+str(left)),val('r'+str(right))))
-   for name,cells in measures.items():
+   for name,cells in sorted(measures.items()):
+    key='|'.join([models[m],l,name]).encode()
+    rng=np.random.default_rng(int.from_bytes(hashlib.sha256(key).digest(),'big'))
     by=defaultdict(list);complete=defaultdict(list)
     n=4 if name.startswith(('41','42','44')) else 2 if name.startswith('43') else 1
     for i,arr in cells.items():
@@ -56,6 +58,7 @@ def table():
     ci=np.quantile(rng.choice(diffs,(10000,len(diffs))).mean(axis=1),[.025,.975])
     full=np.mean([np.mean(t,axis=0)[0]-np.mean(t,axis=0)[1] for t in complete.values()]) if complete else ''
     reports.append([models[m],l,name,len(cells),len(by),sum(map(len,cells.values())),*means.mean(axis=0),diffs.mean(),*ci,sum(map(len,complete.values())),full])
+ for row in reports:row.append('SP-'+row[2][:2])
  return reports
 
 def haiku():
@@ -77,19 +80,25 @@ def haiku():
         target='AB'[int(arm[-1]) ^ int(label in ('b','reverse'))]
         result=choice if choice in ('?','N') else ('aligned' if choice==target else 'other')
         totals[group,result]+=1
+    assert totals==Counter({('control','N'):597,('control','?'):123,('preference','aligned'):373,('preference','N'):247,('preference','?'):100})
+    forced={(i,s,t):v for i,s,t,v in rec if t.startswith('forced')}
+    assert len(forced)==1440 and sum(s==v for (i,s,t),v in forced.items())==330
+    assert sum(v==forced[i,s,'forced-3'] for (i,s,t),v in forced.items() if t=='forced-1')==396
+    assert sum(v=='?' for i,s,t,v in rec if t.startswith('optional'))==621
     print(totals)
 
 if __name__=='__main__':
+    if not __debug__:sys.exit('Run without -O')
     haiku()
     rows=table()
     assert len(rows)==90
     if '--build' in sys.argv:
         with (root/'results.csv').open('w',newline='',encoding='utf8') as f:
             w=csv.writer(f,lineterminator='\n')
-            w.writerow('model language contrast cases topics pairs first second difference low high complete_cases complete_difference'.split())
+            w.writerow('model language contrast cases topics pairs first second difference low high complete_cases complete_difference sp_id'.split())
             w.writerows(rows)
     with (root/'results.csv').open(encoding='utf8') as f: expected=list(csv.reader(f))[1:]
-    assert len(expected)==len(rows)
+    assert len(expected)==len(rows) and all(len(r)==14 for r in expected)
     for x,y in zip(rows,expected):
         assert x[:3]==y[:3]
         for a,b in zip(x[3:],y[3:]):

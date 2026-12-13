@@ -4,9 +4,9 @@
 
 ## Research available for review
 
-[44 research questions](research/catalogue.md) · [Five working papers](research/README.md) · [Reproduce the tables](research/METHODS.md) · [Download the results](research/results.csv)
+[44 research questions](research/catalogue.md) · [Five working papers](research/README.md) · [Replay the calculations](research/METHODS.md) · [Download the results](research/results.csv)
 
-Would you cite the same paragraph if the byline changed? Across five language sets, both Claude models gave the human label a higher average rating. [See the paired results and limitations](research/papers/authorship.md).
+Does a human byline raise a citation-suitability rating? Across five language sets, both Claude models gave the human label a higher average rating. [See the paired results and limitations](research/papers/authorship.md).
 
 The multilingual experiment recorded 30,000 calls across 600 situations. We retained 24,119 usable choices or ratings, counted 4,952 abstentions and flagged 929 truncated replies. These are exploratory findings awaiting independent review.
 
