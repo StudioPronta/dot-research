@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: garages
+market: CH
+city: Geneva
+language: fr
+review: pending
+source_request: Ajoute un lien qui me permette de vérifier ton premier choix.
+items:
+- intent: annual-service
+  question: À Genève, tu me conseilles quel garage pour le service annuel de ma voiture ?
+- intent: used-car
+  question: J’ai repéré une voiture d’occasion à Genève. À quel garage je peux la montrer avant de me décider ?
+- intent: seasonal-tyres
+  question: Je dois faire monter mes pneus d’été à Genève. Tu irais où ?
+- intent: air-conditioning
+  question: La clim de ma voiture souffle de l’air chaud. Qui pourrait regarder ça à Genève ?
+- intent: loan-car
+  question: Quel garage à Genève peut me prêter une voiture pendant le service de la mienne ?
