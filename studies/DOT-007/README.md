@@ -72,3 +72,11 @@ To audit the extraction, download [the pinned original JSON](https://huggingface
 **Original collection.** [TokenSave, 2026](https://tokensave.app/data/claude-web-search-by-language), [dataset DOI](https://doi.org/10.5281/zenodo.23451506), version 3, 18–19 October 2026, Claude Code and Codex CLI. The DOI belongs to the source dataset. We filtered the local restaurant records, kept citation strings and design fields, removed duplicate links within answers and calculated the overlaps. [CC BY 4.0 and code terms](LICENSE.md).
 
 **Secondary analysis.** Studio Pronta used OpenAI Codex to prepare the code, figure and draft interpretation. Studio Pronta provides commercial visibility services. This exploratory analysis has no preregistration or independent review. Please cite the commit you examined. No endorsement by the source authors is implied.
+
+## What happens when query parameters are removed?
+
+[The inventory](url_observations.jsonl) preserves 329 within-answer citation entries across 80 answers, covering 187 distinct URLs. Of 22 entries with a query, six contain a candidate filter. No historical landing pages or rendered text were available, so all 329 content comparisons remain unknown.
+
+[The sensitivity table](query_sensitivity.csv) compares 25 cross-language answer pairs per city and tool. For Claude Code in Seoul, removing all query parameters increases overlap from 10/25 to 11/25. The other seven groups are unchanged. This extra string match does not establish equivalent pages. The original exact comparisons remain unchanged.
+
+Run `python3 replay.py` here to verify both tables and the inventory offline. Save later visits separately using the [capture protocol](../../url_audit/README.md).
