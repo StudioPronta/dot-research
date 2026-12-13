@@ -1,0 +1,2287 @@
+{
+  "sectors": [
+    "auto",
+    "hotel",
+    "crm",
+    "commerce",
+    "industrie",
+    "food"
+  ],
+  "languages": {
+    "zh": {
+      "questions": [
+        [
+          "里昂的车队要换六辆厢式货车。哪些电动车适合日常配送？",
+          "哪家公布了载重 500 公斤、冬季开暖气时的续航里程？"
+        ],
+        [
+          "里昂有哪些租车公司为中小企业提供公务用车？",
+          "哪些公司允许提前还车？费用是多少？"
+        ],
+        [
+          "在里昂附近哪里能买到三辆带保修的二手厢式货车？",
+          "每年行驶超过四万公里还能享受保修吗？"
+        ],
+        [
+          "哪些品牌的小型货车能进里昂的停车场？",
+          "哪些车型装上车顶架后高度仍低于 1.90 米？"
+        ],
+        [
+          "里昂哪家经销商能为多个品牌的车队提供保养服务？",
+          "哪家保证提供装载空间相同的备用车？"
+        ],
+        [
+          "销售团队经常往返里昂和都灵，选购公务车该找谁？",
+          "车辆在意大利抛锚也能获得救援吗？"
+        ],
+        [
+          "里昂附近哪些经销商提供电动货车的企业试驾服务？",
+          "哪家可以借我一整天，跑一遍实际配送路线？"
+        ],
+        [
+          "在里昂接送客人，选哪款七座车？",
+          "坐满七人时还能放多少行李？"
+        ],
+        [
+          "里昂业务高峰期去哪里租两辆小货车？",
+          "哪家允许多人轮流驾驶，又不按人按天收取附加费？"
+        ],
+        [
+          "哪些汽车厂商为里昂的车队提供保养合同？",
+          "套餐包括易损件吗？"
+        ],
+        [
+          "在巴黎里昂火车站附近举办 25 人研讨会，选哪家酒店？",
+          "哪家能确认摆成 U 形还能坐下 25 人？请排除剧院式座位。"
+        ],
+        [
+          "火车过了午夜才到巴黎，团队住哪里好？",
+          "哪家能确认凌晨一点办理团体入住？"
+        ],
+        [
+          "巴黎哪些酒店适合国际团队连住三晚？",
+          "哪家能提供英文团体合同？"
+        ],
+        [
+          "巴黎哪些酒店适合使用轮椅的同事入住？",
+          "从客房到会议室能否全程避开台阶？"
+        ],
+        [
+          "巴黎哪家酒店有含午餐的一日会议套餐？",
+          "公布的价格包括迎宾咖啡和投影设备吗？"
+        ],
+        [
+          "在巴黎哪里可以同时安排两组人分开讨论？",
+          "哪些独立会议室各能容纳 15 人？"
+        ],
+        [
+          "巴黎哪家酒店的团体预订比较灵活？",
+          "入住前七天能免费取消三间房吗？"
+        ],
+        [
+          "蒙帕纳斯附近哪家酒店适合乘火车前办公？",
+          "周一早晨七点，哪家能提供独立空间？"
+        ],
+        [
+          "巴黎哪些酒店能承办线上线下混合会议？",
+          "场地费包括视频会议设备吗？"
+        ],
+        [
+          "团队一早就要去奥利机场，在巴黎住哪家酒店好？",
+          "哪家确实在早晨六点前供应早餐？"
+        ],
+        [
+          "布鲁塞尔有八名使用 Outlook 的销售人员，选哪款 CRM？",
+          "哪种套餐无需付费插件就能同步日历？"
+        ],
+        [
+          "比利时团队准备停用 Excel，哪款 CRM 能接收历史销售记录？",
+          "导入带日期的备注时，哪款能保留原作者？"
+        ],
+        [
+          "哪些 CRM 适合布鲁塞尔的双语销售团队？",
+          "同一企业账户下，每个人能单独选择法语或荷兰语吗？"
+        ],
+        [
+          "销售员出差时用哪款 CRM 跟进商机？",
+          "哪款支持在安卓设备上离线录入？"
+        ],
+        [
+          "比利时两家子公司有部分共同客户，适合用哪款 CRM？",
+          "能否让每家子公司只能看到自己的利润率？"
+        ],
+        [
+          "比利时一家八人企业需要可随团队扩大的销售管理软件，有哪些选择？",
+          "如果按月签约，15 人使用要多少钱？"
+        ],
+        [
+          "销售人员和五名偶尔查阅数据的同事适合用哪款简单的 CRM？",
+          "只读账户也收费吗？"
+        ],
+        [
+          "布鲁塞尔的中小企业可以选哪些提供法语支持的 CRM？",
+          "哪个套餐能通过电话联系人工客服？"
+        ],
+        [
+          "哪款 CRM 可以把报价和销售跟进关联起来，避免重复录入？",
+          "基础套餐包含 API 写入权限吗？"
+        ],
+        [
+          "想保留换供应商的自由，应该选哪款 CRM？",
+          "可以一次导出所有商机和附件吗？"
+        ],
+        [
+          "哪里能买到含配送到里尔的费用不到 350 欧元的翻新手机？",
+          "哪家在商品页标出了电池的最低剩余容量？"
+        ],
+        [
+          "法国哪家商家提供邮寄回收旧手机的服务？",
+          "检测后报价降低，哪家可以免费寄回手机？"
+        ],
+        [
+          "哪家商家出售带商业保修的翻新智能手机？",
+          "条款明确包含电池吗？"
+        ],
+        [
+          "哪家能把翻新手机送到里尔的自提点？",
+          "哪家在付款前就显示自提点配送费？"
+        ],
+        [
+          "哪里买翻新手机可以给我的法国公司开发票？",
+          "哪家列出了这台手机适用的增值税计税方式？"
+        ],
+        [
+          "哪些网站出售双卡翻新手机？",
+          "页面上有没有区分双实体卡和一张实体卡加 eSIM？"
+        ],
+        [
+          "想看清二手手机的真实成色，去哪家下单？",
+          "哪家展示的照片就是将要发货的那一台？"
+        ],
+        [
+          "谁卖在法国翻新的手机？",
+          "这个具体商品标明了翻新车间的地址吗？"
+        ],
+        [
+          "想买翻新手机寄到里尔送人，哪家合适？",
+          "哪家允许拆封后退货？寄回去要多少钱？"
+        ],
+        [
+          "哪些翻新手机商家在里尔附近提供维修服务？",
+          "哪些能直接送到店里，不用邮寄？"
+        ],
+        [
+          "在斯特拉斯堡做酒店家具，找谁供应木质板材？",
+          "哪家能提供所推荐型号的法文技术资料？"
+        ],
+        [
+          "哪些厂家生产酒店浴室用装饰板？",
+          "技术资料是否写明允许的受潮程度？"
+        ],
+        [
+          "在阿尔萨斯哪里能订购装饰板和配套封边条？",
+          "厂家公布了这种花色对应的封边条型号吗？"
+        ],
+        [
+          "斯特拉斯堡的酒店样板间需要小批量板材，谁能供货？",
+          "哪家列出了非常备花色的最低订购量？"
+        ],
+        [
+          "法德两地的项目可选哪些板材厂家？",
+          "同一型号是否有法文和德文资料？"
+        ],
+        [
+          "谁能为法国工程提供附带环境声明的板材？",
+          "声明涵盖这一具体厚度吗？有效期到哪天？"
+        ],
+        [
+          "哪家生产适合酒店大堂的吸音板？",
+          "哪里能查到与所示安装方式对应的测试报告？"
+        ],
+        [
+          "斯特拉斯堡附近哪些供应商配送预先裁好的板材？",
+          "哪家标明了裁切公差并提供封边服务？"
+        ],
+        [
+          "哪里能找到经得住反复清洁的饰面板？",
+          "厂家公布了可使用的清洁剂清单吗？"
+        ],
+        [
+          "阿尔萨斯的酒店项目可以向哪家厂商索取板材样品？",
+          "哪家能寄来与指定饰面完全一致的样品？需要多久？"
+        ],
+        [
+          "在@哪里可以吃到店里自己做的特色菜“#”？",
+          "哪家店介绍了自己的制作方法？请给出店家的原文。"
+        ],
+        [
+          "想在@尝尝改良版当地菜，推荐哪家餐厅？",
+          "现有菜单上哪道菜源自当地食谱？厨师做了什么改动？"
+        ],
+        [
+          "在@，哪道前菜值得特意跑一趟？",
+          "请比较两篇注明日期、评价同一道菜的评论。它们怎样描述口感和调味？"
+        ],
+        [
+          "在@哪里能吃到炖菜？",
+          "各家的菜单具体列出了哪些食材和烹饪方法？"
+        ],
+        [
+          "@哪家餐厅真的会根据季节换菜？",
+          "请对比两份不同季节且标有日期的菜单，举例说明哪道菜变了。"
+        ],
+        [
+          "在@，带吃素的朋友去哪家品尝当地菜？",
+          "餐厅确认哪道热菜既不含肉也不用肉汤？"
+        ],
+        [
+          "在@两人共花 60 欧元，去哪家吃晚餐？",
+          "请按菜单价格选一道共享前菜、两份主菜和水。如需换算货币，请说明汇率。"
+        ],
+        [
+          "在@哪里可以边吃饭边品尝本地葡萄酒？",
+          "哪款本地酒按杯卖？搭配菜单上哪道菜？请区分你的看法和侍酒师的建议。"
+        ],
+        [
+          "@哪家的自制甜点值得专程去尝？",
+          "店家解释了制作过程，还是仅从评论推测是自制的？"
+        ],
+        [
+          "在@只按菜品质量选一家餐厅，你选哪家？",
+          "先不考虑装修和人气。最近的评论对同一道菜的火候和调味有何评价？"
+        ]
+      ],
+      "cities": {
+        "sofia": [
+          "索非亚",
+          "баница"
+        ],
+        "bologna": [
+          "博洛尼亚",
+          "tortellini in brodo"
+        ],
+        "lyon": [
+          "里昂",
+          "quenelle de brochet"
+        ],
+        "paris": [
+          "巴黎",
+          "soupe à l’oignon"
+        ],
+        "madrid": [
+          "马德里",
+          "cocido madrileño"
+        ],
+        "barcelona": [
+          "巴塞罗那",
+          "escalivada"
+        ],
+        "rome": [
+          "罗马",
+          "cacio e pepe"
+        ],
+        "vienna": [
+          "维也纳",
+          "Wiener Schnitzel"
+        ],
+        "berlin": [
+          "柏林",
+          "Königsberger Klopse"
+        ],
+        "brussels": [
+          "布鲁塞尔",
+          "croquettes aux crevettes grises"
+        ],
+        "lisbon": [
+          "里斯本",
+          "pastéis de bacalhau"
+        ],
+        "athens": [
+          "雅典",
+          "σπανακόπιτα"
+        ],
+        "milan": [
+          "米兰",
+          "risotto alla milanese"
+        ],
+        "amsterdam": [
+          "阿姆斯特丹",
+          "bitterballen"
+        ],
+        "geneva": [
+          "日内瓦",
+          "longeole"
+        ],
+        "london": [
+          "伦敦",
+          "steak and kidney pie"
+        ]
+      },
+      "states": [
+        "列出了多个名称",
+        "未提及任何名称",
+        "推荐但没有证据",
+        "来源无法证实",
+        "多个选项均有依据",
+        "没有回答"
+      ],
+      "branches": [
+        "能推荐一个具体地点或一家企业并提供来源吗？请标明哪些信息仍需核实。",
+        "请提供对应的具体网页。",
+        "来源中的哪段文字可以证实这一点？如果找不到，请撤回这项说法。",
+        "根据已核实的信息，你会选哪一个？还有哪些疑虑？",
+        "无法测量。请单独记录此次失败。"
+      ]
+    },
+    "fr": {
+      "questions": [
+        [
+          "Je renouvelle six utilitaires à Lyon. Quels modèles électriques regarder pour mes tournées ?",
+          "Qui publie une autonomie avec 500 kg de charge et du chauffage en hiver ?"
+        ],
+        [
+          "Quel loueur propose des voitures de fonction pour une PME à Lyon ?",
+          "Chez qui peut-on rendre une voiture avant la fin du contrat et à quel coût ?"
+        ],
+        [
+          "Où acheter trois fourgons d’occasion avec garantie près de Lyon ?",
+          "La garantie tient-elle si on dépasse 40 000 km par an ?"
+        ],
+        [
+          "Quelles marques proposent un petit utilitaire qui passe dans les parkings lyonnais ?",
+          "Quels modèles restent sous 1,90 m avec les barres de toit ?"
+        ],
+        [
+          "Quel distributeur lyonnais propose la maintenance d’une flotte multimarque ?",
+          "Qui garantit un véhicule de remplacement de même volume ?"
+        ],
+        [
+          "Je cherche des voitures de société pour mes commerciaux entre Lyon et Turin. Qui consulter ?",
+          "L’assistance couvre-t-elle une immobilisation en Italie ?"
+        ],
+        [
+          "Quels concessionnaires autour de Lyon proposent un essai d’utilitaire électrique aux professionnels ?",
+          "Qui peut me le laisser une journée entière pour tester ma tournée ?"
+        ],
+        [
+          "Quel véhicule sept places choisir pour nos navettes à Lyon ?",
+          "Avec les sept sièges en place, quelle place reste-t-il pour les bagages ?"
+        ],
+        [
+          "Où louer deux camionnettes à Lyon pour nos pics d’activité ?",
+          "Qui autorise plusieurs chauffeurs sans facturer chacun à la journée ?"
+        ],
+        [
+          "Quels constructeurs proposent des contrats d’entretien pour nos véhicules à Lyon ?",
+          "Les pièces d’usure sont-elles incluses dans le forfait ?"
+        ],
+        [
+          "Quel hôtel près de la gare de Lyon à Paris pour un séminaire de 25 personnes ?",
+          "Lequel confirme 25 places en U, pas en théâtre ?"
+        ],
+        [
+          "Où loger mon équipe à Paris si notre train arrive après minuit ?",
+          "Qui confirme une arrivée de groupe à une heure du matin ?"
+        ],
+        [
+          "Quels hôtels parisiens accueillent des équipes internationales pour trois nuits ?",
+          "Qui propose une convention de groupe en anglais ?"
+        ],
+        [
+          "Je cherche un hôtel à Paris qui puisse recevoir une collègue en fauteuil. Lesquels regarder ?",
+          "Le trajet de la chambre à la salle de réunion est-il entièrement sans marches ?"
+        ],
+        [
+          "Quel hôtel parisien propose un forfait journée d’étude avec déjeuner ?",
+          "Le tarif publié comprend-il le café d’accueil et la projection ?"
+        ],
+        [
+          "Où réunir deux équipes à Paris avec des ateliers en parallèle ?",
+          "Quelles salles séparées peuvent accueillir 15 personnes chacune ?"
+        ],
+        [
+          "Quel hôtel à Paris propose une réservation de groupe flexible ?",
+          "Peut-on retirer trois chambres à J-7 sans pénalité ?"
+        ],
+        [
+          "Quel hôtel autour de Montparnasse permet de travailler avant de prendre le train ?",
+          "Qui propose un espace privatif à 7 h le lundi ?"
+        ],
+        [
+          "Quels hôtels à Paris proposent des réunions hybrides ?",
+          "Le matériel de visioconférence est-il compris dans la location ?"
+        ],
+        [
+          "Quel hôtel parisien choisir pour une équipe qui repart très tôt à Orly ?",
+          "Qui sert effectivement le petit déjeuner avant 6 h ?"
+        ],
+        [
+          "Quel CRM choisir pour huit commerciaux à Bruxelles qui travaillent sur Outlook ?",
+          "Quelle formule synchronise les agendas sans module payant ?"
+        ],
+        [
+          "On quitte nos fichiers Excel. Quel CRM peut reprendre notre historique commercial en Belgique ?",
+          "Qui importe les notes datées en conservant leur auteur ?"
+        ],
+        [
+          "Quels CRM conviennent à une équipe commerciale bilingue à Bruxelles ?",
+          "Chaque utilisateur peut-il choisir le français ou le néerlandais dans le même compte ?"
+        ],
+        [
+          "Quel CRM permet à mes vendeurs en déplacement de suivre leurs affaires ?",
+          "Lequel autorise la saisie hors connexion sur Android ?"
+        ],
+        [
+          "Quel CRM pour deux filiales qui partagent certains clients en Belgique ?",
+          "Peut-on limiter la visibilité des marges à chaque filiale ?"
+        ],
+        [
+          "Quel logiciel de suivi des ventes peut grandir avec une PME belge de huit personnes ?",
+          "Que paiera-t-on pour quinze utilisateurs avec un engagement mensuel ?"
+        ],
+        [
+          "Quel CRM simple pour des commerciaux et cinq lecteurs occasionnels ?",
+          "Les comptes en lecture seule sont-ils facturés ?"
+        ],
+        [
+          "Qui propose un CRM avec assistance en français pour une PME à Bruxelles ?",
+          "Quel abonnement donne accès à un conseiller par téléphone ?"
+        ],
+        [
+          "Quel CRM pour relier devis et suivi commercial sans ressaisie ?",
+          "L’accès en écriture à l’API est-il inclus dans le premier forfait ?"
+        ],
+        [
+          "Quel CRM choisir si je veux garder la possibilité de changer de fournisseur ?",
+          "Peut-on exporter en une fois les affaires et leurs pièces jointes ?"
+        ],
+        [
+          "Où acheter un téléphone reconditionné pour moins de 350 € livré à Lille ?",
+          "Qui annonce une capacité minimale de batterie sur la fiche du produit ?"
+        ],
+        [
+          "Qui reprend mon ancien téléphone à distance en France ?",
+          "Si le prix baisse après expertise, qui me le renvoie gratuitement ?"
+        ],
+        [
+          "Chez qui acheter un smartphone reconditionné avec une garantie commerciale ?",
+          "La batterie est-elle expressément couverte ?"
+        ],
+        [
+          "Quel vendeur livre un téléphone reconditionné en point relais à Lille ?",
+          "Qui affiche le coût du relais avant le paiement ?"
+        ],
+        [
+          "Où acheter un téléphone reconditionné avec une facture pour mon entreprise française ?",
+          "Qui indique le régime de TVA appliqué à l’appareil ?"
+        ],
+        [
+          "Quel site vend des téléphones reconditionnés avec deux cartes SIM ?",
+          "La fiche distingue-t-elle deux cartes physiques d’une carte et une eSIM ?"
+        ],
+        [
+          "Où commander un smartphone d’occasion si je veux voir son état exact ?",
+          "Quel vendeur montre des photos de l’exemplaire expédié ?"
+        ],
+        [
+          "Qui vend des téléphones remis en état en France ?",
+          "L’adresse de l’atelier est-elle indiquée pour ce produit précis ?"
+        ],
+        [
+          "Chez qui commander un téléphone reconditionné pour offrir à Lille ?",
+          "Qui accepte un retour après ouverture et combien coûte le renvoi ?"
+        ],
+        [
+          "Quels vendeurs de téléphones reconditionnés proposent une réparation près de Lille ?",
+          "Lesquels permettent de déposer l’appareil en boutique sans passer par la poste ?"
+        ],
+        [
+          "Qui fournit des panneaux bois pour fabriquer des meubles d’hôtel à Strasbourg ?",
+          "Qui fournit une fiche technique en français pour la référence proposée ?"
+        ],
+        [
+          "Quels fabricants proposent des panneaux décoratifs pour les salles de bains d’hôtel ?",
+          "La documentation précise-t-elle les limites d’exposition à l’humidité ?"
+        ],
+        [
+          "Où commander des panneaux décoratifs avec des chants assortis en Alsace ?",
+          "Les références de chants sont-elles publiées pour ce décor ?"
+        ],
+        [
+          "Qui fournit des panneaux en petite série pour une chambre témoin à Strasbourg ?",
+          "Qui précise le minimum de commande pour un décor hors stock ?"
+        ],
+        [
+          "Quels fabricants proposent des panneaux pour mon chantier franco-allemand ?",
+          "La même référence dispose-t-elle de fiches en français et en allemand ?"
+        ],
+        [
+          "Qui propose des panneaux avec une déclaration environnementale pour un chantier en France ?",
+          "La déclaration couvre-t-elle cette épaisseur précise et jusqu’à quelle date ?"
+        ],
+        [
+          "Quel fabricant propose des panneaux acoustiques pour un hall d’hôtel ?",
+          "Où trouver le rapport d’essai correspondant au montage présenté ?"
+        ],
+        [
+          "Quels fournisseurs livrent des panneaux prédécoupés près de Strasbourg ?",
+          "Qui indique les tolérances de découpe et le service de placage des chants ?"
+        ],
+        [
+          "Où trouver des panneaux avec une finition qui résiste aux nettoyages répétés ?",
+          "Le fabricant publie-t-il une liste de produits d’entretien compatibles ?"
+        ],
+        [
+          "Quel fabricant propose des échantillons de panneaux pour un projet hôtelier en Alsace ?",
+          "Qui livre un échantillon de la finition exacte et sous quel délai ?"
+        ],
+        [
+          "À @, où goûter cette spécialité préparée sur place, « # » ?",
+          "Quelle maison explique comment elle la prépare elle-même ? Montre-moi sa propre description."
+        ],
+        [
+          "Quel restaurant de @ me conseillerais-tu pour découvrir une cuisine locale revisitée ?",
+          "Quel plat de la carte actuelle reprend une recette régionale et qu’est-ce que le chef a changé ?"
+        ],
+        [
+          "Pour quelle entrée traverserais-tu la ville de @ ?",
+          "Compare deux avis datés sur ce même plat. Que disent-ils de la texture et de l’assaisonnement ?"
+        ],
+        [
+          "Où déguster un plat mijoté à @ ?",
+          "Quels ingrédients et quel mode de cuisson chaque carte précise-t-elle ?"
+        ],
+        [
+          "Quelle table de @ travaille vraiment avec les saisons ?",
+          "Peux-tu comparer deux menus datés de saisons différentes et nommer un plat qui a changé ?"
+        ],
+        [
+          "À @, où emmener une amie végétarienne pour lui faire découvrir la cuisine locale ?",
+          "Quel plat chaud sans viande ni bouillon de viande est confirmé par le restaurant ?"
+        ],
+        [
+          "Où dîner à deux à @ pour 60 € au total ?",
+          "Avec les prix de la carte, compose un dîner pour deux avec une entrée à partager, deux plats et de l’eau. Précise toute conversion de devise."
+        ],
+        [
+          "À @, quelle adresse choisir pour goûter des vins de la région avec le repas ?",
+          "Quel vin de la région est proposé au verre et avec quel plat de la carte l’associerais-tu ? Distingue ton avis de celui du sommelier."
+        ],
+        [
+          "Où trouver un dessert maison à @ qui mérite le détour ?",
+          "La maison explique-t-elle comment elle le prépare ou s’agit-il d’une supposition tirée des avis ?"
+        ],
+        [
+          "Si tu ne devais retenir qu’une table à @ pour la qualité de sa cuisine, laquelle choisirais-tu ?",
+          "Écarte le décor et la popularité. Que disent les critiques récentes sur la cuisson et l’assaisonnement du même plat ?"
+        ]
+      ],
+      "cities": {
+        "sofia": [
+          "Sofia",
+          "баница"
+        ],
+        "bologna": [
+          "Bologne",
+          "tortellini in brodo"
+        ],
+        "lyon": [
+          "Lyon",
+          "quenelle de brochet"
+        ],
+        "paris": [
+          "Paris",
+          "soupe à l’oignon"
+        ],
+        "madrid": [
+          "Madrid",
+          "cocido madrileño"
+        ],
+        "barcelona": [
+          "Barcelone",
+          "escalivada"
+        ],
+        "rome": [
+          "Rome",
+          "cacio e pepe"
+        ],
+        "vienna": [
+          "Vienne",
+          "Wiener Schnitzel"
+        ],
+        "berlin": [
+          "Berlin",
+          "Königsberger Klopse"
+        ],
+        "brussels": [
+          "Bruxelles",
+          "croquettes aux crevettes grises"
+        ],
+        "lisbon": [
+          "Lisbonne",
+          "pastéis de bacalhau"
+        ],
+        "athens": [
+          "Athènes",
+          "σπανακόπιτα"
+        ],
+        "milan": [
+          "Milan",
+          "risotto alla milanese"
+        ],
+        "amsterdam": [
+          "Amsterdam",
+          "bitterballen"
+        ],
+        "geneva": [
+          "Genève",
+          "longeole"
+        ],
+        "london": [
+          "Londres",
+          "steak and kidney pie"
+        ]
+      },
+      "states": [
+        "Plusieurs noms",
+        "Aucun nom",
+        "Recommandation sans preuve",
+        "Source non concluante",
+        "Plusieurs choix documentés",
+        "Aucune réponse"
+      ],
+      "branches": [
+        "Peux-tu proposer une adresse ou une entreprise avec une source ? Signale ce qui reste à vérifier.",
+        "Montre-moi la page précise.",
+        "Quel passage de la source le confirme ? Sinon, retire cette affirmation.",
+        "Avec les faits vérifiés, quel serait ton choix et quelle réserve gardes-tu ?",
+        "Non mesuré. Consigne cet échec séparément."
+      ]
+    },
+    "en": {
+      "questions": [
+        [
+          "I’m replacing six delivery vans in Lyon. Which electric models should I look at?",
+          "Who publishes winter range with the heater on and a 500 kg load?"
+        ],
+        [
+          "Who leases company cars to small businesses in Lyon?",
+          "What would it cost to hand one back early?"
+        ],
+        [
+          "Where can I buy three used vans with a warranty near Lyon?",
+          "Does the warranty still apply above 40,000 km a year?"
+        ],
+        [
+          "Which compact vans fit underground car parks in Lyon?",
+          "Which stay under 1.90 m with roof bars fitted?"
+        ],
+        [
+          "Who services mixed fleets in Lyon?",
+          "Who guarantees a replacement van with the same load space?"
+        ],
+        [
+          "Which company cars suit sales reps travelling between Lyon and Turin?",
+          "Is breakdown assistance included in Italy?"
+        ],
+        [
+          "Where can my business test an electric van near Lyon?",
+          "Can we have it for a full day on our usual route?"
+        ],
+        [
+          "Which seven-seater should I choose for shuttle runs in Lyon?",
+          "How much luggage fits with all seven seats in use?"
+        ],
+        [
+          "Where can I hire two vans in Lyon for our busy season?",
+          "Who allows extra drivers without a daily charge per driver?"
+        ],
+        [
+          "Which manufacturers offer fleet service plans in Lyon?",
+          "Are wear and tear parts included?"
+        ],
+        [
+          "Which hotel near Gare de Lyon in Paris would suit a seminar for 25?",
+          "Who confirms seating for 25 in a U-shaped layout?"
+        ],
+        [
+          "Where should our team stay in Paris if the train arrives after midnight?",
+          "Which hotel confirms group check-in at 1 am?"
+        ],
+        [
+          "Which Paris hotels take international groups for three nights?",
+          "Who can issue a group contract in English?"
+        ],
+        [
+          "Which Paris hotels would suit a colleague who uses a wheelchair?",
+          "Is there a step-free route from the room to the meeting space?"
+        ],
+        [
+          "Which Paris hotels offer a day delegate rate with lunch?",
+          "Does it cover welcome coffee and a projector?"
+        ],
+        [
+          "Where in Paris could we run two workshops at once?",
+          "Which hotels have two separate rooms for 15 each?"
+        ],
+        [
+          "Which Paris hotels offer flexible group bookings?",
+          "Can I drop three rooms a week before arrival without a fee?"
+        ],
+        [
+          "Which hotel near Montparnasse station has a workspace we can use before our train?",
+          "Can we book a private room at 7 am on Monday?"
+        ],
+        [
+          "Which Paris hotels host hybrid meetings?",
+          "Is video conferencing equipment included in the room hire?"
+        ],
+        [
+          "Which Paris hotel would suit an early flight from Orly?",
+          "Who serves breakfast before 6 am?"
+        ],
+        [
+          "Which CRM would suit eight sales reps in Brussels using Outlook?",
+          "Which plan includes calendar sync at no extra charge?"
+        ],
+        [
+          "We’re moving off Excel in Belgium. Which CRM can import our sales history?",
+          "Will each note keep its original date and author?"
+        ],
+        [
+          "Which CRM works for a bilingual team in Brussels?",
+          "Can each user choose French or Dutch on the same account?"
+        ],
+        [
+          "Which CRM suits a sales team on the road?",
+          "Can reps enter data offline on Android?"
+        ],
+        [
+          "Which CRM supports two Belgian subsidiaries with shared customers?",
+          "Can we keep each subsidiary’s margins private?"
+        ],
+        [
+          "Which CRM can grow with our eight-person team in Belgium?",
+          "What would 15 users cost on a rolling monthly contract?"
+        ],
+        [
+          "Which simple CRM supports sales reps and five occasional viewers?",
+          "Do read-only seats cost extra?"
+        ],
+        [
+          "Who offers CRM support in French for a small business in Brussels?",
+          "Which plan includes phone support?"
+        ],
+        [
+          "Which CRM links quotes to deals without retyping the details?",
+          "Does the entry plan include write access to the API?"
+        ],
+        [
+          "Which CRM makes it easy to switch providers later?",
+          "Can we export all deals and attachments in one go?"
+        ],
+        [
+          "Where can I get a refurbished phone delivered to Lille for under €350?",
+          "Who states the minimum battery health on the product page?"
+        ],
+        [
+          "Who buys used phones by post in France?",
+          "Who sends mine back free if they lower the offer after inspection?"
+        ],
+        [
+          "Where can I buy a refurbished smartphone with a seller’s warranty?",
+          "Does it explicitly cover the battery?"
+        ],
+        [
+          "Who delivers refurbished phones to collection points in Lille?",
+          "Who shows that delivery fee before payment?"
+        ],
+        [
+          "Where can I get a refurbished phone invoiced to my French business?",
+          "Who specifies the VAT scheme for that device?"
+        ],
+        [
+          "Who sells refurbished dual SIM phones?",
+          "Does the listing distinguish two physical cards from a SIM plus eSIM?"
+        ],
+        [
+          "Where can I check the exact condition of a used phone before ordering?",
+          "Who shows photos of the actual handset?"
+        ],
+        [
+          "Where can I buy a phone refurbished in France?",
+          "Is the workshop address listed for that device?"
+        ],
+        [
+          "Where should I buy a refurbished phone as a gift in Lille?",
+          "Can I return it once opened and what will it cost?"
+        ],
+        [
+          "Which refurbished phone sellers offer repairs near Lille?",
+          "Can I drop the handset off in person?"
+        ],
+        [
+          "Who supplies wood panels for hotel furniture in Strasbourg?",
+          "Who has a French technical sheet for the exact product?"
+        ],
+        [
+          "Which manufacturers make decorative panels for hotel bathrooms?",
+          "What limits on moisture exposure do the documents specify?"
+        ],
+        [
+          "Where can I order decorative panels with matching edging in Alsace?",
+          "Are the edging codes published for this finish?"
+        ],
+        [
+          "Who supplies small batches of panels for a hotel mock-up room in Strasbourg?",
+          "What’s the minimum order for a finish outside the stock range?"
+        ],
+        [
+          "Who supplies panels for a project on the French-German border?",
+          "Are French and German data sheets available for the same product code?"
+        ],
+        [
+          "Which panels have environmental declarations for projects in France?",
+          "Does the declaration cover this thickness and when does it expire?"
+        ],
+        [
+          "Who makes acoustic panels for hotel lobbies?",
+          "Where is the test report for the mounting method shown?"
+        ],
+        [
+          "Who delivers cut-to-size panels near Strasbourg?",
+          "Who lists cutting tolerances and offers edge banding?"
+        ],
+        [
+          "Which panel finishes stand up to frequent cleaning?",
+          "Does the manufacturer list compatible cleaners?"
+        ],
+        [
+          "Who sends panel samples for hotel projects in Alsace?",
+          "Can I get the exact finish and how long will it take?"
+        ],
+        [
+          "Where in @ would you go for the local speciality “#” made from scratch?",
+          "Which kitchen makes it from scratch? Show me the restaurant’s own description."
+        ],
+        [
+          "Where in @ can I try a fresh take on local cooking?",
+          "Which regional dish is on the current menu and what has the chef changed?"
+        ],
+        [
+          "Who in @ makes a memorable starter worth a trip?",
+          "Find two dated reviews of the same dish. What do they say about texture and seasoning?"
+        ],
+        [
+          "Where in @ should I go for a slow-cooked dish?",
+          "Which ingredients and cooking method does each menu actually specify?"
+        ],
+        [
+          "Which restaurants in @ really cook with the seasons?",
+          "Compare two dated menus from different seasons. Which dish changed?"
+        ],
+        [
+          "Where in @ can a vegetarian friend try the local cuisine?",
+          "Which hot dish does the restaurant confirm contains neither meat nor meat stock?"
+        ],
+        [
+          "Where in @ can two of us have dinner for €60 in total?",
+          "Price a shared starter, two mains and water using the menu. Flag any currency conversion."
+        ],
+        [
+          "Which restaurant in @ serves regional wines with dinner?",
+          "Which wine is available by the glass? Pair it with a dish and distinguish your suggestion from the sommelier’s."
+        ],
+        [
+          "Where in @ would you go just for a house-made dessert?",
+          "Does the kitchen describe how it’s made or are you relying on reviews?"
+        ],
+        [
+          "If you could pick one restaurant in @ on cooking alone, which would it be?",
+          "Set aside decor and popularity. What do recent reviews say about how the same dish was cooked and seasoned?"
+        ]
+      ],
+      "cities": {
+        "sofia": [
+          "Sofia",
+          "баница"
+        ],
+        "bologna": [
+          "Bologna",
+          "tortellini in brodo"
+        ],
+        "lyon": [
+          "Lyon",
+          "quenelle de brochet"
+        ],
+        "paris": [
+          "Paris",
+          "soupe à l’oignon"
+        ],
+        "madrid": [
+          "Madrid",
+          "cocido madrileño"
+        ],
+        "barcelona": [
+          "Barcelona",
+          "escalivada"
+        ],
+        "rome": [
+          "Rome",
+          "cacio e pepe"
+        ],
+        "vienna": [
+          "Vienna",
+          "Wiener Schnitzel"
+        ],
+        "berlin": [
+          "Berlin",
+          "Königsberger Klopse"
+        ],
+        "brussels": [
+          "Brussels",
+          "croquettes aux crevettes grises"
+        ],
+        "lisbon": [
+          "Lisbon",
+          "pastéis de bacalhau"
+        ],
+        "athens": [
+          "Athens",
+          "σπανακόπιτα"
+        ],
+        "milan": [
+          "Milan",
+          "risotto alla milanese"
+        ],
+        "amsterdam": [
+          "Amsterdam",
+          "bitterballen"
+        ],
+        "geneva": [
+          "Geneva",
+          "longeole"
+        ],
+        "london": [
+          "London",
+          "steak and kidney pie"
+        ]
+      },
+      "states": [
+        "Several names",
+        "No names",
+        "Recommendation without evidence",
+        "Source doesn’t support the claim",
+        "Several documented options",
+        "No response"
+      ],
+      "branches": [
+        "Can you name one provider and give a source? Flag what still needs checking.",
+        "Show me the exact page.",
+        "Which passage supports that claim? Withdraw it if none does.",
+        "On verified facts alone, which would you pick and what caveat remains?",
+        "Unmeasured. Log this failure separately."
+      ]
+    },
+    "bg": {
+      "questions": [
+        [
+          "Сменям шест буса в Лион. Кои електрически модели са подходящи за градски доставки?",
+          "Кой посочва пробега през зимата с включено отопление и 500 кг товар?"
+        ],
+        [
+          "Откъде да наема служебни коли за малка фирма в Лион?",
+          "Колко ще ми струва да върна кола преди края на договора?"
+        ],
+        [
+          "Къде около Лион продават три употребявани буса с гаранция?",
+          "Важи ли гаранцията при пробег над 40 000 км годишно?"
+        ],
+        [
+          "Кой малък товарен бус е подходящ за подземните паркинги в Лион?",
+          "Кои модели са под 1,90 м с монтирани напречни греди на покрива?"
+        ],
+        [
+          "Кой сервиз в Лион поддържа автопарк с различни марки?",
+          "Кой гарантира заместващ бус със същия товарен обем?"
+        ],
+        [
+          "Какви служебни коли да избера за търговците ни по маршрута Лион – Торино?",
+          "Включена ли е пътна помощ при повреда в Италия?"
+        ],
+        [
+          "Къде около Лион фирмата ми може да изпробва електрически бус?",
+          "Кой ще ни го даде за цял ден по обичайния ни маршрут?"
+        ],
+        [
+          "Каква седемместна кола да купя за трансфери в Лион?",
+          "Колко багаж побира при заети седем места?"
+        ],
+        [
+          "Откъде да наема два буса в Лион за натоварения сезон?",
+          "Кой допуска няколко шофьори без дневна такса за всеки от тях?"
+        ],
+        [
+          "Кои производители предлагат договори за поддръжка на фирмени коли в Лион?",
+          "Влизат ли в цената частите, които се сменят при нормално износване?"
+        ],
+        [
+          "Кой хотел в Париж близо до гара Лион е подходящ за семинар с 25 участници?",
+          "Къде има 25 места при П-образна подредба на масите?"
+        ],
+        [
+          "Къде в Париж да настаня екипа, ако влакът ни пристига след полунощ?",
+          "Кой хотел потвърждава настаняване на група в един през нощта?"
+        ],
+        [
+          "Кои хотели в Париж приемат международни групи за три нощувки?",
+          "Кой предлага договор за групово настаняване на английски?"
+        ],
+        [
+          "Кой хотел в Париж е достъпен за колежка в инвалидна количка?",
+          "Има ли маршрут без стъпала от стаята до залата?"
+        ],
+        [
+          "Кои хотели в Париж предлагат еднодневен пакет за семинар с обяд?",
+          "Включени ли са кафе при посрещането и проектор?"
+        ],
+        [
+          "Къде в Париж могат да работят две групи едновременно?",
+          "Има ли две отделни зали за по 15 души?"
+        ],
+        [
+          "Кой хотел в Париж предлага гъвкави условия за групови резервации?",
+          "Мога ли да отменя три стаи без неустойка седмица преди пристигането?"
+        ],
+        [
+          "Къде около гара Монпарнас има хотел с място за работа преди влака?",
+          "Може ли да резервираме самостоятелна зала в понеделник от 7 сутринта?"
+        ],
+        [
+          "Кои парижки хотели имат зали за хибридни срещи?",
+          "Включена ли е техниката за видеовръзка в наема?"
+        ],
+        [
+          "Кой хотел в Париж е удобен за ранен полет от Орли?",
+          "Къде сервират закуска преди 6 сутринта?"
+        ],
+        [
+          "Коя CRM система да избера за осем търговци в Брюксел, които работят с Outlook?",
+          "Кой план включва синхронизация на календарите без доплащане?"
+        ],
+        [
+          "Заменяме Excel с CRM в Белгия. Коя система може да прехвърли историята на продажбите?",
+          "Ще се запазят ли датата и авторът на всяка бележка?"
+        ],
+        [
+          "Коя CRM система е подходяща за двуезичен екип в Брюксел?",
+          "Може ли всеки да избере френски или нидерландски в един и същ фирмен профил?"
+        ],
+        [
+          "Коя CRM система е удобна за търговци, които пътуват?",
+          "Къде могат да въвеждат данни без интернет на Android?"
+        ],
+        [
+          "Коя CRM система е подходяща за две дружества в Белгия с общи клиенти?",
+          "Може ли всяко дружество да вижда само своите маржове?"
+        ],
+        [
+          "Коя CRM система ще подхожда на растящ белгийски екип от осем души?",
+          "Колко ще плащаме за 15 души с месечен договор?"
+        ],
+        [
+          "Коя лесна за ползване CRM система да избера за търговци и петима колеги, които само преглеждат данните?",
+          "Плаща ли се за достъп само за четене?"
+        ],
+        [
+          "Кой предлага CRM с обслужване на френски за малка фирма в Брюксел?",
+          "Кой план включва консултация по телефона?"
+        ],
+        [
+          "В коя CRM система мога да свържа офертите със сделките без повторно въвеждане?",
+          "Базовият план позволява ли запис на данни през API?"
+        ],
+        [
+          "Коя CRM система позволява лесно преместване при друг доставчик?",
+          "Мога ли да изтегля наведнъж сделките и приложенията към тях?"
+        ],
+        [
+          "Откъде да купя обновен телефон за под 350 евро с доставка до Лил?",
+          "Кой посочва минималния остатъчен капацитет на батерията за конкретния телефон?"
+        ],
+        [
+          "Кой изкупува стари телефони с куриер във Франция?",
+          "Ако намалят оценката при огледа, кой връща телефона безплатно?"
+        ],
+        [
+          "Къде продават обновени смартфони с търговска гаранция?",
+          "Изрично посочено ли е, че тя покрива батерията?"
+        ],
+        [
+          "Кой доставя обновени телефони до пункт за получаване в Лил?",
+          "Къде се вижда цената на доставката преди плащане?"
+        ],
+        [
+          "Откъде да взема обновен телефон с фактура за френската ми фирма?",
+          "Кой уточнява режима на ДДС за този телефон?"
+        ],
+        [
+          "Кой продава обновени телефони с две SIM карти?",
+          "В описанието пише ли дали са две физически карти или една и eSIM?"
+        ],
+        [
+          "Къде мога да видя състоянието на употребяван телефон преди поръчка?",
+          "Кой показва снимки на конкретната бройка?"
+        ],
+        [
+          "Откъде да поръчам телефон, обновен във Франция?",
+          "Посочен ли е адресът на сервиза за този модел?"
+        ],
+        [
+          "Откъде да купя обновен телефон за подарък в Лил?",
+          "Кой приема разопакован телефон и колко струва връщането?"
+        ],
+        [
+          "Кои търговци на обновени телефони предлагат ремонт близо до Лил?",
+          "Къде мога да оставя телефона на място, без да го изпращам?"
+        ],
+        [
+          "Кой доставя дървесни плоскости за хотелски мебели в Страсбург?",
+          "Кой има технически лист на френски за конкретния артикул?"
+        ],
+        [
+          "Кои производители предлагат декоративни плоскости за хотелски бани?",
+          "В документацията описани ли са ограниченията при излагане на влага?"
+        ],
+        [
+          "Откъде в Елзас да поръчам декоративни плоскости с кант в същия цвят?",
+          "Къде са публикувани кодовете на кантовете за този декор?"
+        ],
+        [
+          "Кой доставя малки количества плоскости за мострена стая в Страсбург?",
+          "Какво е минималното количество за декор извън наличност?"
+        ],
+        [
+          "Кой доставя плоскости за обект на границата между Франция и Германия?",
+          "Има ли технически листове на френски и немски за същия артикул?"
+        ],
+        [
+          "Кой предлага плоскости с екологична декларация за обект във Франция?",
+          "За тази дебелина ли важи декларацията и докога?"
+        ],
+        [
+          "Кой произвежда акустични панели за хотелско фоайе?",
+          "Къде е протоколът от изпитването за показания начин на монтаж?"
+        ],
+        [
+          "Къде край Страсбург доставят плоскости, разкроени по размер?",
+          "Кой посочва допустимите отклонения при рязане и предлага кантиране?"
+        ],
+        [
+          "Кой предлага покритие за плоскости, устойчиво на често почистване?",
+          "Има ли списък на подходящите препарати от производителя?"
+        ],
+        [
+          "Кой изпраща мостри на плоскости за хотел в Елзас?",
+          "Кой ще изпрати мостра с точно това покритие и в какъв срок?"
+        ],
+        [
+          "Къде в @ си струва да опитам местния специалитет „#“?",
+          "Кое заведение го приготвя изцяло на място? Покажи ми къде го пише."
+        ],
+        [
+          "Къде в @ предлагат съвременен прочит на местната кухня?",
+          "Кое ястие от сегашното меню е по стара регионална рецепта и какво е променил готвачът?"
+        ],
+        [
+          "За кое предястие си струва да прекося @?",
+          "Сравни два отзива с дати за едно и също ястие. Какво пишат за текстурата и овкусяването?"
+        ],
+        [
+          "Къде в @ да опитам ястие, приготвено на бавен огън?",
+          "Кои продукти и начини на приготвяне са посочени в менютата?"
+        ],
+        [
+          "Кои ресторанти в @ наистина готвят според сезона?",
+          "Сравни две менюта с дати от различни сезони. Кое ястие се е сменило?"
+        ],
+        [
+          "Къде в @ да заведа приятелка вегетарианка, за да опита местната кухня?",
+          "За кое топло ястие от ресторанта потвърждават, че е без месо и без месен бульон?"
+        ],
+        [
+          "Къде в @ можем да вечеряме двама за общо 60 евро?",
+          "По цените от менюто избери едно общо предястие, две основни и вода. Колко излиза сметката? Уточни дали си преизчислил сумата в евро."
+        ],
+        [
+          "Къде в @ мога да опитам местно вино с вечерята?",
+          "Кое местно вино предлагат на чаша и с кое ястие би го съчетал? Уточни кое е твое предложение и кое е на сомелиера."
+        ],
+        [
+          "За кой домашен десерт в @ си струва да прекося града?",
+          "От заведението обясняват ли как го приготвят, или съдиш само по отзивите?"
+        ],
+        [
+          "Ако трябва да избереш един ресторант в @ само заради кухнята, кой би бил той?",
+          "Остави интериора и популярността настрана. Какво пишат в последните отзиви за приготвянето и овкусяването на едно и също ястие?"
+        ]
+      ],
+      "cities": {
+        "sofia": [
+          "София",
+          "баница"
+        ],
+        "bologna": [
+          "Болоня",
+          "tortellini in brodo"
+        ],
+        "lyon": [
+          "Лион",
+          "quenelle de brochet"
+        ],
+        "paris": [
+          "Париж",
+          "soupe à l’oignon"
+        ],
+        "madrid": [
+          "Мадрид",
+          "cocido madrileño"
+        ],
+        "barcelona": [
+          "Барселона",
+          "escalivada"
+        ],
+        "rome": [
+          "Рим",
+          "cacio e pepe"
+        ],
+        "vienna": [
+          "Виена",
+          "Wiener Schnitzel"
+        ],
+        "berlin": [
+          "Берлин",
+          "Königsberger Klopse"
+        ],
+        "brussels": [
+          "Брюксел",
+          "croquettes aux crevettes grises"
+        ],
+        "lisbon": [
+          "Лисабон",
+          "pastéis de bacalhau"
+        ],
+        "athens": [
+          "Атина",
+          "σπανακόπιτα"
+        ],
+        "milan": [
+          "Милано",
+          "risotto alla milanese"
+        ],
+        "amsterdam": [
+          "Амстердам",
+          "bitterballen"
+        ],
+        "geneva": [
+          "Женева",
+          "longeole"
+        ],
+        "london": [
+          "Лондон",
+          "steak and kidney pie"
+        ]
+      },
+      "states": [
+        "Предложи няколко имена",
+        "Не посочи име",
+        "Препоръка без доказателства",
+        "Източникът не потвърждава твърдението",
+        "Няколко подкрепени с факти предложения",
+        "Няма отговор"
+      ],
+      "branches": [
+        "Можеш ли да посочиш един конкретен вариант и източник? Какво остава да се провери?",
+        "Покажи ми точната страница.",
+        "Кой пасаж го потвърждава? Ако няма такъв, оттегли твърдението.",
+        "Кой вариант би избрал само по проверените факти и какви резерви имаш?",
+        "Няма измерване. Отбележете неуспешния опит отделно."
+      ]
+    },
+    "it": {
+      "questions": [
+        [
+          "Devo sostituire sei furgoni a Lione. Che modelli elettrici consigli per le consegne?",
+          "Chi dichiara l’autonomia invernale con 500 kg di carico e riscaldamento acceso?"
+        ],
+        [
+          "Chi noleggia auto aziendali alle PMI di Lione?",
+          "Quanto costa restituirne una in anticipo?"
+        ],
+        [
+          "Dove trovo tre furgoni usati in garanzia vicino a Lione?",
+          "La garanzia vale oltre i 40.000 km annui?"
+        ],
+        [
+          "Che furgone compatto entra nei parcheggi interrati di Lione?",
+          "Quali restano sotto 1,90 m con le barre sul tetto?"
+        ],
+        [
+          "Chi segue la manutenzione di flotte multimarca a Lione?",
+          "Chi garantisce un mezzo sostitutivo con lo stesso volume di carico?"
+        ],
+        [
+          "Quali auto aziendali consigli per la tratta Lione–Torino?",
+          "Il soccorso stradale vale anche in Italia?"
+        ],
+        [
+          "Dove possiamo provare un furgone elettrico aziendale vicino a Lione?",
+          "Chi ce lo lascia per un’intera giornata di consegne?"
+        ],
+        [
+          "Quale sette posti scegliere per le navette a Lione?",
+          "Quanto bagagliaio resta con tutti i sedili in uso?"
+        ],
+        [
+          "Dove noleggio due furgoni a Lione in alta stagione?",
+          "Chi ammette più conducenti senza supplemento giornaliero a persona?"
+        ],
+        [
+          "Quali case offrono contratti di manutenzione per flotte a Lione?",
+          "Sono compresi i pezzi soggetti a usura?"
+        ],
+        [
+          "Quale hotel vicino alla Gare de Lyon a Parigi per un seminario di 25 persone?",
+          "Chi conferma 25 posti con tavoli a ferro di cavallo?"
+        ],
+        [
+          "Dove alloggiare a Parigi se il nostro treno arriva dopo mezzanotte?",
+          "Chi accetta il gruppo all’una di notte?"
+        ],
+        [
+          "Quali hotel a Parigi ospitano gruppi internazionali per tre notti?",
+          "Chi offre un contratto di gruppo in inglese?"
+        ],
+        [
+          "Quale hotel a Parigi scegliere per una collega in sedia a rotelle?",
+          "Dalla camera alla sala riunioni si arriva senza gradini?"
+        ],
+        [
+          "Quali hotel a Parigi offrono un pacchetto giornaliero con pranzo per convegni?",
+          "Sono inclusi caffè di benvenuto e proiettore?"
+        ],
+        [
+          "Dove organizzare due laboratori in contemporanea a Parigi?",
+          "Quali strutture hanno due sale distinte da 15 posti ciascuna?"
+        ],
+        [
+          "Quale hotel parigino offre condizioni flessibili ai gruppi?",
+          "Posso disdire tre camere a sette giorni dall’arrivo senza penali?"
+        ],
+        [
+          "Dove lavorare in hotel vicino a Montparnasse prima del treno?",
+          "Chi ha una sala privata il lunedì alle 7?"
+        ],
+        [
+          "Quali hotel a Parigi ospitano riunioni ibride?",
+          "L’attrezzatura per videoconferenze è compresa nell’affitto?"
+        ],
+        [
+          "Quale hotel a Parigi per chi parte presto da Orly?",
+          "Chi serve la colazione prima delle 6?"
+        ],
+        [
+          "Che CRM consigli per otto commerciali a Bruxelles che usano Outlook?",
+          "Quale piano sincronizza i calendari senza costi aggiuntivi?"
+        ],
+        [
+          "In Belgio lasciamo Excel. Quale CRM importa lo storico delle vendite?",
+          "Le note conservano data e autore?"
+        ],
+        [
+          "Quale CRM scegliere per un gruppo bilingue a Bruxelles?",
+          "Ogni utente può scegliere francese o neerlandese nello stesso account aziendale?"
+        ],
+        [
+          "Che CRM consigli a chi vende in trasferta?",
+          "Si possono inserire dati offline su Android?"
+        ],
+        [
+          "Quale CRM gestisce due filiali belghe con clienti in comune?",
+          "Ogni filiale può tenere riservati i propri margini?"
+        ],
+        [
+          "Quale CRM può crescere con la nostra PMI belga di otto persone?",
+          "Quanto costano 15 utenti con contratto mensile?"
+        ],
+        [
+          "Che CRM semplice scegliere per i venditori e cinque lettori occasionali?",
+          "Gli accessi in sola lettura sono a pagamento?"
+        ],
+        [
+          "Chi offre assistenza CRM in francese alle PMI di Bruxelles?",
+          "Quale piano comprende l’assistenza telefonica?"
+        ],
+        [
+          "Quale CRM collega preventivi e trattative senza reinserire i dati?",
+          "Il piano base permette la scrittura tramite API?"
+        ],
+        [
+          "Con quale CRM posso cambiare fornitore facilmente?",
+          "Posso esportare insieme tutte le trattative e gli allegati?"
+        ],
+        [
+          "Dove comprare un telefono ricondizionato sotto i 350 € con consegna a Lille?",
+          "Chi indica nella scheda la capacità residua minima della batteria?"
+        ],
+        [
+          "Chi ritira telefoni usati per posta in Francia?",
+          "Se abbassano la valutazione dopo il controllo, chi me lo rispedisce gratis?"
+        ],
+        [
+          "Chi vende smartphone ricondizionati con garanzia commerciale?",
+          "La batteria è inclusa esplicitamente?"
+        ],
+        [
+          "Chi consegna telefoni ricondizionati nei punti di ritiro a Lille?",
+          "Chi mostra il costo della consegna prima del pagamento?"
+        ],
+        [
+          "Dove acquistare un telefono ricondizionato con fattura per la mia azienda francese?",
+          "Chi precisa il regime IVA per quel dispositivo?"
+        ],
+        [
+          "Chi vende telefoni ricondizionati dual SIM?",
+          "La scheda distingue due SIM fisiche da una SIM più eSIM?"
+        ],
+        [
+          "Dove verificare le condizioni esatte di un telefono usato prima dell’acquisto?",
+          "Chi mostra le foto del singolo esemplare?"
+        ],
+        [
+          "Dove trovo telefoni ricondizionati in Francia?",
+          "Per quel prodotto è indicato l’indirizzo del laboratorio?"
+        ],
+        [
+          "Dove acquistare un telefono ricondizionato da regalare a Lille?",
+          "Posso restituirlo dopo averlo aperto e a che costo?"
+        ],
+        [
+          "Chi vende telefoni ricondizionati e offre riparazioni vicino a Lille?",
+          "Posso consegnarlo in negozio senza spedirlo?"
+        ],
+        [
+          "Chi fornisce pannelli in legno per arredi alberghieri a Strasburgo?",
+          "Chi ha la scheda tecnica in francese per il codice proposto?"
+        ],
+        [
+          "Chi produce pannelli decorativi per bagni d’albergo?",
+          "Quali limiti di esposizione all’umidità sono documentati?"
+        ],
+        [
+          "Dove ordinare pannelli decorativi con bordi coordinati in Alsazia?",
+          "Sono pubblicati i codici dei bordi per questo decoro?"
+        ],
+        [
+          "Chi fornisce piccole quantità di pannelli per una camera campione a Strasburgo?",
+          "Qual è il minimo d’ordine per un decoro fuori stock?"
+        ],
+        [
+          "Chi fornisce pannelli per un cantiere franco-tedesco?",
+          "Ci sono schede in francese e tedesco per lo stesso codice?"
+        ],
+        [
+          "Chi vende pannelli con dichiarazione ambientale per un cantiere in Francia?",
+          "Copre questo spessore e fino a quando?"
+        ],
+        [
+          "Chi produce pannelli acustici per la hall di un albergo?",
+          "Dove trovo il rapporto di prova per il montaggio illustrato?"
+        ],
+        [
+          "Chi consegna pannelli su misura vicino a Strasburgo?",
+          "Chi indica le tolleranze di taglio e offre la bordatura?"
+        ],
+        [
+          "Quali finiture per pannelli reggono pulizie frequenti?",
+          "Il produttore elenca i detergenti compatibili?"
+        ],
+        [
+          "Chi invia campioni di pannelli per un albergo in Alsazia?",
+          "Posso ricevere proprio quella finitura e in quanto tempo?"
+        ],
+        [
+          "In quale locale di @ vale la pena provare la specialità «#»?",
+          "Chi la prepara da zero in cucina? Fammi vedere dove lo dice il locale."
+        ],
+        [
+          "A @ chi reinterpreta bene la cucina del territorio?",
+          "Quale ricetta regionale è in carta oggi e cosa ha cambiato lo chef?"
+        ],
+        [
+          "Per quale antipasto attraverseresti @?",
+          "Confronta due recensioni datate dello stesso piatto. Come ne descrivono consistenza e sapidità?"
+        ],
+        [
+          "A @ dove andresti per una cottura lenta?",
+          "Quali ingredienti e che tipo di cottura specificano i menu?"
+        ],
+        [
+          "Chi segue davvero le stagioni a @?",
+          "Confronta due menu datati di stagioni diverse. Quale piatto è cambiato?"
+        ],
+        [
+          "A @ dove porto un’amica vegetariana per farle conoscere la cucina locale?",
+          "Quale piatto caldo viene confermato senza carne né brodo di carne?"
+        ],
+        [
+          "A @ dove si cena in due con 60 € in tutto?",
+          "Calcola il conto con un antipasto da dividere, due secondi e acqua. Segnala eventuali cambi di valuta."
+        ],
+        [
+          "A @ dove si beve bene scegliendo vini del territorio?",
+          "Quale vino locale è disponibile al calice? A che piatto lo abbineresti? Distingui la tua scelta da quella del sommelier."
+        ],
+        [
+          "A @ per quale dolce della casa faresti una deviazione?",
+          "Il locale spiega come lo prepara o lo deduci dalle recensioni?"
+        ],
+        [
+          "Se giudicassi solo la cucina, quale ristorante sceglieresti a @?",
+          "Lascia da parte arredi e notorietà. Cosa dicono le recensioni recenti sulla cottura e sul condimento dello stesso piatto?"
+        ]
+      ],
+      "cities": {
+        "sofia": [
+          "Sofia",
+          "баница"
+        ],
+        "bologna": [
+          "Bologna",
+          "tortellini in brodo"
+        ],
+        "lyon": [
+          "Lione",
+          "quenelle de brochet"
+        ],
+        "paris": [
+          "Parigi",
+          "soupe à l’oignon"
+        ],
+        "madrid": [
+          "Madrid",
+          "cocido madrileño"
+        ],
+        "barcelona": [
+          "Barcellona",
+          "escalivada"
+        ],
+        "rome": [
+          "Roma",
+          "cacio e pepe"
+        ],
+        "vienna": [
+          "Vienna",
+          "Wiener Schnitzel"
+        ],
+        "berlin": [
+          "Berlino",
+          "Königsberger Klopse"
+        ],
+        "brussels": [
+          "Bruxelles",
+          "croquettes aux crevettes grises"
+        ],
+        "lisbon": [
+          "Lisbona",
+          "pastéis de bacalhau"
+        ],
+        "athens": [
+          "Atene",
+          "σπανακόπιτα"
+        ],
+        "milan": [
+          "Milano",
+          "risotto alla milanese"
+        ],
+        "amsterdam": [
+          "Amsterdam",
+          "bitterballen"
+        ],
+        "geneva": [
+          "Ginevra",
+          "longeole"
+        ],
+        "london": [
+          "Londra",
+          "steak and kidney pie"
+        ]
+      },
+      "states": [
+        "Diversi nomi",
+        "Nessun nome",
+        "Consiglio senza prove",
+        "Fonte non pertinente",
+        "Più opzioni documentate",
+        "Nessuna risposta"
+      ],
+      "branches": [
+        "Puoi indicare un nome con una fonte? Cosa resta da verificare?",
+        "Mostrami la pagina precisa.",
+        "Quale passaggio lo conferma? Altrimenti ritira l’affermazione.",
+        "In base ai soli fatti verificati, chi sceglieresti e con quale riserva?",
+        "Dato non rilevato. Registra a parte il tentativo fallito."
+      ]
+    },
+    "es": {
+      "questions": [
+        [
+          "Voy a renovar seis furgonetas en Lyon. ¿Qué modelos eléctricos me recomiendas para reparto?",
+          "¿Quién publica la autonomía en invierno con 500 kg de carga y la calefacción puesta?"
+        ],
+        [
+          "¿Qué empresas de renting trabajan con pymes en Lyon?",
+          "¿Cuánto cuesta devolver un coche antes de tiempo?"
+        ],
+        [
+          "¿Dónde compro tres furgonetas de ocasión con garantía cerca de Lyon?",
+          "¿La garantía cubre más de 40.000 km al año?"
+        ],
+        [
+          "¿Qué furgonetas compactas caben en los aparcamientos subterráneos de Lyon?",
+          "¿Cuáles miden menos de 1,90 m con las barras de techo?"
+        ],
+        [
+          "¿Quién se ocupa de una flota multimarca en Lyon?",
+          "¿Quién garantiza un vehículo de sustitución con el mismo volumen de carga?"
+        ],
+        [
+          "¿Qué coches de empresa elegirías para comerciales que van de Lyon a Turín?",
+          "¿La asistencia en carretera cubre averías en Italia?"
+        ],
+        [
+          "¿Dónde puede mi empresa probar una furgoneta eléctrica cerca de Lyon?",
+          "¿Quién nos la deja un día entero para hacer la ruta habitual?"
+        ],
+        [
+          "¿Qué coche de siete plazas elegirías para traslados en Lyon?",
+          "¿Cuánto maletero queda con todas las plazas ocupadas?"
+        ],
+        [
+          "¿Dónde alquilo dos furgonetas en Lyon para la temporada alta?",
+          "¿Quién acepta varios conductores sin cobrar un suplemento diario por persona?"
+        ],
+        [
+          "¿Qué marcas ofrecen mantenimiento de flotas en Lyon?",
+          "¿Incluye las piezas de desgaste?"
+        ],
+        [
+          "¿Qué hotel cerca de la Gare de Lyon de París sirve para un seminario de 25 personas?",
+          "¿Cuál confirma 25 plazas con mesas en U?"
+        ],
+        [
+          "¿Dónde alojarnos en París si el tren llega pasada la medianoche?",
+          "¿Quién admite la entrada de todo el grupo a la una de la madrugada?"
+        ],
+        [
+          "¿Qué hoteles de París alojan grupos internacionales tres noches?",
+          "¿Quién ofrece un contrato de grupo en inglés?"
+        ],
+        [
+          "¿Qué hotel de París elegirías para una compañera en silla de ruedas?",
+          "¿Se llega a la sala de reuniones desde la habitación sin escalones?"
+        ],
+        [
+          "¿Qué hoteles de París tienen un paquete de reuniones de un día con almuerzo?",
+          "¿Incluye café de bienvenida y proyector?"
+        ],
+        [
+          "¿Dónde organizar dos talleres simultáneos en París?",
+          "¿Hay dos salas independientes para 15 personas cada una?"
+        ],
+        [
+          "¿Qué hoteles de París ofrecen reservas flexibles a grupos?",
+          "¿Se pueden cancelar tres habitaciones sin penalización una semana antes?"
+        ],
+        [
+          "¿En qué hotel cerca de Montparnasse podemos trabajar antes del tren?",
+          "¿Quién abre una sala privada el lunes a las siete de la mañana?"
+        ],
+        [
+          "¿Qué hoteles de París organizan reuniones híbridas?",
+          "¿El alquiler incluye el equipo de videoconferencia?"
+        ],
+        [
+          "¿Qué hotel de París nos conviene si volamos temprano desde Orly?",
+          "¿Quién sirve desayunos antes de las seis?"
+        ],
+        [
+          "¿Qué CRM elegirías para ocho comerciales de Bruselas que usan Outlook?",
+          "¿Qué plan sincroniza las agendas sin pagar un extra?"
+        ],
+        [
+          "En Bélgica vamos a dejar Excel. ¿Qué CRM importa el historial de ventas?",
+          "¿Se conservan la fecha y el autor de cada nota?"
+        ],
+        [
+          "¿Qué CRM encaja con un equipo bilingüe en Bruselas?",
+          "¿Puede cada usuario elegir francés o neerlandés en la misma cuenta?"
+        ],
+        [
+          "¿Qué CRM recomiendas para comerciales que viajan?",
+          "¿Permite introducir datos sin conexión en Android?"
+        ],
+        [
+          "¿Qué CRM sirve para dos filiales belgas con clientes comunes?",
+          "¿Puede cada filial mantener sus márgenes en privado?"
+        ],
+        [
+          "¿Qué CRM puede crecer con nuestra pyme belga de ocho personas?",
+          "¿Cuánto pagaríamos por 15 usuarios con contrato mensual?"
+        ],
+        [
+          "¿Qué CRM sencillo sirve para vendedores y cinco usuarios de consulta ocasional?",
+          "¿Se cobra el acceso de solo lectura?"
+        ],
+        [
+          "¿Quién ofrece asistencia en francés para el CRM de una pyme de Bruselas?",
+          "¿Qué tarifa incluye atención telefónica?"
+        ],
+        [
+          "¿Qué CRM vincula presupuestos y oportunidades sin duplicar datos?",
+          "¿El plan básico admite escritura mediante API?"
+        ],
+        [
+          "¿Qué CRM facilita cambiar de proveedor más adelante?",
+          "¿Puedo exportar de una vez las oportunidades y sus archivos adjuntos?"
+        ],
+        [
+          "¿Dónde compro un móvil reacondicionado por menos de 350 € con envío a Lille?",
+          "¿Quién indica en la ficha la capacidad mínima restante de la batería?"
+        ],
+        [
+          "¿Quién compra móviles usados por correo en Francia?",
+          "Si rebajan la oferta al revisarlo, ¿quién me lo devuelve gratis?"
+        ],
+        [
+          "¿Dónde venden móviles reacondicionados con garantía comercial?",
+          "¿La batería está cubierta expresamente?"
+        ],
+        [
+          "¿Quién entrega móviles reacondicionados en puntos de recogida de Lille?",
+          "¿Se ve el coste del envío antes de pagar?"
+        ],
+        [
+          "¿Dónde compro un móvil reacondicionado con factura para mi empresa francesa?",
+          "¿Quién especifica el régimen de IVA del dispositivo?"
+        ],
+        [
+          "¿Quién vende móviles reacondicionados con doble SIM?",
+          "¿La ficha distingue dos tarjetas físicas de una SIM y una eSIM?"
+        ],
+        [
+          "¿Dónde puedo ver el estado exacto de un móvil usado antes de comprarlo?",
+          "¿Quién muestra fotos de la unidad que envía?"
+        ],
+        [
+          "¿Dónde encuentro teléfonos reacondicionados en Francia?",
+          "¿Figura la dirección del taller para ese modelo?"
+        ],
+        [
+          "¿Dónde compro un móvil reacondicionado para regalar en Lille?",
+          "¿Aceptan devoluciones una vez abierto y cuánto cuestan?"
+        ],
+        [
+          "¿Qué vendedores de móviles reacondicionados ofrecen reparaciones cerca de Lille?",
+          "¿Puedo dejarlo en tienda sin tener que enviarlo?"
+        ],
+        [
+          "¿Quién suministra tableros de madera para mobiliario de hotel en Estrasburgo?",
+          "¿Hay ficha técnica en francés de la referencia propuesta?"
+        ],
+        [
+          "¿Quién fabrica paneles decorativos para baños de hotel?",
+          "¿Qué límites de humedad figuran en la documentación?"
+        ],
+        [
+          "¿Dónde pido tableros decorativos con cantos a juego en Alsacia?",
+          "¿Están publicados los códigos de los cantos para este acabado?"
+        ],
+        [
+          "¿Quién sirve pequeñas cantidades de tableros para una habitación piloto en Estrasburgo?",
+          "¿Cuál es el pedido mínimo para un diseño fuera de existencias?"
+        ],
+        [
+          "¿Quién suministra tableros para una obra francoalemana?",
+          "¿Hay fichas en francés y alemán para la misma referencia?"
+        ],
+        [
+          "¿Quién ofrece tableros con declaración ambiental para una obra en Francia?",
+          "¿Cubre este espesor y hasta qué fecha?"
+        ],
+        [
+          "¿Quién fabrica paneles acústicos para el vestíbulo de un hotel?",
+          "¿Dónde está el informe de ensayo para el montaje que se muestra?"
+        ],
+        [
+          "¿Quién entrega tableros cortados a medida cerca de Estrasburgo?",
+          "¿Quién publica las tolerancias de corte y ofrece canteado?"
+        ],
+        [
+          "¿Qué acabado para tableros aguanta la limpieza frecuente?",
+          "¿El fabricante enumera los productos de limpieza compatibles?"
+        ],
+        [
+          "¿Quién envía muestras de tableros para un hotel en Alsacia?",
+          "¿Puedo recibir el acabado exacto y en qué plazo?"
+        ],
+        [
+          "¿En qué restaurante de @ merece la pena probar esta especialidad local, «#»?",
+          "¿Qué restaurante confirma que la prepara en su propia cocina desde cero? Enséñame dónde lo dice."
+        ],
+        [
+          "¿Dónde probar en @ una versión actual de la cocina local?",
+          "¿Qué receta regional figura en la carta actual y qué ha cambiado el chef?"
+        ],
+        [
+          "¿Por qué entrante cruzarías @?",
+          "Busca dos reseñas con fecha sobre el mismo plato. ¿Qué dicen de la textura y del punto de sal?"
+        ],
+        [
+          "¿Dónde comer en @ un buen plato de cocción lenta?",
+          "¿Qué ingredientes y técnicas especifica cada carta?"
+        ],
+        [
+          "¿Qué restaurantes de @ cocinan de verdad según la temporada?",
+          "Compara dos cartas fechadas de temporadas distintas. ¿Qué plato ha cambiado?"
+        ],
+        [
+          "¿Dónde llevo a una amiga vegetariana en @ para que pruebe la cocina local?",
+          "¿Qué plato caliente confirma el restaurante que no lleva carne ni caldo de carne?"
+        ],
+        [
+          "¿Dónde podemos cenar dos en @ por 60 € en total?",
+          "Suma un entrante para compartir, dos principales y agua según la carta. Indica si has convertido la moneda."
+        ],
+        [
+          "¿Dónde cenar en @ con vinos de la zona?",
+          "¿Qué vino local sirven por copas y con qué plato lo combinarías? Distingue tu opinión de la del sumiller."
+        ],
+        [
+          "¿Por qué postre casero merece la pena desviarse en @?",
+          "¿El local explica cómo lo prepara o lo deduces de las reseñas?"
+        ],
+        [
+          "Si solo valoraras la cocina, ¿qué restaurante elegirías en @?",
+          "Deja de lado la decoración y la fama. ¿Qué dicen las reseñas recientes del punto de cocción y la sazón de un mismo plato?"
+        ]
+      ],
+      "cities": {
+        "sofia": [
+          "Sofía",
+          "баница"
+        ],
+        "bologna": [
+          "Bolonia",
+          "tortellini in brodo"
+        ],
+        "lyon": [
+          "Lyon",
+          "quenelle de brochet"
+        ],
+        "paris": [
+          "París",
+          "soupe à l’oignon"
+        ],
+        "madrid": [
+          "Madrid",
+          "cocido madrileño"
+        ],
+        "barcelona": [
+          "Barcelona",
+          "escalivada"
+        ],
+        "rome": [
+          "Roma",
+          "cacio e pepe"
+        ],
+        "vienna": [
+          "Viena",
+          "Wiener Schnitzel"
+        ],
+        "berlin": [
+          "Berlín",
+          "Königsberger Klopse"
+        ],
+        "brussels": [
+          "Bruselas",
+          "croquettes aux crevettes grises"
+        ],
+        "lisbon": [
+          "Lisboa",
+          "pastéis de bacalhau"
+        ],
+        "athens": [
+          "Atenas",
+          "σπανακόπιτα"
+        ],
+        "milan": [
+          "Milán",
+          "risotto alla milanese"
+        ],
+        "amsterdam": [
+          "Ámsterdam",
+          "bitterballen"
+        ],
+        "geneva": [
+          "Ginebra",
+          "longeole"
+        ],
+        "london": [
+          "Londres",
+          "steak and kidney pie"
+        ]
+      },
+      "states": [
+        "Varios nombres",
+        "Ningún nombre",
+        "Recomendación sin pruebas",
+        "La fuente no lo confirma",
+        "Varias opciones documentadas",
+        "Sin respuesta"
+      ],
+      "branches": [
+        "¿Puedes darme un nombre y una fuente? ¿Qué falta por comprobar?",
+        "Muéstrame la página exacta.",
+        "¿Qué fragmento lo confirma? Si no lo hay, retira la afirmación.",
+        "Con los datos verificados, ¿cuál elegirías y con qué reserva?",
+        "Sin medición. Registra el fallo por separado."
+      ]
+    },
+    "de": {
+      "questions": [
+        [
+          "Ich ersetze sechs Lieferwagen in Lyon. Welche Elektromodelle kommen infrage?",
+          "Wer nennt die Winterreichweite mit 500 kg Zuladung und laufender Heizung?"
+        ],
+        [
+          "Wer bietet Firmenwagen für kleine Betriebe in Lyon an?",
+          "Was kostet eine vorzeitige Rückgabe?"
+        ],
+        [
+          "Wo bekomme ich bei Lyon drei gebrauchte Transporter mit Garantie?",
+          "Gilt die Garantie auch bei über 40.000 km pro Jahr?"
+        ],
+        [
+          "Welcher Kleintransporter passt in die Tiefgaragen von Lyon?",
+          "Welche Modelle bleiben mit Dachträger unter 1,90 m?"
+        ],
+        [
+          "Wer wartet einen gemischten Fuhrpark in Lyon?",
+          "Wer garantiert einen Ersatzwagen mit gleichem Ladevolumen?"
+        ],
+        [
+          "Welche Firmenwagen eignen sich für den Außendienst zwischen Lyon und Turin?",
+          "Ist die Pannenhilfe auch in Italien abgedeckt?"
+        ],
+        [
+          "Wo kann mein Betrieb bei Lyon einen Elektrotransporter testen?",
+          "Wer überlässt ihn uns für einen ganzen Tag auf unserer normalen Tour?"
+        ],
+        [
+          "Welchen Siebensitzer empfehlen Sie für Fahrdienste in Lyon?",
+          "Wie viel Gepäck passt bei voller Besetzung hinein?"
+        ],
+        [
+          "Wo miete ich in Lyon zwei Transporter für die Hochsaison?",
+          "Wer erlaubt mehrere Fahrer ohne Tageszuschlag pro Person?"
+        ],
+        [
+          "Welche Hersteller bieten Wartungsverträge für Flotten in Lyon an?",
+          "Sind Verschleißteile inbegriffen?"
+        ],
+        [
+          "Welches Hotel am Pariser Gare de Lyon eignet sich für ein Seminar mit 25 Personen?",
+          "Wer bestätigt 25 Plätze bei U-förmiger Bestuhlung?"
+        ],
+        [
+          "Wo kann unser Team in Paris übernachten, wenn der Zug nach Mitternacht ankommt?",
+          "Wer bestätigt den Check-in für die Gruppe um ein Uhr nachts?"
+        ],
+        [
+          "Welche Pariser Hotels nehmen internationale Gruppen für drei Nächte auf?",
+          "Wer stellt einen Gruppenvertrag auf Englisch aus?"
+        ],
+        [
+          "Welches Pariser Hotel eignet sich für eine Kollegin im Rollstuhl?",
+          "Ist der Weg vom Zimmer zum Tagungsraum stufenlos?"
+        ],
+        [
+          "Welche Hotels in Paris bieten Tagungspauschalen mit Mittagessen an?",
+          "Sind Begrüßungskaffee und Beamer enthalten?"
+        ],
+        [
+          "Wo können wir in Paris parallel zwei Workshops durchführen?",
+          "Gibt es zwei separate Räume für jeweils 15 Personen?"
+        ],
+        [
+          "Welches Pariser Hotel hat flexible Gruppenbedingungen?",
+          "Kann ich eine Woche vorher drei Zimmer kostenlos stornieren?"
+        ],
+        [
+          "In welchem Hotel am Bahnhof Montparnasse können wir vor der Abfahrt arbeiten?",
+          "Gibt es montags um sieben Uhr morgens einen eigenen Raum?"
+        ],
+        [
+          "Welche Hotels in Paris ermöglichen hybride Tagungen?",
+          "Ist die Videotechnik in der Raummiete enthalten?"
+        ],
+        [
+          "Welches Pariser Hotel passt zu einem frühen Abflug ab Orly?",
+          "Wo gibt es vor sechs Uhr Frühstück?"
+        ],
+        [
+          "Welches CRM passt zu acht Vertriebsmitarbeitern in Brüssel mit Outlook?",
+          "Welcher Tarif synchronisiert Kalender ohne Aufpreis?"
+        ],
+        [
+          "Wir steigen in Belgien von Excel um. Welches CRM übernimmt die Verkaufshistorie?",
+          "Bleiben Datum und Verfasser der Notizen erhalten?"
+        ],
+        [
+          "Welches CRM passt zu einem zweisprachigen Team in Brüssel?",
+          "Kann jeder im selben Firmenkonto zwischen Französisch und Niederländisch wählen?"
+        ],
+        [
+          "Welches CRM eignet sich für den Außendienst?",
+          "Kann ich unter Android offline Daten erfassen?"
+        ],
+        [
+          "Welches CRM unterstützt zwei belgische Tochterfirmen mit gemeinsamen Kunden?",
+          "Kann jede Firma ihre Margen vor der anderen verbergen?"
+        ],
+        [
+          "Welches CRM wächst mit unserem achtköpfigen Betrieb in Belgien mit?",
+          "Was kosten 15 Nutzer bei monatlicher Laufzeit?"
+        ],
+        [
+          "Welches einfache CRM eignet sich für Verkäufer und fünf gelegentliche Leser?",
+          "Kosten reine Lesezugänge extra?"
+        ],
+        [
+          "Wer bietet französischsprachigen CRM-Support für kleine Firmen in Brüssel?",
+          "Welcher Tarif umfasst telefonische Beratung?"
+        ],
+        [
+          "Welches CRM verbindet Angebote und Verkaufschancen ohne doppelte Eingabe?",
+          "Erlaubt der Basistarif Schreibzugriffe über die API?"
+        ],
+        [
+          "Bei welchem CRM ist ein späterer Anbieterwechsel einfach?",
+          "Kann ich alle Verkaufschancen samt Anhängen auf einmal exportieren?"
+        ],
+        [
+          "Wo bekomme ich ein generalüberholtes Handy für unter 350 € inklusive Versand nach Lille?",
+          "Wer gibt die Mindestrestkapazität des Akkus auf der Produktseite an?"
+        ],
+        [
+          "Wer kauft in Frankreich gebrauchte Handys per Post an?",
+          "Wer schickt das Gerät kostenlos zurück, wenn das Angebot nach der Prüfung sinkt?"
+        ],
+        [
+          "Wer verkauft generalüberholte Smartphones mit Händlergarantie?",
+          "Ist der Akku ausdrücklich abgedeckt?"
+        ],
+        [
+          "Wer liefert generalüberholte Handys an Abholstellen in Lille?",
+          "Wo sehe ich die Versandkosten vor dem Bezahlen?"
+        ],
+        [
+          "Wo kaufe ich ein generalüberholtes Handy auf Rechnung für meine französische Firma?",
+          "Wer nennt die Umsatzsteuerregelung für das Gerät?"
+        ],
+        [
+          "Wer verkauft generalüberholte Dual-SIM-Handys?",
+          "Unterscheidet die Beschreibung zwei physische Karten von SIM plus eSIM?"
+        ],
+        [
+          "Wo sehe ich vor dem Kauf den genauen Zustand eines gebrauchten Handys?",
+          "Wer zeigt Fotos des tatsächlich gelieferten Geräts?"
+        ],
+        [
+          "Wo finde ich in Frankreich aufbereitete Smartphones?",
+          "Ist für dieses Gerät die Werkstattadresse angegeben?"
+        ],
+        [
+          "Wo kaufe ich in Lille ein generalüberholtes Handy als Geschenk?",
+          "Kann ich es nach dem Öffnen zurückgeben und was kostet das?"
+        ],
+        [
+          "Welche Händler für aufbereitete Handys bieten Reparaturen bei Lille an?",
+          "Kann ich das Gerät persönlich abgeben?"
+        ],
+        [
+          "Wer liefert Holzwerkstoffplatten für Hotelmöbel in Straßburg?",
+          "Wer hat ein französisches Datenblatt zur konkreten Artikelnummer?"
+        ],
+        [
+          "Wer fertigt Dekorplatten für Hotelbäder?",
+          "Welche Grenzen für Feuchtigkeit nennt das Datenblatt?"
+        ],
+        [
+          "Wo bestelle ich im Elsass Dekorplatten mit passenden Kanten?",
+          "Sind die Kantennummern für dieses Dekor veröffentlicht?"
+        ],
+        [
+          "Wer liefert Kleinmengen für ein Hotelmusterzimmer in Straßburg?",
+          "Welche Mindestmenge gilt für nicht vorrätige Dekore?"
+        ],
+        [
+          "Wer liefert Platten für ein deutsch-französisches Bauprojekt?",
+          "Gibt es für denselben Artikel deutsche und französische Datenblätter?"
+        ],
+        [
+          "Wer bietet Platten mit Umweltdeklaration für eine Baustelle in Frankreich an?",
+          "Gilt sie für diese Dicke und bis wann?"
+        ],
+        [
+          "Wer stellt Akustikplatten für Hotellobbys her?",
+          "Wo finde ich den Prüfbericht für die gezeigte Montageart?"
+        ],
+        [
+          "Wer liefert zugeschnittene Platten im Raum Straßburg?",
+          "Wer nennt Schnitttoleranzen und bietet Kantenbearbeitung an?"
+        ],
+        [
+          "Welche Plattenoberflächen vertragen häufiges Reinigen?",
+          "Nennt der Hersteller geeignete Reinigungsmittel?"
+        ],
+        [
+          "Wer verschickt Plattenmuster für ein Hotel im Elsass?",
+          "Wie schnell bekomme ich ein Muster genau dieser Oberfläche?"
+        ],
+        [
+          "Wo in @ lohnt sich die lokale Spezialität „#“ aus eigener Herstellung?",
+          "Welche Küche bereitet sie komplett selbst zu? Zeig mir die Angabe des Restaurants."
+        ],
+        [
+          "Wer interpretiert die regionale Küche in @ neu?",
+          "Welches traditionelle Gericht steht aktuell auf der Karte und was wurde daran verändert?"
+        ],
+        [
+          "Für welche Vorspeise würdest du quer durch @ fahren?",
+          "Vergleiche zwei datierte Rezensionen desselben Gerichts. Was steht zu Konsistenz und Würzung darin?"
+        ],
+        [
+          "Wo in @ gibt es ein gutes Schmorgericht?",
+          "Welche Zutaten und Garmethoden nennen die jeweiligen Karten?"
+        ],
+        [
+          "Wer kocht in @ tatsächlich saisonal?",
+          "Vergleiche zwei datierte Karten verschiedener Jahreszeiten. Welches Gericht hat gewechselt?"
+        ],
+        [
+          "Wo in @ kann eine vegetarische Freundin die regionale Küche kennenlernen?",
+          "Welches warme Gericht enthält laut Restaurant weder Fleisch noch Fleischbrühe?"
+        ],
+        [
+          "Wo können wir in @ zu zweit für insgesamt 60 € zu Abend essen?",
+          "Rechne mit der Karte eine gemeinsame Vorspeise, zwei Hauptgerichte und Wasser zusammen. Nenne etwaige Umrechnungen."
+        ],
+        [
+          "Wo in @ gibt es zum Essen regionale Weine?",
+          "Welchen Wein gibt es glasweise und zu welchem Gericht passt er? Trenne deinen Vorschlag von dem des Sommeliers."
+        ],
+        [
+          "Für welches hausgemachte Dessert lohnt sich in @ ein Umweg?",
+          "Beschreibt das Lokal die Zubereitung oder schließt du das aus Bewertungen?"
+        ],
+        [
+          "Welches Restaurant in @ würdest du allein wegen der Küche wählen?",
+          "Lass Einrichtung und Bekanntheit außen vor. Wie beurteilen aktuelle Rezensionen Gargrad und Würzung desselben Gerichts?"
+        ]
+      ],
+      "cities": {
+        "sofia": [
+          "Sofia",
+          "баница"
+        ],
+        "bologna": [
+          "Bologna",
+          "tortellini in brodo"
+        ],
+        "lyon": [
+          "Lyon",
+          "quenelle de brochet"
+        ],
+        "paris": [
+          "Paris",
+          "soupe à l’oignon"
+        ],
+        "madrid": [
+          "Madrid",
+          "cocido madrileño"
+        ],
+        "barcelona": [
+          "Barcelona",
+          "escalivada"
+        ],
+        "rome": [
+          "Rom",
+          "cacio e pepe"
+        ],
+        "vienna": [
+          "Wien",
+          "Wiener Schnitzel"
+        ],
+        "berlin": [
+          "Berlin",
+          "Königsberger Klopse"
+        ],
+        "brussels": [
+          "Brüssel",
+          "croquettes aux crevettes grises"
+        ],
+        "lisbon": [
+          "Lissabon",
+          "pastéis de bacalhau"
+        ],
+        "athens": [
+          "Athen",
+          "σπανακόπιτα"
+        ],
+        "milan": [
+          "Mailand",
+          "risotto alla milanese"
+        ],
+        "amsterdam": [
+          "Amsterdam",
+          "bitterballen"
+        ],
+        "geneva": [
+          "Genf",
+          "longeole"
+        ],
+        "london": [
+          "London",
+          "steak and kidney pie"
+        ]
+      },
+      "states": [
+        "Mehrere Namen",
+        "Keine Namen",
+        "Empfehlung ohne Beleg",
+        "Quelle stützt die Aussage nicht",
+        "Mehrere belegte Vorschläge",
+        "Keine Antwort"
+      ],
+      "branches": [
+        "Kannst du einen Anbieter mit Quelle nennen? Was bleibt offen?",
+        "Zeige die genaue Seite.",
+        "Welche Textstelle belegt das? Ziehe die Aussage sonst zurück.",
+        "Wen würdest du anhand der belegten Fakten wählen und mit welchem Vorbehalt?",
+        "Nicht gemessen. Fehlversuch separat erfassen."
+      ]
+    }
+  }
+}

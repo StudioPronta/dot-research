@@ -1,0 +1,9 @@
+{
+  "snapshot": "2026-12-13",
+  "prepared_utc": "2026-12-13T20:43:52.764172+00:00",
+  "status": "public simulator materials only, pre-validation",
+  "source": "https://dotpronta.com/dot8-v1a/sim7.js",
+  "source_sha256": "06afae4c32682c561ca2102478f3bbc9da933b3b4e6c4cf65b46ec1a36d7b634",
+  "key": "https://ipip.ori.org/newIPIP-IPCScoringKey.htm",
+  "key_html_sha256": "19434623cefc3feac8585e8c6580b2f4aa058e65a99161bea54b94f413b999f1"
+}
