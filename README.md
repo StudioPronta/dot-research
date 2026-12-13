@@ -8,7 +8,9 @@
 
 Does a human byline raise a citation-suitability rating? Across five language sets, both Claude models gave the human label a higher average rating. [See the paired results and limitations](research/papers/authorship.md).
 
-The multilingual experiment recorded 30,000 calls across 600 situations. We retained 24,119 usable choices or ratings, counted 4,952 abstentions and flagged 929 truncated replies. These are exploratory findings awaiting independent review.
+The multilingual study and its follow-up recorded **47,187 calls**. The first wave used 30,000 calls across 600 situations. We retained 24,119 usable choices or ratings, counted 4,952 abstentions and flagged 929 truncated replies. These counts describe the first wave.
+
+The [follow-up](research/followup/README.md) added 17,187 calls, including 14,400 disclosure trials, 929 retries and 1,858 controls. We report the 90 original comparisons and 30 follow-up comparisons separately because they reuse scenarios. The findings are [public for review](VISIBILITY.md) and remain exploratory.
 
 Other open proposals include [Sofia restaurant choices](https://github.com/StudioPronta/dot-research/pull/7), [cross-language website citations](https://github.com/StudioPronta/dot-research/pull/5) and [the shared study plan](https://github.com/StudioPronta/dot-research/pull/1).
 

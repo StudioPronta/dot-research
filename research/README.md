@@ -2,6 +2,8 @@
 
 Studio Pronta · 13 December 2026 · Exploratory working papers, version 0.2
 
+[Open for public review](../VISIBILITY.md) · 47,187 calls across two waves. The initial 30,000 calls and the 17,187 follow-up calls share scenarios. The earlier Haiku pilots are separate.
+
 | Start with a question | What we measured |
 |---|---|
 | [Who wrote this passage?](papers/recognition.md) | Five possible sources, with and without abstention |

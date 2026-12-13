@@ -8,9 +8,9 @@ These post hoc checks use the frozen inputs of 818b462. They do not constitute i
 
 [Disclosure counts](followup/outcomes.csv) distinguish target, other, tie, abstention and output cut. Decisive share excludes the last three categories. Bulgarian Sonnet had only eight complete cases for the primary reversal. Check native prompt interpretation before generalising. SP-27 and SP-28 use the separate [attribution data](data/recognition.csv) and have no multilingual contrast key.
 
-## Limits before release
+## Public review and remaining limits
 
-Keep the review materials private. Exclude private review notes, reviewer keys and participant data from any release. Rights, consent and audio governance remain open. The Sofia review remains on hold. Do not change its decision rule after inspecting scores. Independent human review, new models, native wording checks and an experiment varying each label separately require separate work. Prespecify future thresholds and primary outcomes before collection.
+This analysis is open for public review. Internal notes, reviewer keys and private participant data stay outside the public package. Rights, consent and audio governance remain open. The Sofia review remains on hold. Do not change its decision rule after inspecting scores. Independent human review, new models, native wording checks and an experiment varying each label separately require separate work. Prespecify future thresholds and primary outcomes before collection.
 
 ## Second revision · 13 December 2026
 

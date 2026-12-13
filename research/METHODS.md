@@ -70,7 +70,7 @@ Run python3 topic_checks.py, python3 render_review.py and python3 check_baseline
 
 The supplementary SP-42 contrast uses all planned responses. Average the four orders within case, then ten cases per topic and twelve topics per language. The same procedure applies separately to the five response states. Conditional target shares among decisive trials use pooled counts and are labelled separately. Changes in answer frequency can alter the balance even without a preference change. The 600 source records were checked against the unlabelled c000 prompts. In every case the target came from field a. Future designs should randomise target assignment before collection and vary the two labels independently.
 
-The case files identify the drafting model. No private Sofia response, unblinding key or raw job identifier is required for these checks. All additions were made after collection. The follow-up protocol remains verbatim to preserve its original date and endpoint.
+The case files identify the drafting model. No private Sofia response, unblinding key or raw job identifier is required for these checks. All additions were made after collection. The follow-up protocol appears verbatim below a public status note to preserve its original date and endpoint.
 
 The rating-state analysis pairs all 120 cases within each judge and corpus for each of six contrasts. Its three state indicators sum to one per trial. Each state change is averaged within topic and then across topics. Intervals are marginal and unadjusted. This analysis does not assume missing scores are random. No prompt manipulation isolated a possible personal-name interpretation of Claude.
 
