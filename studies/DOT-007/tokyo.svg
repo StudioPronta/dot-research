@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+<title id="title">Tokyo, Codex. Comparing ramen citations across languages</title>
+<desc id="description">Rows are Japanese runs and columns are English runs. An orange square marks a match. Only Japanese runs 2 to 5 paired with English run 1 share an exact URL. All pairs share a host.</desc>
+<rect width="1200" height="630" rx="22" fill="#121318"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="52" text-anchor="start" font-size="21" fill="#ff934d" font-weight="700">DOT RESEARCH    /    007</text>
+<text x="1150" y="52" text-anchor="end" font-size="19" fill="#c9cbd3" font-weight="600">TOKYO     ·     CODEX     ·     OCT 2026</text>
+<text x="48" y="122" text-anchor="start" font-size="47" fill="#faf6ee" font-weight="700">Same ramen search. Which sources carry over?</text>
+<text x="50" y="165" text-anchor="start" font-size="20" fill="#c9cbd3" font-weight="400">One square pairs a Japanese answer with an English answer. Orange means they share a citation at the level shown.</text>
+<text x="431" y="222" text-anchor="middle" font-size="20" fill="#c9cbd3" font-weight="600">English run</text>
+<text x="349" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">1</text>
+<text x="391" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">2</text>
+<text x="433" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">3</text>
+<text x="475" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">4</text>
+<text x="517" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">5</text>
+<text x="315" y="290" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 1</text>
+<rect x="331" y="266" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="373" y="266" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="415" y="266" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="457" y="266" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="499" y="266" width="36" height="36" rx="6" fill="#ff934d"/>
+<text x="315" y="332" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 2</text>
+<rect x="331" y="308" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="373" y="308" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="415" y="308" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="457" y="308" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="499" y="308" width="36" height="36" rx="6" fill="#ff934d"/>
+<text x="315" y="374" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 3</text>
+<rect x="331" y="350" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="373" y="350" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="415" y="350" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="457" y="350" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="499" y="350" width="36" height="36" rx="6" fill="#ff934d"/>
+<text x="315" y="416" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 4</text>
+<rect x="331" y="392" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="373" y="392" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="415" y="392" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="457" y="392" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="499" y="392" width="36" height="36" rx="6" fill="#ff934d"/>
+<text x="315" y="458" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 5</text>
+<rect x="331" y="434" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="373" y="434" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="415" y="434" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="457" y="434" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="499" y="434" width="36" height="36" rx="6" fill="#ff934d"/>
+<text x="50" y="309" text-anchor="start" font-size="30" fill="#faf6ee" font-weight="600">Same host</text>
+<text x="48" y="389" text-anchor="start" font-size="68" fill="#ff934d" font-weight="700">25/25</text>
+<text x="50" y="432" text-anchor="start" font-size="22" fill="#c9cbd3" font-weight="400">pairs match</text>
+<text x="1012" y="222" text-anchor="middle" font-size="20" fill="#c9cbd3" font-weight="600">English run</text>
+<text x="930" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">1</text>
+<text x="972" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">2</text>
+<text x="1014" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">3</text>
+<text x="1056" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">4</text>
+<text x="1098" y="253" text-anchor="middle" font-size="18" fill="#c9cbd3" font-weight="400">5</text>
+<text x="896" y="290" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 1</text>
+<rect x="912" y="266" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="954" y="266" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="996" y="266" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1038" y="266" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1080" y="266" width="36" height="36" rx="6" fill="#393e49"/>
+<text x="896" y="332" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 2</text>
+<rect x="912" y="308" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="954" y="308" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="996" y="308" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1038" y="308" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1080" y="308" width="36" height="36" rx="6" fill="#393e49"/>
+<text x="896" y="374" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 3</text>
+<rect x="912" y="350" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="954" y="350" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="996" y="350" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1038" y="350" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1080" y="350" width="36" height="36" rx="6" fill="#393e49"/>
+<text x="896" y="416" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 4</text>
+<rect x="912" y="392" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="954" y="392" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="996" y="392" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1038" y="392" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1080" y="392" width="36" height="36" rx="6" fill="#393e49"/>
+<text x="896" y="458" text-anchor="end" font-size="17" fill="#c9cbd3" font-weight="400">JA 5</text>
+<rect x="912" y="434" width="36" height="36" rx="6" fill="#ff934d"/>
+<rect x="954" y="434" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="996" y="434" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1038" y="434" width="36" height="36" rx="6" fill="#393e49"/>
+<rect x="1080" y="434" width="36" height="36" rx="6" fill="#393e49"/>
+<text x="631" y="309" text-anchor="start" font-size="30" fill="#faf6ee" font-weight="600">Exact URL</text>
+<text x="629" y="389" text-anchor="start" font-size="68" fill="#ff934d" font-weight="700">4/25</text>
+<text x="631" y="432" text-anchor="start" font-size="22" fill="#c9cbd3" font-weight="400">pairs match</text>
+<path d="M585 204V490 M50 514H1150" stroke="#42444f"/>
+<text x="50" y="558" text-anchor="start" font-size="24" fill="#faf6ee" font-weight="600">Five runs in each language produce 25 comparisons. They reuse the same ten answers.</text>
+<text x="50" y="600" text-anchor="start" font-size="19" fill="#c9cbd3" font-weight="400">TokenSave v3   /   Original analysis by Studio Pronta   /   Exploratory draft</text>
+</g></svg>
