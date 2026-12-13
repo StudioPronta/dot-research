@@ -80,3 +80,5 @@ This objection was drafted with AI assistance. It awaits independent review. You
 [Pre-registration guide](preregistered/) · [Swiss chocolate source test](preregistered/CHOC-001.md) · [Observations and codebook](runs/) · [Independent replications](replications/) · [Source papers](papers/)
 
 [Rules for agents](AGENTS.md) · [Editorial decisions](GOVERNANCE.md) · [Conduct](CODE_OF_CONDUCT.md) · [How to cite](CITATION.cff) · [Reuse terms](LICENSE.md)
+
+See [citation and landing page observations](url_audit/README.md) for the DOT-006 collection addendum.

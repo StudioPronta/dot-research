@@ -8,12 +8,16 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 from statistics import mean
-from urllib.parse import urlsplit
+import sys
 
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from url_audit.record import observation, validate as validate_url
+from url_audit.summary import counts
+
 VERSION = "0.1.0"
 PLAN = ROOT / "questions" / f"plan-v{VERSION}.jsonl"
 MARKETS = {"CH": ("Geneva", "fr"), "IT": ("Bologna", "it"), "BG": ("Sofia", "bg")}
@@ -83,6 +87,12 @@ def check():
     return rows
 
 
+def citation_records(row):
+    if "citation_observations" in row:
+        return row["citation_observations"]
+    return [observation(url) for url in row["citations"]]
+
+
 def validate(rows, plan):
     """Allow explicit errors but no silent omissions, substitutions or mixed settings."""
     require(len(rows) == len(plan) and len(rows) > 0, "One row required per assignment")
@@ -96,10 +106,11 @@ def validate(rows, plan):
         require(previous is None or timestamp >= previous, "Time moved backwards")
         previous = timestamp
         require(set(r["recommendations"]) <= set(r["mentions"]), "Unknown venue ID")
-        for url in r["citations"]:
-            parts = urlsplit(url)
-            require(parts.hostname and not (parts.username or parts.password)
-                    and not parts.query and not parts.fragment, "Check public URL")
+        records = citation_records(r)
+        require([item["cited_url"] for item in records] == r["citations"],
+                "Expected one observation per citation in original order")
+        for item in records:
+            validate_url(item)
         require(not re.search(r"[\w.+-]+@[\w.-]+\.[a-zA-Z]{2,}|\b(?:sk-|ghp_)\w{10,}",
                               json.dumps(r, ensure_ascii=False)), "Review possible identifiers")
     return rows
@@ -140,7 +151,8 @@ def summarise(rows, plan):
         rest = [r["excess"] for r in report
                 if "excess" in r and r["case"].split(".")[-1] != intent]
         sensitivity[intent] = mean(rest) if rest else None
-    return dict(complete_cases=len(values), total_cases=len(report),
+    return dict(url_audit=counts(item for row in rows for item in citation_records(row)),
+                complete_cases=len(values), total_cases=len(report),
                 observed_range=[min(values), max(values)] if values else None,
                 omit_one_intent=sensitivity,
                 mean_excess=mean(values) if values else None, cases=report)

@@ -192,6 +192,140 @@
     },
     "privacy_reviewed": {
       "const": true
+    },
+    "citation_observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cited_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+$"
+          },
+          "landing_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "query_parameters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "value"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "filter_parameters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "value"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "observed_at_utc": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "context": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rendered_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cited_render_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "content_differs": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "control_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "control_landing_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "control_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "filter_differs": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "observed",
+              "unobserved"
+            ]
+          }
+        },
+        "required": [
+          "cited_url",
+          "landing_url",
+          "query_parameters",
+          "filter_parameters",
+          "observed_at_utc",
+          "context",
+          "rendered_sha256",
+          "cited_render_sha256",
+          "content_differs",
+          "control_url",
+          "control_landing_url",
+          "control_sha256",
+          "filter_differs",
+          "status"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

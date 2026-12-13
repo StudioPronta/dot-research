@@ -75,3 +75,22 @@ class Pilot(unittest.TestCase):
         self.assertEqual(len(forms), 8)
         for path in forms + [ROOT / "CITATION.cff"]:
             self.assertTrue(yaml.safe_load(path.read_text(encoding="utf-8")))
+
+    def test_url_evidence(self):
+        from url_audit.record import capture
+        link = "https://x.test/list?city=Tokyo&station_id=1"
+        self.rows[0]["citations"] = [link]
+        earlier = summarise(self.rows, self.plan)
+        self.assertEqual(earlier["url_audit"]["query_vs_control"]["unknown"], 1)
+        item = capture(link, link, "2026-12-13T10:00:00Z", "fixture", "A",
+                       control_landing_url="https://x.test/list", control_text="A B")
+        self.rows[0]["citation_observations"] = [item]
+        later = summarise(self.rows, self.plan)
+        self.assertEqual(later["url_audit"]["query_vs_control"]["different"], 1)
+        self.assertEqual(later["mean_excess"], earlier["mean_excess"])
+        item["filter_differs"] = False
+        with self.assertRaises(ValueError):
+            validate(self.rows, self.plan)
+        self.rows[0]["citation_observations"] = []
+        with self.assertRaises(ValueError):
+            validate(self.rows, self.plan)

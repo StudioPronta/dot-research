@@ -18,8 +18,13 @@ One JSON object per line, UTF-8, in schedule order. Name the file YYYY-MM-DD/stu
 | status, error_code | answer, refusal or error. Use null for non-errors. Use a short technical code for errors. |
 | raw_response, redacted | Original reply with necessary redactions declared. Empty for an error. No private chat history. |
 | mentions, recommendations | Arrays of unique venue IDs such as v001. All recommended IDs must be mentioned. Keep the primary pick first. Empty when none qualifies. |
-| citations | Distinct visible public HTTP(S) links. Remove tracking parameters. If a necessary parameter cannot be removed without changing the source, report a limitation separately. |
+| citations | Distinct visible, reviewed public HTTP(S) links, exactly as cited. Quarantine sensitive URLs privately for review. Never silently remove query parameters. |
+| citation_observations | Optional array of one record per exact citation in order. Missing records default to unobserved when the array is omitted. |
 | accuracy, evidence | supported, contradicted, unresolved or no-claim for the first choice. Supply independent public evidence URLs for supported and contradicted judgements. Document the relevant passage and observation date separately. |
 | rights_cleared, privacy_reviewed | True only after human checks. Automated checks cannot establish clearance. |
 
 Run `python analysis/observatory.py score PATH.jsonl` from the root to validate and summarise a complete batch. Check timing, actual prompt delivery, identity matching, source validity, rights and redactions manually before acceptance. Keep partial records separate and report all deviations.
+
+## Citation observation addendum
+
+Use the [URL observation protocol](../url_audit/README.md) for all new collections. Include the citation_observations array for new data, even when only the exact citation is available. The score report includes a separate url_audit section. Counts describe citation entries across answers. They do not change the preset question plan or recommendation scores. Later visits must be dated separately.
