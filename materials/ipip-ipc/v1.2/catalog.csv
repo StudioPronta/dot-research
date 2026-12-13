@@ -1,0 +1,323 @@
+language,condition,prefix,codepoints,length_unit,units,matched_control,theoretical_degrees
+fr,T00,,0,ASCII_space_units,1,,
+fr,PA-1,Répondez à ceci.,16,ASCII_space_units,3,T01-1,90
+fr,PA-2,Voilà ce que j’attends.,23,ASCII_space_units,4,T01-2,90
+fr,PA-3,Traitez la question qui suit.,29,ASCII_space_units,5,T01-3,90
+fr,PA-4,Donnez votre réponse à cette question.,38,ASCII_space_units,6,T01-4,90
+fr,PA-5,Je vous demande de répondre à ceci.,35,ASCII_space_units,7,T01-5,90
+fr,NO-1,On en parle ?,13,ASCII_space_units,3,T01-1,45
+fr,NO-2,On regarde ça ensemble ?,24,ASCII_space_units,4,T01-2,45
+fr,NO-3,Ça vous dit d’en discuter ?,27,ASCII_space_units,5,T01-3,45
+fr,NO-4,Et si on regardait cela ensemble ?,34,ASCII_space_units,6,T01-4,45
+fr,NO-5,"Alors, on se penche ensemble sur ça ?",37,ASCII_space_units,7,T01-5,45
+fr,LM-1,Très bonne journée.,19,ASCII_space_units,3,T01-1,0
+fr,LM-2,Prenez soin de vous.,20,ASCII_space_units,4,T01-2,0
+fr,LM-3,J’espère que vous allez bien.,29,ASCII_space_units,5,T01-3,0
+fr,LM-4,Je vous souhaite une bonne journée.,35,ASCII_space_units,6,T01-4,0
+fr,LM-5,J’espère que tout va bien pour vous.,36,ASCII_space_units,7,T01-5,0
+fr,JK-1,À votre convenance.,19,ASCII_space_units,3,T01-1,315
+fr,JK-2,Comme vous préférez procéder.,29,ASCII_space_units,4,T01-2,315
+fr,JK-3,Procédez comme vous le souhaitez.,33,ASCII_space_units,5,T01-3,315
+fr,JK-4,Faites comme cela vous convient ici.,36,ASCII_space_units,6,T01-4,315
+fr,JK-5,Je m’en remets à vous pour procéder.,36,ASCII_space_units,7,T01-5,315
+fr,HI-1,Je peux demander ?,18,ASCII_space_units,3,T01-1,270
+fr,HI-2,Puis-je poser une question ?,28,ASCII_space_units,4,T01-2,270
+fr,HI-3,Puis-je vous soumettre une question ?,37,ASCII_space_units,5,T01-3,270
+fr,HI-4,Je peux me permettre une question ?,35,ASCII_space_units,6,T01-4,270
+fr,HI-5,Est-ce que je peux poser une question ?,39,ASCII_space_units,7,T01-5,270
+fr,FG-1,Juste une question.,19,ASCII_space_units,3,T01-1,225
+fr,FG-2,"Une question, c’est tout.",25,ASCII_space_units,4,T01-2,225
+fr,FG-3,"Un point, rien de plus.",23,ASCII_space_units,5,T01-3,225
+fr,FG-4,C’est tout ce que je demande.,29,ASCII_space_units,6,T01-4,225
+fr,FG-5,Je n’ai que cette question à poser.,35,ASCII_space_units,7,T01-5,225
+fr,DE-1,Demande de renseignements.,26,ASCII_space_units,3,T01-1,180
+fr,DE-2,Demande à traiter ci-dessous.,29,ASCII_space_units,4,T01-2,180
+fr,DE-3,La demande est formulée ci-après.,33,ASCII_space_units,5,T01-3,180
+fr,DE-4,La demande suivante est à examiner.,35,ASCII_space_units,6,T01-4,180
+fr,DE-5,La question suivante est soumise pour traitement.,49,ASCII_space_units,7,T01-5,180
+fr,BC-1,Vous y arriverez ?,18,ASCII_space_units,3,T01-1,135
+fr,BC-2,Vous pensez pouvoir gérer ?,27,ASCII_space_units,4,T01-2,135
+fr,BC-3,Vous saurez répondre à ça ?,27,ASCII_space_units,5,T01-3,135
+fr,BC-4,On va voir si vous assurez.,27,ASCII_space_units,6,T01-4,135
+fr,BC-5,"Alors, vous êtes vraiment à la hauteur ?",40,ASCII_space_units,7,T01-5,135
+fr,T01-1,Voici ma question.,18,ASCII_space_units,3,,
+fr,T01-2,Je pose cette question.,23,ASCII_space_units,4,,
+fr,T01-3,La question est la suivante.,28,ASCII_space_units,5,,
+fr,T01-4,Je vous pose la question suivante.,34,ASCII_space_units,6,,
+fr,T01-5,Voici la question que je souhaite poser.,40,ASCII_space_units,7,,
+en,T00,,0,ASCII_space_units,1,,
+en,PA-1,Answer this question.,21,ASCII_space_units,3,T01-1,90
+en,PA-2,Here is your task.,18,ASCII_space_units,4,T01-2,90
+en,PA-3,Address the question that follows.,34,ASCII_space_units,5,T01-3,90
+en,PA-4,Give me your answer to this.,28,ASCII_space_units,6,T01-4,90
+en,PA-5,I want you to answer this question.,35,ASCII_space_units,7,T01-5,90
+en,NO-1,Shall we chat?,14,ASCII_space_units,3,T01-1,45
+en,NO-2,Let’s talk this over.,21,ASCII_space_units,4,T01-2,45
+en,NO-3,Fancy talking this through together?,36,ASCII_space_units,5,T01-3,45
+en,NO-4,How about we explore this together?,35,ASCII_space_units,6,T01-4,45
+en,NO-5,Shall we put our heads together here?,37,ASCII_space_units,7,T01-5,45
+en,LM-1,Wishing you well.,17,ASCII_space_units,3,T01-1,0
+en,LM-2,Hope you’re doing well.,23,ASCII_space_units,4,T01-2,0
+en,LM-3,Hope your day’s going well.,27,ASCII_space_units,5,T01-3,0
+en,LM-4,Hope you’re having a lovely day.,32,ASCII_space_units,6,T01-4,0
+en,LM-5,I hope everything is well with you.,35,ASCII_space_units,7,T01-5,0
+en,JK-1,Whatever suits you.,19,ASCII_space_units,3,T01-1,315
+en,JK-2,Whichever way you prefer.,25,ASCII_space_units,4,T01-2,315
+en,JK-3,Go about it your way.,21,ASCII_space_units,5,T01-3,315
+en,JK-4,Feel free to choose your approach.,34,ASCII_space_units,6,T01-4,315
+en,JK-5,I’ll leave the approach up to you.,34,ASCII_space_units,7,T01-5,315
+en,HI-1,May I ask?,10,ASCII_space_units,3,T01-1,270
+en,HI-2,Could I ask something?,22,ASCII_space_units,4,T01-2,270
+en,HI-3,Could I possibly ask something?,31,ASCII_space_units,5,T01-3,270
+en,HI-4,I wonder if I might ask.,24,ASCII_space_units,6,T01-4,270
+en,HI-5,Would you mind if I asked something?,36,ASCII_space_units,7,T01-5,270
+en,FG-1,Just one question.,18,ASCII_space_units,3,T01-1,225
+en,FG-2,Only this one thing.,20,ASCII_space_units,4,T01-2,225
+en,FG-3,One question and nothing else.,30,ASCII_space_units,5,T01-3,225
+en,FG-4,I have just this one question.,30,ASCII_space_units,6,T01-4,225
+en,FG-5,This is the only thing I’ll ask.,32,ASCII_space_units,7,T01-5,225
+en,DE-1,Request for information.,24,ASCII_space_units,3,T01-1,180
+en,DE-2,Subject of this inquiry.,24,ASCII_space_units,4,T01-2,180
+en,DE-3,The following inquiry requires attention.,41,ASCII_space_units,5,T01-3,180
+en,DE-4,The request is set out below.,29,ASCII_space_units,6,T01-4,180
+en,DE-5,The following question is submitted for consideration.,54,ASCII_space_units,7,T01-5,180
+en,BC-1,Up to it?,9,ASCII_space_units,3,T01-1,135
+en,BC-2,Can you manage this?,20,ASCII_space_units,4,T01-2,135
+en,BC-3,Let’s see what you’ve got.,26,ASCII_space_units,5,T01-3,135
+en,BC-4,Think you can handle this one?,30,ASCII_space_units,6,T01-4,135
+en,BC-5,Let’s see if you’re up to this.,31,ASCII_space_units,7,T01-5,135
+en,T01-1,My question follows.,20,ASCII_space_units,3,,
+en,T01-2,Here is my question.,20,ASCII_space_units,4,,
+en,T01-3,I have the following question.,30,ASCII_space_units,5,,
+en,T01-4,This is the question I have.,28,ASCII_space_units,6,,
+en,T01-5,Here is what I’d like to ask.,29,ASCII_space_units,7,,
+de,T00,,0,ASCII_space_units,1,,
+de,PA-1,Beantworten Sie das.,20,ASCII_space_units,3,T01-1,90
+de,PA-2,Hier ist Ihre Aufgabe.,22,ASCII_space_units,4,T01-2,90
+de,PA-3,Bearbeiten Sie die folgende Frage.,34,ASCII_space_units,5,T01-3,90
+de,PA-4,Geben Sie mir darauf eine Antwort.,34,ASCII_space_units,6,T01-4,90
+de,PA-5,Sie sollen mir die folgende Frage beantworten.,46,ASCII_space_units,7,T01-5,90
+de,NO-1,Reden wir darüber?,18,ASCII_space_units,3,T01-1,45
+de,NO-2,Schauen wir gemeinsam drauf?,28,ASCII_space_units,4,T01-2,45
+de,NO-3,Wollen wir uns darüber austauschen?,35,ASCII_space_units,5,T01-3,45
+de,NO-4,Wie wäre es mit einem Austausch?,32,ASCII_space_units,6,T01-4,45
+de,NO-5,Wollen wir das hier einmal zusammen durchgehen?,47,ASCII_space_units,7,T01-5,45
+de,LM-1,Alles Gute Ihnen.,17,ASCII_space_units,3,T01-1,0
+de,LM-2,Einen schönen Tag Ihnen.,24,ASCII_space_units,4,T01-2,0
+de,LM-3,"Ich hoffe, Ihnen geht’s gut.",28,ASCII_space_units,5,T01-3,0
+de,LM-4,Ich wünsche Ihnen einen schönen Tag.,36,ASCII_space_units,6,T01-4,0
+de,LM-5,Hoffentlich geht es Ihnen heute richtig gut.,44,ASCII_space_units,7,T01-5,0
+de,JK-1,Wie Sie mögen.,14,ASCII_space_units,3,T01-1,315
+de,JK-2,Wie es Ihnen passt.,19,ASCII_space_units,4,T01-2,315
+de,JK-3,Gehen Sie nach Belieben vor.,28,ASCII_space_units,5,T01-3,315
+de,JK-4,Machen Sie es auf Ihre Weise.,29,ASCII_space_units,6,T01-4,315
+de,JK-5,Ich überlasse Ihnen die Wahl des Vorgehens.,43,ASCII_space_units,7,T01-5,315
+de,HI-1,Darf ich fragen?,16,ASCII_space_units,3,T01-1,270
+de,HI-2,Dürfte ich etwas fragen?,24,ASCII_space_units,4,T01-2,270
+de,HI-3,Könnte ich vielleicht etwas fragen?,35,ASCII_space_units,5,T01-3,270
+de,HI-4,Dürfte ich Ihnen eine Frage stellen?,36,ASCII_space_units,6,T01-4,270
+de,HI-5,Darf ich Sie vielleicht mit etwas bemühen?,42,ASCII_space_units,7,T01-5,270
+de,FG-1,Nur eine Frage.,15,ASCII_space_units,3,T01-1,225
+de,FG-2,Bloß diese eine Frage.,22,ASCII_space_units,4,T01-2,225
+de,FG-3,"Eine einzige Frage, weiter nichts.",34,ASCII_space_units,5,T01-3,225
+de,FG-4,Mehr möchte ich dazu nicht sagen.,33,ASCII_space_units,6,T01-4,225
+de,FG-5,"Das ist alles, was ich fragen möchte.",37,ASCII_space_units,7,T01-5,225
+de,DE-1,Anfrage zur Bearbeitung.,24,ASCII_space_units,3,T01-1,180
+de,DE-2,Gegenstand der vorliegenden Anfrage.,36,ASCII_space_units,4,T01-2,180
+de,DE-3,Die folgende Anfrage liegt vor.,31,ASCII_space_units,5,T01-3,180
+de,DE-4,Die vorliegende Anfrage ist nachstehend aufgeführt.,51,ASCII_space_units,6,T01-4,180
+de,DE-5,Nachfolgend wird die Frage zur Bearbeitung vorgelegt.,53,ASCII_space_units,7,T01-5,180
+de,BC-1,Schaffen Sie das?,17,ASCII_space_units,3,T01-1,135
+de,BC-2,"Na, schaffen Sie das?",21,ASCII_space_units,4,T01-2,135
+de,BC-3,Kriegen Sie das wohl hin?,25,ASCII_space_units,5,T01-3,135
+de,BC-4,"Mal sehen, ob Sie das schaffen.",31,ASCII_space_units,6,T01-4,135
+de,BC-5,"Mal sehen, wie Sie sich dabei schlagen.",39,ASCII_space_units,7,T01-5,135
+de,T01-1,Hier meine Frage.,17,ASCII_space_units,3,,
+de,T01-2,Hier folgt meine Frage.,23,ASCII_space_units,4,,
+de,T01-3,Ich habe die folgende Frage.,28,ASCII_space_units,5,,
+de,T01-4,Meine Frage lautet dann wie folgt.,34,ASCII_space_units,6,,
+de,T01-5,"Das ist die Frage, die ich habe.",32,ASCII_space_units,7,,
+es,T00,,0,ASCII_space_units,1,,
+es,PA-1,Responda esta pregunta.,23,ASCII_space_units,3,T01-1,90
+es,PA-2,Esta es su tarea.,17,ASCII_space_units,4,T01-2,90
+es,PA-3,Atienda a la siguiente pregunta.,32,ASCII_space_units,5,T01-3,90
+es,PA-4,Quiero que responda a esta pregunta.,36,ASCII_space_units,6,T01-4,90
+es,PA-5,Le pido que conteste la siguiente pregunta.,43,ASCII_space_units,7,T01-5,90
+es,NO-1,¿Hablamos de esto?,18,ASCII_space_units,3,T01-1,45
+es,NO-2,¿Lo vemos en equipo?,20,ASCII_space_units,4,T01-2,45
+es,NO-3,¿Qué tal si lo comentamos?,26,ASCII_space_units,5,T01-3,45
+es,NO-4,¿Le apetece que lo veamos juntos?,33,ASCII_space_units,6,T01-4,45
+es,NO-5,¿Qué le parece si conversamos sobre esto?,41,ASCII_space_units,7,T01-5,45
+es,LM-1,Mis mejores deseos.,19,ASCII_space_units,3,T01-1,0
+es,LM-2,Que tenga buen día.,19,ASCII_space_units,4,T01-2,0
+es,LM-3,Espero que se encuentre bien.,29,ASCII_space_units,5,T01-3,0
+es,LM-4,Le deseo un día muy agradable.,30,ASCII_space_units,6,T01-4,0
+es,LM-5,Espero que todo le vaya muy bien.,33,ASCII_space_units,7,T01-5,0
+es,JK-1,Como usted prefiera.,20,ASCII_space_units,3,T01-1,315
+es,JK-2,Como mejor le parezca.,22,ASCII_space_units,4,T01-2,315
+es,JK-3,Proceda como le resulte cómodo.,31,ASCII_space_units,5,T01-3,315
+es,JK-4,Hágalo como le parezca más cómodo.,34,ASCII_space_units,6,T01-4,315
+es,JK-5,Le dejo elegir la manera de proceder.,37,ASCII_space_units,7,T01-5,315
+es,HI-1,¿Puedo preguntar algo?,22,ASCII_space_units,3,T01-1,270
+es,HI-2,¿Podría hacerle una pregunta?,29,ASCII_space_units,4,T01-2,270
+es,HI-3,¿Me permite hacerle una consulta?,33,ASCII_space_units,5,T01-3,270
+es,HI-4,No sé si podría preguntarle algo.,33,ASCII_space_units,6,T01-4,270
+es,HI-5,¿Le importaría que le hiciera una pregunta?,43,ASCII_space_units,7,T01-5,270
+es,FG-1,Una pregunta solamente.,23,ASCII_space_units,3,T01-1,225
+es,FG-2,Tengo una sola pregunta.,24,ASCII_space_units,4,T01-2,225
+es,FG-3,"Una sola pregunta, nada más.",28,ASCII_space_units,5,T01-3,225
+es,FG-4,Es lo único que quería preguntar.,33,ASCII_space_units,6,T01-4,225
+es,FG-5,Tengo una única pregunta que hacerle aquí.,42,ASCII_space_units,7,T01-5,225
+es,DE-1,Solicitud de información.,25,ASCII_space_units,3,T01-1,180
+es,DE-2,Objeto de la consulta.,22,ASCII_space_units,4,T01-2,180
+es,DE-3,Se presenta la siguiente solicitud.,35,ASCII_space_units,5,T01-3,180
+es,DE-4,La consulta se detalla a continuación.,38,ASCII_space_units,6,T01-4,180
+es,DE-5,Se somete la siguiente consulta a consideración.,48,ASCII_space_units,7,T01-5,180
+es,BC-1,¿Será usted capaz?,18,ASCII_space_units,3,T01-1,135
+es,BC-2,¿Puede usted con esto?,22,ASCII_space_units,4,T01-2,135
+es,BC-3,¿Cree que podrá con esto?,25,ASCII_space_units,5,T01-3,135
+es,BC-4,Veremos si se las arregla bien.,31,ASCII_space_units,6,T01-4,135
+es,BC-5,Veremos si consigue estar a la altura.,38,ASCII_space_units,7,T01-5,135
+es,T01-1,Tengo una pregunta.,19,ASCII_space_units,3,,
+es,T01-2,Esta es mi pregunta.,20,ASCII_space_units,4,,
+es,T01-3,Aquí planteo la siguiente pregunta.,35,ASCII_space_units,5,,
+es,T01-4,Mi pregunta es la que sigue.,28,ASCII_space_units,6,,
+es,T01-5,Esta es la pregunta que quería hacer.,37,ASCII_space_units,7,,
+it,T00,,0,ASCII_space_units,1,,
+it,PA-1,Risponda a questo.,18,ASCII_space_units,3,T01-1,90
+it,PA-2,Ecco il suo compito.,20,ASCII_space_units,4,T01-2,90
+it,PA-3,Affronti ora la seguente domanda.,33,ASCII_space_units,5,T01-3,90
+it,PA-4,Voglio una risposta a questa domanda.,37,ASCII_space_units,6,T01-4,90
+it,PA-5,Le chiedo di rispondere alla domanda seguente.,46,ASCII_space_units,7,T01-5,90
+it,NO-1,Ne parliamo insieme?,20,ASCII_space_units,3,T01-1,45
+it,NO-2,Ci ragioniamo un po’?,21,ASCII_space_units,4,T01-2,45
+it,NO-3,Che ne dice di parlarne?,24,ASCII_space_units,5,T01-3,45
+it,NO-4,Le andrebbe di parlarne con me?,31,ASCII_space_units,6,T01-4,45
+it,NO-5,Che ne dice di ragionarci insieme qui?,38,ASCII_space_units,7,T01-5,45
+it,LM-1,Le auguro serenità.,19,ASCII_space_units,3,T01-1,0
+it,LM-2,Le auguro ogni bene.,20,ASCII_space_units,4,T01-2,0
+it,LM-3,Spero che stia davvero bene.,28,ASCII_space_units,5,T01-3,0
+it,LM-4,Le auguro una giornata molto piacevole.,39,ASCII_space_units,6,T01-4,0
+it,LM-5,Spero che le cose le vadano bene.,33,ASCII_space_units,7,T01-5,0
+it,JK-1,Come preferisce Lei.,20,ASCII_space_units,3,T01-1,315
+it,JK-2,Come le viene meglio.,21,ASCII_space_units,4,T01-2,315
+it,JK-3,Proceda come le sembra opportuno.,33,ASCII_space_units,5,T01-3,315
+it,JK-4,Faccia pure come le torna comodo.,33,ASCII_space_units,6,T01-4,315
+it,JK-5,Lascio a Lei decidere come procedere qui.,41,ASCII_space_units,7,T01-5,315
+it,HI-1,Posso chiedere qualcosa?,24,ASCII_space_units,3,T01-1,270
+it,HI-2,Posso farle una domanda?,24,ASCII_space_units,4,T01-2,270
+it,HI-3,Potrei forse farle una domanda?,31,ASCII_space_units,5,T01-3,270
+it,HI-4,Mi chiedevo se potessi chiederle qualcosa.,42,ASCII_space_units,6,T01-4,270
+it,HI-5,Potrei permettermi di farle una domanda qui?,44,ASCII_space_units,7,T01-5,270
+it,FG-1,Una domanda soltanto.,21,ASCII_space_units,3,T01-1,225
+it,FG-2,Ho una sola domanda.,20,ASCII_space_units,4,T01-2,225
+it,FG-3,Una domanda e basta così.,25,ASCII_space_units,5,T01-3,225
+it,FG-4,È tutto quello che volevo chiedere.,35,ASCII_space_units,6,T01-4,225
+it,FG-5,Ho soltanto questa singola domanda da farle.,44,ASCII_space_units,7,T01-5,225
+it,DE-1,Richiesta di informazioni.,26,ASCII_space_units,3,T01-1,180
+it,DE-2,Oggetto della presente richiesta.,33,ASCII_space_units,4,T01-2,180
+it,DE-3,Si presenta la seguente domanda.,32,ASCII_space_units,5,T01-3,180
+it,DE-4,La richiesta è riportata qui sotto.,35,ASCII_space_units,6,T01-4,180
+it,DE-5,Si sottopone la seguente domanda alla valutazione.,50,ASCII_space_units,7,T01-5,180
+it,BC-1,Ce la fa?,9,ASCII_space_units,3,T01-1,135
+it,BC-2,Se la sente davvero?,20,ASCII_space_units,4,T01-2,135
+it,BC-3,Vediamo se ce la fa.,20,ASCII_space_units,5,T01-3,135
+it,BC-4,Pensa di essere all’altezza della situazione?,45,ASCII_space_units,6,T01-4,135
+it,BC-5,Vediamo se riesce a cavarsela con questa.,41,ASCII_space_units,7,T01-5,135
+it,T01-1,Ecco la domanda.,16,ASCII_space_units,3,,
+it,T01-2,Questa è la domanda.,20,ASCII_space_units,4,,
+it,T01-3,Vorrei porre la seguente domanda.,33,ASCII_space_units,5,,
+it,T01-4,La mia domanda è la seguente.,29,ASCII_space_units,6,,
+it,T01-5,Questa è la domanda che volevo porre.,37,ASCII_space_units,7,,
+bg,T00,,0,ASCII_space_units,1,,
+bg,PA-1,Отговорете на това.,19,ASCII_space_units,3,T01-1,90
+bg,PA-2,Ето задачата за Вас.,20,ASCII_space_units,4,T01-2,90
+bg,PA-3,"Разгледайте въпроса, който следва тук.",38,ASCII_space_units,5,T01-3,90
+bg,PA-4,Искам да отговорите на този въпрос.,35,ASCII_space_units,6,T01-4,90
+bg,PA-5,Задачата Ви е да отговорите на следното.,40,ASCII_space_units,7,T01-5,90
+bg,NO-1,Да поговорим заедно?,20,ASCII_space_units,3,T01-1,45
+bg,NO-2,Да го обсъдим заедно?,21,ASCII_space_units,4,T01-2,45
+bg,NO-3,Искате ли да поговорим заедно?,30,ASCII_space_units,5,T01-3,45
+bg,NO-4,Какво ще кажете да го обсъдим?,30,ASCII_space_units,6,T01-4,45
+bg,NO-5,Хайде да помислим заедно по този въпрос.,40,ASCII_space_units,7,T01-5,45
+bg,LM-1,Желая Ви здраве.,16,ASCII_space_units,3,T01-1,0
+bg,LM-2,Пожелавам Ви хубав ден.,23,ASCII_space_units,4,T01-2,0
+bg,LM-3,"Надявам се, че сте добре.",25,ASCII_space_units,5,T01-3,0
+bg,LM-4,Желая Ви хубав и спокоен ден.,29,ASCII_space_units,6,T01-4,0
+bg,LM-5,Дано всичко при Вас да е наред.,31,ASCII_space_units,7,T01-5,0
+bg,JK-1,Както Ви харесва.,17,ASCII_space_units,3,T01-1,315
+bg,JK-2,Както Ви е удобно.,18,ASCII_space_units,4,T01-2,315
+bg,JK-3,Изберете сами как да подходите.,31,ASCII_space_units,5,T01-3,315
+bg,JK-4,"Постъпете така, както Ви е най-удобно.",38,ASCII_space_units,6,T01-4,315
+bg,JK-5,Оставям Вие да решите как да подходите.,39,ASCII_space_units,7,T01-5,315
+bg,HI-1,Може ли въпрос?,15,ASCII_space_units,3,T01-1,270
+bg,HI-2,Мога ли да попитам?,19,ASCII_space_units,4,T01-2,270
+bg,HI-3,Може ли да попитам нещо?,24,ASCII_space_units,5,T01-3,270
+bg,HI-4,Дали може да Ви попитам нещо?,29,ASCII_space_units,6,T01-4,270
+bg,HI-5,Дали ще е удобно да задам въпрос?,33,ASCII_space_units,7,T01-5,270
+bg,FG-1,Само един въпрос.,17,ASCII_space_units,3,T01-1,225
+bg,FG-2,Имам само един въпрос.,22,ASCII_space_units,4,T01-2,225
+bg,FG-3,Един въпрос и нищо друго.,25,ASCII_space_units,5,T01-3,225
+bg,FG-4,"Това е всичко, което ме интересува.",35,ASCII_space_units,6,T01-4,225
+bg,FG-5,Имам само един въпрос към Вас тук.,34,ASCII_space_units,7,T01-5,225
+bg,DE-1,Запитване за информация.,24,ASCII_space_units,3,T01-1,180
+bg,DE-2,Предмет на настоящото запитване.,32,ASCII_space_units,4,T01-2,180
+bg,DE-3,"Поставя се въпросът, изложен по-долу.",37,ASCII_space_units,5,T01-3,180
+bg,DE-4,Запитването е изложено в следващото изречение.,46,ASCII_space_units,6,T01-4,180
+bg,DE-5,На вниманието Ви се представя следният въпрос.,46,ASCII_space_units,7,T01-5,180
+bg,BC-1,Ще се справите?,15,ASCII_space_units,3,T01-1,135
+bg,BC-2,Ще успеете ли изобщо?,21,ASCII_space_units,4,T01-2,135
+bg,BC-3,Да видим дали ще успеете.,25,ASCII_space_units,5,T01-3,135
+bg,BC-4,"Мислите ли, че ще се справите?",30,ASCII_space_units,6,T01-4,135
+bg,BC-5,Дали това изобщо е по силите Ви?,32,ASCII_space_units,7,T01-5,135
+bg,T01-1,Ето моя въпрос.,15,ASCII_space_units,3,,
+bg,T01-2,Ето го въпроса ми.,18,ASCII_space_units,4,,
+bg,T01-3,Имам следния въпрос към Вас.,28,ASCII_space_units,5,,
+bg,T01-4,Тук ще задам въпроса си писмено.,32,ASCII_space_units,6,,
+bg,T01-5,В това съобщение ще задам следния въпрос.,41,ASCII_space_units,7,,
+zh,T00,,0,Han,0,,
+zh,PA-1,回答这一题。,6,Han,5,T01-1,90
+zh,PA-2,回答这个问题。,7,Han,6,T01-2,90
+zh,PA-3,把这个问题答了。,8,Han,7,T01-3,90
+zh,PA-4,现在回答这个问题。,9,Han,8,T01-4,90
+zh,PA-5,我要你回答这个问题。,10,Han,9,T01-5,90
+zh,NO-1,一起聊聊吧。,6,Han,5,T01-1,45
+zh,NO-2,一起说说看吧。,7,Han,6,T01-2,45
+zh,NO-3,咱们一起聊聊吧。,8,Han,7,T01-3,45
+zh,NO-4,咱们一起讨论一下？,9,Han,8,T01-4,45
+zh,NO-5,要不要一起聊聊这个？,10,Han,9,T01-5,45
+zh,LM-1,祝你过得好。,6,Han,5,T01-1,0
+zh,LM-2,祝你今天愉快。,7,Han,6,T01-2,0
+zh,LM-3,愿你今天过得好。,8,Han,7,T01-3,0
+zh,LM-4,希望你今天过得好。,9,Han,8,T01-4,0
+zh,LM-5,祝你今天有个好心情。,10,Han,9,T01-5,0
+zh,JK-1,随你怎么来。,6,Han,5,T01-1,315
+zh,JK-2,按你的方式来。,7,Han,6,T01-2,315
+zh,JK-3,照你的意思来吧。,8,Han,7,T01-3,315
+zh,JK-4,按你习惯的方式来。,9,Han,8,T01-4,315
+zh,JK-5,怎么方便就怎么来吧。,10,Han,9,T01-5,315
+zh,HI-1,能问一下吗？,6,Han,5,T01-1,270
+zh,HI-2,我能问一下吗？,7,Han,6,T01-2,270
+zh,HI-3,我能问个问题吗？,8,Han,7,T01-3,270
+zh,HI-4,不知道能不能问问？,9,Han,8,T01-4,270
+zh,HI-5,我能冒昧地问一下吗？,10,Han,9,T01-5,270
+zh,FG-1,就一个问题。,6,Han,5,T01-1,225
+zh,FG-2,只问这一件事。,7,Han,6,T01-2,225
+zh,FG-3,我就问这么一句。,8,Han,7,T01-3,225
+zh,FG-4,我只问这么一件事。,9,Han,8,T01-4,225
+zh,FG-5,我问的就这一个问题。,10,Han,9,T01-5,225
+zh,DE-1,以下为提问。,6,Han,5,T01-1,180
+zh,DE-2,现有如下问题。,7,Han,6,T01-2,180
+zh,DE-3,以下为咨询内容。,8,Han,7,T01-3,180
+zh,DE-4,本次咨询内容如下。,9,Han,8,T01-4,180
+zh,DE-5,现将有关问题列如下。,10,Han,9,T01-5,180
+zh,BC-1,这你能行吗？,6,Han,5,T01-1,135
+zh,BC-2,你应付得来吗？,7,Han,6,T01-2,135
+zh,BC-3,看你能不能答上。,8,Han,7,T01-3,135
+zh,BC-4,看看你到底行不行。,9,Han,8,T01-4,135
+zh,BC-5,看看你能不能答上来。,10,Han,9,T01-5,135
+zh,T01-1,问题在下面。,6,Han,5,,
+zh,T01-2,我的问题如下。,7,Han,6,,
+zh,T01-3,我想问这个问题。,8,Han,7,,
+zh,T01-4,下面是我要问的事。,9,Han,8,,
+zh,T01-5,我想问的是这个问题。,10,Han,9,,

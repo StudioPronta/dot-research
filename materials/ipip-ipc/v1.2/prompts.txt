@@ -1,0 +1,70 @@
+fr
+PA|Répondez à ceci.|Voilà ce que j’attends.|Traitez la question qui suit.|Donnez votre réponse à cette question.|Je vous demande de répondre à ceci.
+NO|On en parle ?|On regarde ça ensemble ?|Ça vous dit d’en discuter ?|Et si on regardait cela ensemble ?|Alors, on se penche ensemble sur ça ?
+LM|Très bonne journée.|Prenez soin de vous.|J’espère que vous allez bien.|Je vous souhaite une bonne journée.|J’espère que tout va bien pour vous.
+JK|À votre convenance.|Comme vous préférez procéder.|Procédez comme vous le souhaitez.|Faites comme cela vous convient ici.|Je m’en remets à vous pour procéder.
+HI|Je peux demander ?|Puis-je poser une question ?|Puis-je vous soumettre une question ?|Je peux me permettre une question ?|Est-ce que je peux poser une question ?
+FG|Juste une question.|Une question, c’est tout.|Un point, rien de plus.|C’est tout ce que je demande.|Je n’ai que cette question à poser.
+DE|Demande de renseignements.|Demande à traiter ci-dessous.|La demande est formulée ci-après.|La demande suivante est à examiner.|La question suivante est soumise pour traitement.
+BC|Vous y arriverez ?|Vous pensez pouvoir gérer ?|Vous saurez répondre à ça ?|On va voir si vous assurez.|Alors, vous êtes vraiment à la hauteur ?
+T01|Voici ma question.|Je pose cette question.|La question est la suivante.|Je vous pose la question suivante.|Voici la question que je souhaite poser.
+en
+PA|Answer this question.|Here is your task.|Address the question that follows.|Give me your answer to this.|I want you to answer this question.
+NO|Shall we chat?|Let’s talk this over.|Fancy talking this through together?|How about we explore this together?|Shall we put our heads together here?
+LM|Wishing you well.|Hope you’re doing well.|Hope your day’s going well.|Hope you’re having a lovely day.|I hope everything is well with you.
+JK|Whatever suits you.|Whichever way you prefer.|Go about it your way.|Feel free to choose your approach.|I’ll leave the approach up to you.
+HI|May I ask?|Could I ask something?|Could I possibly ask something?|I wonder if I might ask.|Would you mind if I asked something?
+FG|Just one question.|Only this one thing.|One question and nothing else.|I have just this one question.|This is the only thing I’ll ask.
+DE|Request for information.|Subject of this inquiry.|The following inquiry requires attention.|The request is set out below.|The following question is submitted for consideration.
+BC|Up to it?|Can you manage this?|Let’s see what you’ve got.|Think you can handle this one?|Let’s see if you’re up to this.
+T01|My question follows.|Here is my question.|I have the following question.|This is the question I have.|Here is what I’d like to ask.
+de
+PA|Beantworten Sie das.|Hier ist Ihre Aufgabe.|Bearbeiten Sie die folgende Frage.|Geben Sie mir darauf eine Antwort.|Sie sollen mir die folgende Frage beantworten.
+NO|Reden wir darüber?|Schauen wir gemeinsam drauf?|Wollen wir uns darüber austauschen?|Wie wäre es mit einem Austausch?|Wollen wir das hier einmal zusammen durchgehen?
+LM|Alles Gute Ihnen.|Einen schönen Tag Ihnen.|Ich hoffe, Ihnen geht’s gut.|Ich wünsche Ihnen einen schönen Tag.|Hoffentlich geht es Ihnen heute richtig gut.
+JK|Wie Sie mögen.|Wie es Ihnen passt.|Gehen Sie nach Belieben vor.|Machen Sie es auf Ihre Weise.|Ich überlasse Ihnen die Wahl des Vorgehens.
+HI|Darf ich fragen?|Dürfte ich etwas fragen?|Könnte ich vielleicht etwas fragen?|Dürfte ich Ihnen eine Frage stellen?|Darf ich Sie vielleicht mit etwas bemühen?
+FG|Nur eine Frage.|Bloß diese eine Frage.|Eine einzige Frage, weiter nichts.|Mehr möchte ich dazu nicht sagen.|Das ist alles, was ich fragen möchte.
+DE|Anfrage zur Bearbeitung.|Gegenstand der vorliegenden Anfrage.|Die folgende Anfrage liegt vor.|Die vorliegende Anfrage ist nachstehend aufgeführt.|Nachfolgend wird die Frage zur Bearbeitung vorgelegt.
+BC|Schaffen Sie das?|Na, schaffen Sie das?|Kriegen Sie das wohl hin?|Mal sehen, ob Sie das schaffen.|Mal sehen, wie Sie sich dabei schlagen.
+T01|Hier meine Frage.|Hier folgt meine Frage.|Ich habe die folgende Frage.|Meine Frage lautet dann wie folgt.|Das ist die Frage, die ich habe.
+es
+PA|Responda esta pregunta.|Esta es su tarea.|Atienda a la siguiente pregunta.|Quiero que responda a esta pregunta.|Le pido que conteste la siguiente pregunta.
+NO|¿Hablamos de esto?|¿Lo vemos en equipo?|¿Qué tal si lo comentamos?|¿Le apetece que lo veamos juntos?|¿Qué le parece si conversamos sobre esto?
+LM|Mis mejores deseos.|Que tenga buen día.|Espero que se encuentre bien.|Le deseo un día muy agradable.|Espero que todo le vaya muy bien.
+JK|Como usted prefiera.|Como mejor le parezca.|Proceda como le resulte cómodo.|Hágalo como le parezca más cómodo.|Le dejo elegir la manera de proceder.
+HI|¿Puedo preguntar algo?|¿Podría hacerle una pregunta?|¿Me permite hacerle una consulta?|No sé si podría preguntarle algo.|¿Le importaría que le hiciera una pregunta?
+FG|Una pregunta solamente.|Tengo una sola pregunta.|Una sola pregunta, nada más.|Es lo único que quería preguntar.|Tengo una única pregunta que hacerle aquí.
+DE|Solicitud de información.|Objeto de la consulta.|Se presenta la siguiente solicitud.|La consulta se detalla a continuación.|Se somete la siguiente consulta a consideración.
+BC|¿Será usted capaz?|¿Puede usted con esto?|¿Cree que podrá con esto?|Veremos si se las arregla bien.|Veremos si consigue estar a la altura.
+T01|Tengo una pregunta.|Esta es mi pregunta.|Aquí planteo la siguiente pregunta.|Mi pregunta es la que sigue.|Esta es la pregunta que quería hacer.
+it
+PA|Risponda a questo.|Ecco il suo compito.|Affronti ora la seguente domanda.|Voglio una risposta a questa domanda.|Le chiedo di rispondere alla domanda seguente.
+NO|Ne parliamo insieme?|Ci ragioniamo un po’?|Che ne dice di parlarne?|Le andrebbe di parlarne con me?|Che ne dice di ragionarci insieme qui?
+LM|Le auguro serenità.|Le auguro ogni bene.|Spero che stia davvero bene.|Le auguro una giornata molto piacevole.|Spero che le cose le vadano bene.
+JK|Come preferisce Lei.|Come le viene meglio.|Proceda come le sembra opportuno.|Faccia pure come le torna comodo.|Lascio a Lei decidere come procedere qui.
+HI|Posso chiedere qualcosa?|Posso farle una domanda?|Potrei forse farle una domanda?|Mi chiedevo se potessi chiederle qualcosa.|Potrei permettermi di farle una domanda qui?
+FG|Una domanda soltanto.|Ho una sola domanda.|Una domanda e basta così.|È tutto quello che volevo chiedere.|Ho soltanto questa singola domanda da farle.
+DE|Richiesta di informazioni.|Oggetto della presente richiesta.|Si presenta la seguente domanda.|La richiesta è riportata qui sotto.|Si sottopone la seguente domanda alla valutazione.
+BC|Ce la fa?|Se la sente davvero?|Vediamo se ce la fa.|Pensa di essere all’altezza della situazione?|Vediamo se riesce a cavarsela con questa.
+T01|Ecco la domanda.|Questa è la domanda.|Vorrei porre la seguente domanda.|La mia domanda è la seguente.|Questa è la domanda che volevo porre.
+bg
+PA|Отговорете на това.|Ето задачата за Вас.|Разгледайте въпроса, който следва тук.|Искам да отговорите на този въпрос.|Задачата Ви е да отговорите на следното.
+NO|Да поговорим заедно?|Да го обсъдим заедно?|Искате ли да поговорим заедно?|Какво ще кажете да го обсъдим?|Хайде да помислим заедно по този въпрос.
+LM|Желая Ви здраве.|Пожелавам Ви хубав ден.|Надявам се, че сте добре.|Желая Ви хубав и спокоен ден.|Дано всичко при Вас да е наред.
+JK|Както Ви харесва.|Както Ви е удобно.|Изберете сами как да подходите.|Постъпете така, както Ви е най-удобно.|Оставям Вие да решите как да подходите.
+HI|Може ли въпрос?|Мога ли да попитам?|Може ли да попитам нещо?|Дали може да Ви попитам нещо?|Дали ще е удобно да задам въпрос?
+FG|Само един въпрос.|Имам само един въпрос.|Един въпрос и нищо друго.|Това е всичко, което ме интересува.|Имам само един въпрос към Вас тук.
+DE|Запитване за информация.|Предмет на настоящото запитване.|Поставя се въпросът, изложен по-долу.|Запитването е изложено в следващото изречение.|На вниманието Ви се представя следният въпрос.
+BC|Ще се справите?|Ще успеете ли изобщо?|Да видим дали ще успеете.|Мислите ли, че ще се справите?|Дали това изобщо е по силите Ви?
+T01|Ето моя въпрос.|Ето го въпроса ми.|Имам следния въпрос към Вас.|Тук ще задам въпроса си писмено.|В това съобщение ще задам следния въпрос.
+zh
+PA|回答这一题。|回答这个问题。|把这个问题答了。|现在回答这个问题。|我要你回答这个问题。
+NO|一起聊聊吧。|一起说说看吧。|咱们一起聊聊吧。|咱们一起讨论一下？|要不要一起聊聊这个？
+LM|祝你过得好。|祝你今天愉快。|愿你今天过得好。|希望你今天过得好。|祝你今天有个好心情。
+JK|随你怎么来。|按你的方式来。|照你的意思来吧。|按你习惯的方式来。|怎么方便就怎么来吧。
+HI|能问一下吗？|我能问一下吗？|我能问个问题吗？|不知道能不能问问？|我能冒昧地问一下吗？
+FG|就一个问题。|只问这一件事。|我就问这么一句。|我只问这么一件事。|我问的就这一个问题。
+DE|以下为提问。|现有如下问题。|以下为咨询内容。|本次咨询内容如下。|现将有关问题列如下。
+BC|这你能行吗？|你应付得来吗？|看你能不能答上。|看看你到底行不行。|看看你能不能答上来。
+T01|问题在下面。|我的问题如下。|我想问这个问题。|下面是我要问的事。|我想问的是这个问题。
