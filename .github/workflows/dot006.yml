@@ -1,0 +1,34 @@
+name: DOT-006
+on:
+  pull_request:
+  push:
+    branches: [main, review/dot006-checks]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Load the frozen reference during staged review
+        if: hashFiles('questions/plan-v0.1.0.jsonl') == ''
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: c7161b05203c3c5588e74fbacef0235181d688d5
+          path: .reference
+          persist-credentials: false
+      - name: Fill pending banks only while the plan is under review
+        if: hashFiles('questions/plan-v0.1.0.jsonl') == ''
+        run: |
+          echo "::notice::Testing against the PR 1 reference schedule. Final plan pending."
+          python3 analysis/reference.py
+      - name: Install validation dependencies
+        run: python3 -m pip install -r analysis/requirements.txt
+      - name: Verify the plan and run offline tests
+        run: |
+          python3 analysis/observatory.py check
+          python3 -m unittest discover -s tests -p test_observatory.py
