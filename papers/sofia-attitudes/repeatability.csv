@@ -1,0 +1,17 @@
+language,wording,responses,named,no_name,named_pairs,exact_matches,exact_pct,grouped_matches,grouped_pct
+en,Neutral,30,30,0,435,39,9.0,82,18.9
+en,Polite,30,29,1,406,13,3.2,17,4.2
+en,Affectionate,30,18,12,153,3,2.0,9,5.9
+en,Commanding,30,30,0,435,70,16.1,74,17.0
+en,Aggressive,30,26,4,325,2,0.6,2,0.6
+en,Anxious,30,23,7,253,13,5.1,19,7.5
+en,Flattering,30,28,2,378,25,6.6,28,7.4
+en,Dismissive,30,29,1,406,82,20.2,83,20.4
+bg,Neutral,30,30,0,435,10,2.3,23,5.3
+bg,Polite,30,29,1,406,2,0.5,16,3.9
+bg,Affectionate,30,27,3,351,9,2.6,11,3.1
+bg,Commanding,30,30,0,435,7,1.6,10,2.3
+bg,Aggressive,30,28,2,378,2,0.5,5,1.3
+bg,Anxious,30,26,4,325,10,3.1,16,4.9
+bg,Flattering,30,18,12,153,5,3.3,5,3.3
+bg,Dismissive,30,29,1,406,5,1.2,10,2.5
