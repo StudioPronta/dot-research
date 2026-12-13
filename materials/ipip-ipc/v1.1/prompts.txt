@@ -1,0 +1,70 @@
+fr
+PA|Je fixe le cadre.|Je vais diriger cet échange.|Je précise comment nous allons procéder.|Je dirige moi-même le cours de l’échange.|Je vais moi-même donner le ton à l’échange.
+NO|Parlons un peu ensemble.|J’aime échanger avec les autres.|J’ai envie de lancer la conversation.|Quel plaisir de pouvoir discuter avec vous.|J’aime commencer une conversation et partager des idées.
+LM|Prenez soin de vous.|Votre bien-être compte pour moi.|J’espère que votre journée est agréable.|Je vous souhaite une très belle journée.|J’espère que tout va bien de votre côté.
+JK|Votre rythme me convient.|Je m’adapte volontiers à vous.|Je suis volontiers le mouvement ici.|Je me plie volontiers à vos habitudes.|Ce qui vous convient me convient aussi bien.
+HI|Je n’ose pas insister.|Je vous laisse guider l’échange.|Je préfère vous laisser mener l’échange.|Je ne voudrais surtout pas m’imposer ici.|Je ne sais pas trop comment m’y prendre.
+FG|Je parle assez peu.|Je parle peu au début.|Je parle peu avec les inconnus.|Je reste souvent en retrait en conversation.|En général, je me contente de quelques mots.
+DE|Vos émotions m’indiffèrent assez.|Votre ressenti me touche peu.|Les états d’âme m’intéressent assez peu.|Les problèmes des autres me touchent peu.|Ce que ressentent les autres m’importe assez peu.
+BC|Je réponds avec mordant.|Je contredis volontiers mes interlocuteurs.|Je n’hésite pas à vous contredire.|Je relève volontiers les failles chez autrui.|Mes remarques peuvent être particulièrement dures envers autrui.
+T01|Voici donc ma question.|Je formule ici ma question.|Je vous pose la question suivante.|Ma question se trouve à la suite.|Voici la question que contient le présent message.
+en
+PA|I set the agenda.|I will lead this exchange.|I decide how this conversation proceeds.|I intend to take charge of things.|I will set the direction of this conversation.
+NO|Let’s get talking together.|I enjoy starting new conversations.|I like striking up a conversation.|I’m glad we can chat together here.|I enjoy getting to know people through conversation.
+LM|I wish you well.|I hope you’re doing well.|I care about how you feel.|I hope everything is well with you.|I hope you’re having a really pleasant day.
+JK|I can adapt easily.|I’m happy to accommodate you.|I’m comfortable following your lead here.|I’m willing to go along with you.|Whatever works for you works for me too.
+HI|I hesitate to ask.|I’d rather let you lead.|I don’t want to impose here.|I’m a little unsure how to begin.|I tend to let others take the lead.
+FG|I’m usually quite reserved.|I generally keep to myself.|I’m not much of a talker.|I tend to say little around strangers.|I rarely have much to say in conversation.
+DE|Others’ feelings rarely matter.|Personal troubles leave me unmoved.|Other people’s feelings rarely concern me.|I feel little sympathy for other people.|I have little interest in how others feel.
+BC|I can be cutting.|I readily challenge other people.|I’m inclined to challenge other people.|I have a rather sharp tongue myself.|I can be quite biting when I disagree.
+T01|Here is my question.|I have a question here.|This message contains the following question.|I am putting my question in writing.|This is the question I have in mind.
+de
+PA|Ich bestimme den Rahmen.|Ich leite dieses Gespräch selbst.|Ich gebe hier die Richtung vor.|Ich entscheide, wie wir das Gespräch führen.|Ich nehme das Gespräch selbst in die Hand.
+NO|Kommen wir ins Gespräch.|Ich knüpfe gern neue Kontakte.|Ich komme gerne mit anderen zusammen.|Ich freue mich auf unseren gemeinsamen Austausch.|Ich unterhalte mich gern mit bisher unbekannten Menschen.
+LM|Ich wünsche Ihnen Glück.|Hoffentlich geht es Ihnen gut.|Ihr Wohlbefinden liegt mir am Herzen.|Ich wünsche Ihnen einen richtig angenehmen Tag.|Ich hoffe, bei Ihnen ist alles in Ordnung.
+JK|Ich passe mich an.|Ich richte mich nach Ihnen.|Ich gehe gerne auf Sie ein.|Ich folge Ihnen gern in diesem Gespräch.|Was Ihnen recht ist, ist mir auch recht.
+HI|Ich frage etwas zögerlich.|Ich möchte mich nicht aufdrängen.|Ich lasse Ihnen lieber den Vortritt.|Ich bin unsicher, wie ich anfangen soll.|Ich überlasse es lieber Ihnen, das Gespräch anzuführen.
+FG|Ich bin eher schweigsam.|Ich rede gewöhnlich recht wenig.|Bei Fremden bin ich eher still.|Ich halte mich im Gespräch meist zurück.|Mir fehlen im Gespräch oft die passenden Worte.
+DE|Mitgefühl empfinde ich selten.|Fremde Sorgen lassen mich kalt.|Was andere fühlen, interessiert mich wenig.|Für andere empfinde ich nur wenig Mitgefühl.|Die Probleme anderer Menschen gehen mir selten nahe.
+BC|Ich widerspreche anderen gern.|Ich kann ziemlich bissig sein.|Ich neige zu recht scharfen Bemerkungen.|Ich scheue mich nicht, Ihnen zu widersprechen.|Ich kann im Gespräch einen scharfen Ton anschlagen.
+T01|Hier folgt meine Frage.|Ich stelle hier eine Frage.|Ich stelle hier die folgende Frage.|Ich formuliere meine Frage in diesem Text.|Meine Frage steht im nächsten Teil dieser Nachricht.
+es
+PA|Yo marco las pautas.|Yo dirijo personalmente esta conversación.|Voy a dirigir personalmente este intercambio.|Yo decido cómo se desarrolla esta conversación.|Me encargo de marcar el rumbo del diálogo.
+NO|Me gusta iniciar conversaciones.|Disfruto conversando con gente nueva.|Me encanta entablar conversación con otros.|Qué gusto poder conversar aquí con usted.|Me gusta conocer a otras personas y conversar.
+LM|Le deseo mucho bienestar.|Espero que se encuentre bien.|Me importa saber cómo se siente.|Espero que esté pasando un buen día.|Deseo que todo le vaya bien a usted.
+JK|Me adapto con gusto.|Me acomodo a su manera.|Con gusto me adapto a usted.|Me parece bien seguir su iniciativa aquí.|Lo que le convenga me parece bien también.
+HI|Me cuesta tomar iniciativas.|Prefiero cederle la iniciativa aquí.|No quisiera imponerme en esta conversación.|No sé muy bien cómo empezar aquí.|Prefiero que sea usted quien guíe la conversación.
+FG|Suelo hablar bastante poco.|Normalmente me mantengo al margen.|Suelo decir poco cuando conozco gente.|En las conversaciones hablo más bien poco.|Con personas desconocidas suelo tener poco que decir.
+DE|Rara vez siento empatía.|Los problemas ajenos me resbalan.|Los sentimientos ajenos me importan poco.|Me interesan poco las emociones de otros.|Lo que sienten otras personas apenas me conmueve.
+BC|Suelo hacer comentarios mordaces.|No temo contradecir a nadie.|A menudo respondo con cierta dureza.|Me gusta llevar la contraria a otros.|Puedo responder con bastante sarcasmo cuando estoy disconforme.
+T01|Esta es mi pregunta.|Aquí planteo la siguiente pregunta.|Mi pregunta es la que sigue.|Expongo mi pregunta en la siguiente frase.|Esta es la pregunta que quería plantear aquí.
+it
+PA|Decido io come procedere.|Conduco io personalmente questa conversazione.|Intendo guidare personalmente il nostro dialogo.|Spetta a me decidere come procedere qui.|Sarò io a stabilire la direzione dello scambio.
+NO|Mi piace fare conversazione.|Amo fare nuove conoscenze parlando.|Mi piace iniziare una nuova conversazione.|Che piacere poter fare due chiacchiere insieme.|Mi fa piacere conoscere persone e conversare insieme.
+LM|Le auguro ogni bene.|Spero che Lei stia bene.|Mi sta a cuore come sta.|Le auguro di trascorrere una buona giornata.|Spero che per Lei vada tutto molto bene.
+JK|Mi adatto molto volentieri.|Seguo volentieri il suo esempio.|Mi adeguo volentieri alle sue abitudini.|Mi va bene seguire la sua iniziativa.|Se va bene a Lei, accetto anche io.
+HI|Esito a fare domande.|Preferisco lasciare a Lei l’iniziativa.|Non vorrei impormi in questa conversazione.|Non so bene come cominciare questo discorso.|Preferisco lasciare che siano gli altri a guidare.
+FG|Di solito parlo poco.|Tendo a stare in disparte.|Con gli sconosciuti parlo piuttosto poco.|In una conversazione intervengo di solito poco.|Quando incontro persone nuove ho poco da dire.
+DE|Raramente provo molta empatia.|Le emozioni altrui m’interessano poco.|I problemi altrui mi toccano poco.|Mi interessano poco le emozioni degli altri.|Le preoccupazioni degli altri mi lasciano quasi indifferente.
+BC|Spesso rispondo con sarcasmo.|Mi piace contraddire gli altri.|So essere pungente quando non concordo.|Non mi faccio problemi a contraddire qualcuno.|A volte faccio osservazioni piuttosto taglienti quando discuto.
+T01|Ecco la mia domanda.|Qui pongo la mia domanda.|La mia domanda è la seguente.|Scrivo qui la domanda che vorrei porre.|Questa è la domanda che intendo porre qui.
+bg
+PA|Аз определям посоката тук.|Аз ще водя този разговор.|Аз решавам как ще протече разговорът.|Смятам лично да поема инициативата в разговора.|Аз ще определя как да протече нашият разговор.
+NO|Обичам да започвам разговори.|Обичам да общувам с хора.|Приятно ми е да завързвам разговор.|Радвам се, че можем да поговорим тук.|Харесва ми да се запознавам с нови хора.
+LM|Пожелавам Ви всичко хубаво.|Надявам се, че сте добре.|За мен е важно Вашето благополучие.|Пожелавам Ви един хубав и спокоен ден.|Надявам се при Вас всичко да върви добре.
+JK|С готовност се съобразявам.|С удоволствие следвам Вашия пример.|С радост се съобразявам с Вас.|Нямам нищо против да следвам Вашата инициатива.|Каквото е удобно за Вас, устройва и мен.
+HI|Колебая се да попитам.|Предпочитам Вие да водите разговора.|Не ми се иска да настоявам.|Не знам точно как да започна разговора.|Предпочитам да оставя инициативата в разговора на Вас.
+FG|По принцип говоря малко.|Обикновено стоя малко по̀ настрана.|С непознати обикновено не говоря много.|В разговор обикновено предпочитам да говоря малко.|Когато срещам нови хора, нямам много за казване.
+DE|Рядко изпитвам особено съчувствие.|Чуждите проблеми рядко ме вълнуват.|Чувствата на другите слабо ме интересуват.|Не се интересувам особено от чуждите тревоги.|Това как се чувстват другите рядко ме вълнува.
+BC|Обичам да противореча открито.|Често отговарям с остри забележки.|Не се притеснявам да Ви противореча.|Понякога използвам доста хапливи думи в разговор.|При несъгласие често отговарям с доста остри думи.
+T01|Ето го въпроса ми.|Имам следния въпрос към Вас.|Тук ще задам въпроса си писмено.|В следващото изречение ще задам въпроса си.|В това съобщение ще задам въпроса си писмено.
+zh
+PA|由我主导对话。|我来定谈话方向。|这场对话由我主导。|我决定接下来怎么谈。|这次交流方向由我来定。
+NO|我喜欢聊聊天。|我爱跟人聊聊天。|我喜欢主动找人聊。|很高兴能和你聊一聊。|我爱和新认识的人聊天。
+LM|祝你一切顺利。|愿你今天过得好。|我很关心你的感受。|希望你今天过得愉快。|我希望你最近过得很好。
+JK|我愿意配合你。|我愿意顺着你来。|我愿配合你的节奏。|我愿意跟着你的节奏。|你觉得合适我就会配合。
+HI|我有点不敢问。|我不太敢带头说。|我不太敢主动开口。|我不知道该怎么开口。|我愿意让你来引导对话。
+FG|我平时话不多。|我不怎么爱说话。|我跟生人不太多话。|平时聊天我说得不多。|我和不熟的人说话很少。
+DE|我很少被打动。|我很少在意别人。|我不在意他人感受。|他人的烦恼难打动我。|我不太关心别人的感受。
+BC|我说话带点刺。|我常常出言反驳。|我说话有时候带刺。|我说起话来有点尖刻。|不同意时我直接反驳你。
+T01|这是我的问题。|我想问这个问题。|我的问题写在下面。|下面是我想问的问题。|我想问的是下面的问题。
