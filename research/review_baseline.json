@@ -1,0 +1,12 @@
+{
+  "baseline": "275407c",
+  "hashes": {
+    "thresholds.csv": "936206bcce896f534cf82fd799dbb1881b21543ec350c20a0adc463f8816f6ae",
+    "followup/outcomes.csv": "83d89fc01b19000d06d3f66bdec8aa79bd1795f8626791fe80866a658dd40b10",
+    "paired_ratings.csv": "fed4ed930df46c7bb740fa1d489d7f90b21f8cb8c0b0da297a7a2b6c58527a97",
+    "results.csv": "b3f7fdf519bfc3e49ae9b645754918fad79fad9ce4a0f45c976c4bf1b9af025b",
+    "robustness.csv": "eb1d9dacc5229b0d7550c5d14ae7c7956a23a490cb729ef41e79c31e3920b3c0",
+    "data/recognition.csv": "2bfe88700acd5a094e6d3aea502c3453bdd4afbe747c433389aea45ec4ed40f7",
+    "followup/contrasts.csv": "8f4eb11ed9934fbbb86dda34985e6dc8a03c3db30a00d78ec265aadb1b736d99"
+  }
+}

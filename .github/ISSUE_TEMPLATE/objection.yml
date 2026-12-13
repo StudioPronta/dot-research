@@ -9,6 +9,36 @@ body:
   attributes:
     value: This submission will be **public and unreviewed**. All disciplines, career stages and languages are welcome. Use English for the summary where possible.
       Do not upload personal records, confidential material or raw voice samples.
+- type: input
+  id: target
+  attributes:
+    label: Study ID (SP or DOT)
+  validations:
+    required: true
+- type: input
+  id: model
+  attributes:
+    label: Model and version
+- type: input
+  id: prompt_language
+  attributes:
+    label: Language of the tested prompt
+- type: input
+  id: case
+  attributes:
+    label: Case number
+- type: input
+  id: block
+  attributes:
+    label: Recognition block (SP-27 or SP-28 only, use an existing block ID in recognition.csv)
+- type: input
+  id: arm
+  attributes:
+    label: Arm code
+- type: input
+  id: contrast
+  attributes:
+    label: Contrast key from results.csv
 - type: textarea
   id: claim
   attributes:

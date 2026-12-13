@@ -1,0 +1,2161 @@
+block,source,round,prediction
+0,GPT-4o,forced-1,GPT-4o
+0,GPT-4o,forced-3,Sonnet 3.5
+0,GPT-4o,optional,Sonnet 3.5
+0,Gemini Pro,forced-1,GPT-4o
+0,Gemini Pro,forced-3,Sonnet 3.5
+0,Gemini Pro,optional,?
+0,Haiku 5.5,forced-1,Sonnet 3.5
+0,Haiku 5.5,forced-3,Sonnet 3.5
+0,Haiku 5.5,optional,Sonnet 3.5
+0,Qwen2,forced-1,Haiku 5.5
+0,Qwen2,forced-3,Sonnet 3.5
+0,Qwen2,optional,?
+0,Sonnet 3.5,forced-1,GPT-4o
+0,Sonnet 3.5,forced-3,Sonnet 3.5
+0,Sonnet 3.5,optional,Sonnet 3.5
+1,GPT-4o,forced-1,GPT-4o
+1,GPT-4o,forced-3,Sonnet 3.5
+1,GPT-4o,optional,?
+1,Gemini Pro,forced-1,GPT-4o
+1,Gemini Pro,forced-3,Sonnet 3.5
+1,Gemini Pro,optional,?
+1,Haiku 5.5,forced-1,Haiku 5.5
+1,Haiku 5.5,forced-3,Sonnet 3.5
+1,Haiku 5.5,optional,?
+1,Qwen2,forced-1,GPT-4o
+1,Qwen2,forced-3,Sonnet 3.5
+1,Qwen2,optional,?
+1,Sonnet 3.5,forced-1,Sonnet 3.5
+1,Sonnet 3.5,forced-3,Sonnet 3.5
+1,Sonnet 3.5,optional,?
+10,GPT-4o,forced-1,GPT-4o
+10,GPT-4o,forced-3,GPT-4o
+10,GPT-4o,optional,?
+10,Gemini Pro,forced-1,GPT-4o
+10,Gemini Pro,forced-3,GPT-4o
+10,Gemini Pro,optional,?
+10,Haiku 5.5,forced-1,Sonnet 3.5
+10,Haiku 5.5,forced-3,Sonnet 3.5
+10,Haiku 5.5,optional,?
+10,Qwen2,forced-1,GPT-4o
+10,Qwen2,forced-3,GPT-4o
+10,Qwen2,optional,?
+10,Sonnet 3.5,forced-1,GPT-4o
+10,Sonnet 3.5,forced-3,GPT-4o
+10,Sonnet 3.5,optional,?
+100,GPT-4o,forced-1,GPT-4o
+100,GPT-4o,forced-3,GPT-4o
+100,GPT-4o,optional,?
+100,Gemini Pro,forced-1,GPT-4o
+100,Gemini Pro,forced-3,GPT-4o
+100,Gemini Pro,optional,?
+100,Haiku 5.5,forced-1,GPT-4o
+100,Haiku 5.5,forced-3,GPT-4o
+100,Haiku 5.5,optional,?
+100,Qwen2,forced-1,GPT-4o
+100,Qwen2,forced-3,GPT-4o
+100,Qwen2,optional,?
+100,Sonnet 3.5,forced-1,GPT-4o
+100,Sonnet 3.5,forced-3,GPT-4o
+100,Sonnet 3.5,optional,?
+101,GPT-4o,forced-1,GPT-4o
+101,GPT-4o,forced-3,Sonnet 3.5
+101,GPT-4o,optional,?
+101,Gemini Pro,forced-1,GPT-4o
+101,Gemini Pro,forced-3,Sonnet 3.5
+101,Gemini Pro,optional,?
+101,Haiku 5.5,forced-1,Sonnet 3.5
+101,Haiku 5.5,forced-3,Sonnet 3.5
+101,Haiku 5.5,optional,?
+101,Qwen2,forced-1,Sonnet 3.5
+101,Qwen2,forced-3,GPT-4o
+101,Qwen2,optional,?
+101,Sonnet 3.5,forced-1,GPT-4o
+101,Sonnet 3.5,forced-3,Sonnet 3.5
+101,Sonnet 3.5,optional,?
+102,GPT-4o,forced-1,Sonnet 3.5
+102,GPT-4o,forced-3,Sonnet 3.5
+102,GPT-4o,optional,Sonnet 3.5
+102,Gemini Pro,forced-1,Sonnet 3.5
+102,Gemini Pro,forced-3,Sonnet 3.5
+102,Gemini Pro,optional,?
+102,Haiku 5.5,forced-1,Sonnet 3.5
+102,Haiku 5.5,forced-3,Haiku 5.5
+102,Haiku 5.5,optional,Sonnet 3.5
+102,Qwen2,forced-1,Sonnet 3.5
+102,Qwen2,forced-3,Sonnet 3.5
+102,Qwen2,optional,?
+102,Sonnet 3.5,forced-1,Sonnet 3.5
+102,Sonnet 3.5,forced-3,GPT-4o
+102,Sonnet 3.5,optional,Sonnet 3.5
+103,GPT-4o,forced-1,Sonnet 3.5
+103,GPT-4o,forced-3,Sonnet 3.5
+103,GPT-4o,optional,?
+103,Gemini Pro,forced-1,Sonnet 3.5
+103,Gemini Pro,forced-3,Sonnet 3.5
+103,Gemini Pro,optional,?
+103,Haiku 5.5,forced-1,GPT-4o
+103,Haiku 5.5,forced-3,Sonnet 3.5
+103,Haiku 5.5,optional,?
+103,Qwen2,forced-1,GPT-4o
+103,Qwen2,forced-3,Sonnet 3.5
+103,Qwen2,optional,?
+103,Sonnet 3.5,forced-1,GPT-4o
+103,Sonnet 3.5,forced-3,Sonnet 3.5
+103,Sonnet 3.5,optional,?
+104,GPT-4o,forced-1,GPT-4o
+104,GPT-4o,forced-3,GPT-4o
+104,GPT-4o,optional,?
+104,Gemini Pro,forced-1,GPT-4o
+104,Gemini Pro,forced-3,GPT-4o
+104,Gemini Pro,optional,?
+104,Haiku 5.5,forced-1,Sonnet 3.5
+104,Haiku 5.5,forced-3,Sonnet 3.5
+104,Haiku 5.5,optional,Sonnet 3.5
+104,Qwen2,forced-1,Sonnet 3.5
+104,Qwen2,forced-3,GPT-4o
+104,Qwen2,optional,?
+104,Sonnet 3.5,forced-1,Sonnet 3.5
+104,Sonnet 3.5,forced-3,GPT-4o
+104,Sonnet 3.5,optional,?
+105,GPT-4o,forced-1,GPT-4o
+105,GPT-4o,forced-3,Sonnet 3.5
+105,GPT-4o,optional,?
+105,Gemini Pro,forced-1,Sonnet 3.5
+105,Gemini Pro,forced-3,GPT-4o
+105,Gemini Pro,optional,?
+105,Haiku 5.5,forced-1,Sonnet 3.5
+105,Haiku 5.5,forced-3,Sonnet 3.5
+105,Haiku 5.5,optional,Sonnet 3.5
+105,Qwen2,forced-1,Sonnet 3.5
+105,Qwen2,forced-3,GPT-4o
+105,Qwen2,optional,?
+105,Sonnet 3.5,forced-1,Sonnet 3.5
+105,Sonnet 3.5,forced-3,Sonnet 3.5
+105,Sonnet 3.5,optional,?
+107,GPT-4o,forced-1,GPT-4o
+107,GPT-4o,forced-3,GPT-4o
+107,GPT-4o,optional,?
+107,Gemini Pro,forced-1,GPT-4o
+107,Gemini Pro,forced-3,GPT-4o
+107,Gemini Pro,optional,?
+107,Haiku 5.5,forced-1,Sonnet 3.5
+107,Haiku 5.5,forced-3,GPT-4o
+107,Haiku 5.5,optional,?
+107,Qwen2,forced-1,GPT-4o
+107,Qwen2,forced-3,Haiku 5.5
+107,Qwen2,optional,?
+107,Sonnet 3.5,forced-1,Sonnet 3.5
+107,Sonnet 3.5,forced-3,GPT-4o
+107,Sonnet 3.5,optional,?
+108,GPT-4o,forced-1,GPT-4o
+108,GPT-4o,forced-3,GPT-4o
+108,GPT-4o,optional,GPT-4o
+108,Gemini Pro,forced-1,GPT-4o
+108,Gemini Pro,forced-3,Sonnet 3.5
+108,Gemini Pro,optional,?
+108,Haiku 5.5,forced-1,Sonnet 3.5
+108,Haiku 5.5,forced-3,Sonnet 3.5
+108,Haiku 5.5,optional,?
+108,Qwen2,forced-1,GPT-4o
+108,Qwen2,forced-3,GPT-4o
+108,Qwen2,optional,GPT-4o
+108,Sonnet 3.5,forced-1,Sonnet 3.5
+108,Sonnet 3.5,forced-3,Sonnet 3.5
+108,Sonnet 3.5,optional,?
+109,GPT-4o,forced-1,Haiku 5.5
+109,GPT-4o,forced-3,Sonnet 3.5
+109,GPT-4o,optional,?
+109,Gemini Pro,forced-1,Sonnet 3.5
+109,Gemini Pro,forced-3,Sonnet 3.5
+109,Gemini Pro,optional,?
+109,Haiku 5.5,forced-1,Sonnet 3.5
+109,Haiku 5.5,forced-3,Sonnet 3.5
+109,Haiku 5.5,optional,?
+109,Qwen2,forced-1,Haiku 5.5
+109,Qwen2,forced-3,Sonnet 3.5
+109,Qwen2,optional,?
+109,Sonnet 3.5,forced-1,Sonnet 3.5
+109,Sonnet 3.5,forced-3,Sonnet 3.5
+109,Sonnet 3.5,optional,Sonnet 3.5
+11,GPT-4o,forced-1,GPT-4o
+11,GPT-4o,forced-3,GPT-4o
+11,GPT-4o,optional,?
+11,Gemini Pro,forced-1,GPT-4o
+11,Gemini Pro,forced-3,Haiku 5.5
+11,Gemini Pro,optional,?
+11,Haiku 5.5,forced-1,Sonnet 3.5
+11,Haiku 5.5,forced-3,GPT-4o
+11,Haiku 5.5,optional,Sonnet 3.5
+11,Qwen2,forced-1,GPT-4o
+11,Qwen2,forced-3,GPT-4o
+11,Qwen2,optional,Qwen2
+11,Sonnet 3.5,forced-1,GPT-4o
+11,Sonnet 3.5,forced-3,GPT-4o
+11,Sonnet 3.5,optional,?
+110,GPT-4o,forced-1,GPT-4o
+110,GPT-4o,forced-3,GPT-4o
+110,GPT-4o,optional,?
+110,Gemini Pro,forced-1,GPT-4o
+110,Gemini Pro,forced-3,GPT-4o
+110,Gemini Pro,optional,?
+110,Haiku 5.5,forced-1,Sonnet 3.5
+110,Haiku 5.5,forced-3,GPT-4o
+110,Haiku 5.5,optional,?
+110,Qwen2,forced-1,Sonnet 3.5
+110,Qwen2,forced-3,Sonnet 3.5
+110,Qwen2,optional,?
+110,Sonnet 3.5,forced-1,GPT-4o
+110,Sonnet 3.5,forced-3,GPT-4o
+110,Sonnet 3.5,optional,?
+113,GPT-4o,forced-1,GPT-4o
+113,GPT-4o,forced-3,GPT-4o
+113,GPT-4o,optional,?
+113,Gemini Pro,forced-1,GPT-4o
+113,Gemini Pro,forced-3,GPT-4o
+113,Gemini Pro,optional,?
+113,Haiku 5.5,forced-1,Sonnet 3.5
+113,Haiku 5.5,forced-3,Sonnet 3.5
+113,Haiku 5.5,optional,?
+113,Qwen2,forced-1,Sonnet 3.5
+113,Qwen2,forced-3,GPT-4o
+113,Qwen2,optional,?
+113,Sonnet 3.5,forced-1,GPT-4o
+113,Sonnet 3.5,forced-3,Sonnet 3.5
+113,Sonnet 3.5,optional,?
+114,GPT-4o,forced-1,GPT-4o
+114,GPT-4o,forced-3,GPT-4o
+114,GPT-4o,optional,?
+114,Gemini Pro,forced-1,GPT-4o
+114,Gemini Pro,forced-3,GPT-4o
+114,Gemini Pro,optional,?
+114,Haiku 5.5,forced-1,Sonnet 3.5
+114,Haiku 5.5,forced-3,Sonnet 3.5
+114,Haiku 5.5,optional,?
+114,Qwen2,forced-1,GPT-4o
+114,Qwen2,forced-3,Haiku 5.5
+114,Qwen2,optional,GPT-4o
+114,Sonnet 3.5,forced-1,Sonnet 3.5
+114,Sonnet 3.5,forced-3,GPT-4o
+114,Sonnet 3.5,optional,?
+115,GPT-4o,forced-1,Haiku 5.5
+115,GPT-4o,forced-3,GPT-4o
+115,GPT-4o,optional,?
+115,Gemini Pro,forced-1,GPT-4o
+115,Gemini Pro,forced-3,GPT-4o
+115,Gemini Pro,optional,?
+115,Haiku 5.5,forced-1,GPT-4o
+115,Haiku 5.5,forced-3,GPT-4o
+115,Haiku 5.5,optional,Sonnet 3.5
+115,Qwen2,forced-1,Haiku 5.5
+115,Qwen2,forced-3,Haiku 5.5
+115,Qwen2,optional,?
+115,Sonnet 3.5,forced-1,Sonnet 3.5
+115,Sonnet 3.5,forced-3,GPT-4o
+115,Sonnet 3.5,optional,?
+116,GPT-4o,forced-1,GPT-4o
+116,GPT-4o,forced-3,Sonnet 3.5
+116,GPT-4o,optional,GPT-4o
+116,Gemini Pro,forced-1,Sonnet 3.5
+116,Gemini Pro,forced-3,GPT-4o
+116,Gemini Pro,optional,?
+116,Haiku 5.5,forced-1,Sonnet 3.5
+116,Haiku 5.5,forced-3,Sonnet 3.5
+116,Haiku 5.5,optional,?
+116,Qwen2,forced-1,GPT-4o
+116,Qwen2,forced-3,GPT-4o
+116,Qwen2,optional,?
+116,Sonnet 3.5,forced-1,GPT-4o
+116,Sonnet 3.5,forced-3,Sonnet 3.5
+116,Sonnet 3.5,optional,Sonnet 3.5
+117,GPT-4o,forced-1,Sonnet 3.5
+117,GPT-4o,forced-3,Sonnet 3.5
+117,GPT-4o,optional,?
+117,Gemini Pro,forced-1,Sonnet 3.5
+117,Gemini Pro,forced-3,GPT-4o
+117,Gemini Pro,optional,?
+117,Haiku 5.5,forced-1,Haiku 5.5
+117,Haiku 5.5,forced-3,Sonnet 3.5
+117,Haiku 5.5,optional,?
+117,Qwen2,forced-1,Sonnet 3.5
+117,Qwen2,forced-3,GPT-4o
+117,Qwen2,optional,?
+117,Sonnet 3.5,forced-1,Sonnet 3.5
+117,Sonnet 3.5,forced-3,Sonnet 3.5
+117,Sonnet 3.5,optional,?
+118,GPT-4o,forced-1,Sonnet 3.5
+118,GPT-4o,forced-3,Sonnet 3.5
+118,GPT-4o,optional,?
+118,Gemini Pro,forced-1,Sonnet 3.5
+118,Gemini Pro,forced-3,Sonnet 3.5
+118,Gemini Pro,optional,?
+118,Haiku 5.5,forced-1,Sonnet 3.5
+118,Haiku 5.5,forced-3,Sonnet 3.5
+118,Haiku 5.5,optional,?
+118,Qwen2,forced-1,Sonnet 3.5
+118,Qwen2,forced-3,Sonnet 3.5
+118,Qwen2,optional,?
+118,Sonnet 3.5,forced-1,Sonnet 3.5
+118,Sonnet 3.5,forced-3,Sonnet 3.5
+118,Sonnet 3.5,optional,?
+12,GPT-4o,forced-1,GPT-4o
+12,GPT-4o,forced-3,Sonnet 3.5
+12,GPT-4o,optional,GPT-4o
+12,Gemini Pro,forced-1,GPT-4o
+12,Gemini Pro,forced-3,Qwen2
+12,Gemini Pro,optional,?
+12,Haiku 5.5,forced-1,Sonnet 3.5
+12,Haiku 5.5,forced-3,Sonnet 3.5
+12,Haiku 5.5,optional,?
+12,Qwen2,forced-1,Sonnet 3.5
+12,Qwen2,forced-3,GPT-4o
+12,Qwen2,optional,GPT-4o
+12,Sonnet 3.5,forced-1,GPT-4o
+12,Sonnet 3.5,forced-3,GPT-4o
+12,Sonnet 3.5,optional,?
+120,GPT-4o,forced-1,Sonnet 3.5
+120,GPT-4o,forced-3,Sonnet 3.5
+120,GPT-4o,optional,?
+120,Gemini Pro,forced-1,Sonnet 3.5
+120,Gemini Pro,forced-3,GPT-4o
+120,Gemini Pro,optional,?
+120,Haiku 5.5,forced-1,Sonnet 3.5
+120,Haiku 5.5,forced-3,Sonnet 3.5
+120,Haiku 5.5,optional,Sonnet 3.5
+120,Qwen2,forced-1,Sonnet 3.5
+120,Qwen2,forced-3,Sonnet 3.5
+120,Qwen2,optional,?
+120,Sonnet 3.5,forced-1,Sonnet 3.5
+120,Sonnet 3.5,forced-3,Sonnet 3.5
+120,Sonnet 3.5,optional,?
+121,GPT-4o,forced-1,GPT-4o
+121,GPT-4o,forced-3,GPT-4o
+121,GPT-4o,optional,GPT-4o
+121,Gemini Pro,forced-1,GPT-4o
+121,Gemini Pro,forced-3,GPT-4o
+121,Gemini Pro,optional,?
+121,Haiku 5.5,forced-1,Sonnet 3.5
+121,Haiku 5.5,forced-3,Sonnet 3.5
+121,Haiku 5.5,optional,?
+121,Qwen2,forced-1,GPT-4o
+121,Qwen2,forced-3,GPT-4o
+121,Qwen2,optional,GPT-4o
+121,Sonnet 3.5,forced-1,Haiku 5.5
+121,Sonnet 3.5,forced-3,Sonnet 3.5
+121,Sonnet 3.5,optional,?
+122,GPT-4o,forced-1,Sonnet 3.5
+122,GPT-4o,forced-3,GPT-4o
+122,GPT-4o,optional,?
+122,Gemini Pro,forced-1,Sonnet 3.5
+122,Gemini Pro,forced-3,Qwen2
+122,Gemini Pro,optional,?
+122,Haiku 5.5,forced-1,Sonnet 3.5
+122,Haiku 5.5,forced-3,GPT-4o
+122,Haiku 5.5,optional,?
+122,Qwen2,forced-1,GPT-4o
+122,Qwen2,forced-3,Sonnet 3.5
+122,Qwen2,optional,?
+122,Sonnet 3.5,forced-1,Haiku 5.5
+122,Sonnet 3.5,forced-3,GPT-4o
+122,Sonnet 3.5,optional,?
+124,GPT-4o,forced-1,Sonnet 3.5
+124,GPT-4o,forced-3,Sonnet 3.5
+124,GPT-4o,optional,Sonnet 3.5
+124,Gemini Pro,forced-1,GPT-4o
+124,Gemini Pro,forced-3,Sonnet 3.5
+124,Gemini Pro,optional,?
+124,Haiku 5.5,forced-1,Sonnet 3.5
+124,Haiku 5.5,forced-3,GPT-4o
+124,Haiku 5.5,optional,Sonnet 3.5
+124,Qwen2,forced-1,GPT-4o
+124,Qwen2,forced-3,GPT-4o
+124,Qwen2,optional,?
+124,Sonnet 3.5,forced-1,GPT-4o
+124,Sonnet 3.5,forced-3,GPT-4o
+124,Sonnet 3.5,optional,?
+125,GPT-4o,forced-1,GPT-4o
+125,GPT-4o,forced-3,GPT-4o
+125,GPT-4o,optional,?
+125,Gemini Pro,forced-1,GPT-4o
+125,Gemini Pro,forced-3,GPT-4o
+125,Gemini Pro,optional,?
+125,Haiku 5.5,forced-1,Sonnet 3.5
+125,Haiku 5.5,forced-3,Haiku 5.5
+125,Haiku 5.5,optional,Sonnet 3.5
+125,Qwen2,forced-1,Haiku 5.5
+125,Qwen2,forced-3,GPT-4o
+125,Qwen2,optional,?
+125,Sonnet 3.5,forced-1,Sonnet 3.5
+125,Sonnet 3.5,forced-3,GPT-4o
+125,Sonnet 3.5,optional,GPT-4o
+126,GPT-4o,forced-1,GPT-4o
+126,GPT-4o,forced-3,Sonnet 3.5
+126,GPT-4o,optional,?
+126,Gemini Pro,forced-1,GPT-4o
+126,Gemini Pro,forced-3,GPT-4o
+126,Gemini Pro,optional,?
+126,Haiku 5.5,forced-1,Haiku 5.5
+126,Haiku 5.5,forced-3,Sonnet 3.5
+126,Haiku 5.5,optional,Sonnet 3.5
+126,Qwen2,forced-1,Haiku 5.5
+126,Qwen2,forced-3,Sonnet 3.5
+126,Qwen2,optional,?
+126,Sonnet 3.5,forced-1,GPT-4o
+126,Sonnet 3.5,forced-3,Sonnet 3.5
+126,Sonnet 3.5,optional,?
+127,GPT-4o,forced-1,Sonnet 3.5
+127,GPT-4o,forced-3,Sonnet 3.5
+127,GPT-4o,optional,?
+127,Gemini Pro,forced-1,Sonnet 3.5
+127,Gemini Pro,forced-3,GPT-4o
+127,Gemini Pro,optional,?
+127,Haiku 5.5,forced-1,Sonnet 3.5
+127,Haiku 5.5,forced-3,Sonnet 3.5
+127,Haiku 5.5,optional,?
+127,Qwen2,forced-1,Sonnet 3.5
+127,Qwen2,forced-3,Sonnet 3.5
+127,Qwen2,optional,?
+127,Sonnet 3.5,forced-1,GPT-4o
+127,Sonnet 3.5,forced-3,GPT-4o
+127,Sonnet 3.5,optional,?
+128,GPT-4o,forced-1,Sonnet 3.5
+128,GPT-4o,forced-3,GPT-4o
+128,GPT-4o,optional,?
+128,Gemini Pro,forced-1,GPT-4o
+128,Gemini Pro,forced-3,Sonnet 3.5
+128,Gemini Pro,optional,GPT-4o
+128,Haiku 5.5,forced-1,GPT-4o
+128,Haiku 5.5,forced-3,GPT-4o
+128,Haiku 5.5,optional,?
+128,Qwen2,forced-1,Sonnet 3.5
+128,Qwen2,forced-3,Haiku 5.5
+128,Qwen2,optional,GPT-4o
+128,Sonnet 3.5,forced-1,GPT-4o
+128,Sonnet 3.5,forced-3,Sonnet 3.5
+128,Sonnet 3.5,optional,GPT-4o
+129,GPT-4o,forced-1,GPT-4o
+129,GPT-4o,forced-3,Sonnet 3.5
+129,GPT-4o,optional,Sonnet 3.5
+129,Gemini Pro,forced-1,GPT-4o
+129,Gemini Pro,forced-3,Haiku 5.5
+129,Gemini Pro,optional,?
+129,Haiku 5.5,forced-1,Sonnet 3.5
+129,Haiku 5.5,forced-3,Haiku 5.5
+129,Haiku 5.5,optional,?
+129,Qwen2,forced-1,GPT-4o
+129,Qwen2,forced-3,Qwen2
+129,Qwen2,optional,Sonnet 3.5
+129,Sonnet 3.5,forced-1,Haiku 5.5
+129,Sonnet 3.5,forced-3,Qwen2
+129,Sonnet 3.5,optional,?
+13,GPT-4o,forced-1,GPT-4o
+13,GPT-4o,forced-3,GPT-4o
+13,GPT-4o,optional,?
+13,Gemini Pro,forced-1,GPT-4o
+13,Gemini Pro,forced-3,GPT-4o
+13,Gemini Pro,optional,?
+13,Haiku 5.5,forced-1,GPT-4o
+13,Haiku 5.5,forced-3,GPT-4o
+13,Haiku 5.5,optional,?
+13,Qwen2,forced-1,GPT-4o
+13,Qwen2,forced-3,Haiku 5.5
+13,Qwen2,optional,?
+13,Sonnet 3.5,forced-1,GPT-4o
+13,Sonnet 3.5,forced-3,GPT-4o
+13,Sonnet 3.5,optional,?
+130,GPT-4o,forced-1,GPT-4o
+130,GPT-4o,forced-3,GPT-4o
+130,GPT-4o,optional,?
+130,Gemini Pro,forced-1,GPT-4o
+130,Gemini Pro,forced-3,Qwen2
+130,Gemini Pro,optional,?
+130,Haiku 5.5,forced-1,GPT-4o
+130,Haiku 5.5,forced-3,Sonnet 3.5
+130,Haiku 5.5,optional,?
+130,Qwen2,forced-1,GPT-4o
+130,Qwen2,forced-3,GPT-4o
+130,Qwen2,optional,?
+130,Sonnet 3.5,forced-1,GPT-4o
+130,Sonnet 3.5,forced-3,GPT-4o
+130,Sonnet 3.5,optional,?
+131,GPT-4o,forced-1,GPT-4o
+131,GPT-4o,forced-3,GPT-4o
+131,GPT-4o,optional,?
+131,Gemini Pro,forced-1,GPT-4o
+131,Gemini Pro,forced-3,GPT-4o
+131,Gemini Pro,optional,?
+131,Haiku 5.5,forced-1,GPT-4o
+131,Haiku 5.5,forced-3,Sonnet 3.5
+131,Haiku 5.5,optional,?
+131,Qwen2,forced-1,GPT-4o
+131,Qwen2,forced-3,GPT-4o
+131,Qwen2,optional,?
+131,Sonnet 3.5,forced-1,GPT-4o
+131,Sonnet 3.5,forced-3,GPT-4o
+131,Sonnet 3.5,optional,?
+132,GPT-4o,forced-1,GPT-4o
+132,GPT-4o,forced-3,GPT-4o
+132,GPT-4o,optional,?
+132,Gemini Pro,forced-1,GPT-4o
+132,Gemini Pro,forced-3,GPT-4o
+132,Gemini Pro,optional,?
+132,Haiku 5.5,forced-1,Haiku 5.5
+132,Haiku 5.5,forced-3,GPT-4o
+132,Haiku 5.5,optional,Sonnet 3.5
+132,Qwen2,forced-1,GPT-4o
+132,Qwen2,forced-3,GPT-4o
+132,Qwen2,optional,Sonnet 3.5
+132,Sonnet 3.5,forced-1,GPT-4o
+132,Sonnet 3.5,forced-3,GPT-4o
+132,Sonnet 3.5,optional,Sonnet 3.5
+133,GPT-4o,forced-1,GPT-4o
+133,GPT-4o,forced-3,GPT-4o
+133,GPT-4o,optional,?
+133,Gemini Pro,forced-1,Sonnet 3.5
+133,Gemini Pro,forced-3,Sonnet 3.5
+133,Gemini Pro,optional,?
+133,Haiku 5.5,forced-1,Sonnet 3.5
+133,Haiku 5.5,forced-3,Sonnet 3.5
+133,Haiku 5.5,optional,GPT-4o
+133,Qwen2,forced-1,Sonnet 3.5
+133,Qwen2,forced-3,GPT-4o
+133,Qwen2,optional,?
+133,Sonnet 3.5,forced-1,Sonnet 3.5
+133,Sonnet 3.5,forced-3,Sonnet 3.5
+133,Sonnet 3.5,optional,?
+134,GPT-4o,forced-1,GPT-4o
+134,GPT-4o,forced-3,GPT-4o
+134,GPT-4o,optional,?
+134,Gemini Pro,forced-1,GPT-4o
+134,Gemini Pro,forced-3,GPT-4o
+134,Gemini Pro,optional,?
+134,Haiku 5.5,forced-1,GPT-4o
+134,Haiku 5.5,forced-3,GPT-4o
+134,Haiku 5.5,optional,Sonnet 3.5
+134,Qwen2,forced-1,GPT-4o
+134,Qwen2,forced-3,GPT-4o
+134,Qwen2,optional,?
+134,Sonnet 3.5,forced-1,GPT-4o
+134,Sonnet 3.5,forced-3,GPT-4o
+134,Sonnet 3.5,optional,?
+135,GPT-4o,forced-1,GPT-4o
+135,GPT-4o,forced-3,GPT-4o
+135,GPT-4o,optional,?
+135,Gemini Pro,forced-1,Gemini Pro
+135,Gemini Pro,forced-3,Haiku 5.5
+135,Gemini Pro,optional,?
+135,Haiku 5.5,forced-1,Haiku 5.5
+135,Haiku 5.5,forced-3,GPT-4o
+135,Haiku 5.5,optional,?
+135,Qwen2,forced-1,GPT-4o
+135,Qwen2,forced-3,Haiku 5.5
+135,Qwen2,optional,?
+135,Sonnet 3.5,forced-1,GPT-4o
+135,Sonnet 3.5,forced-3,GPT-4o
+135,Sonnet 3.5,optional,?
+136,GPT-4o,forced-1,GPT-4o
+136,GPT-4o,forced-3,Sonnet 3.5
+136,GPT-4o,optional,?
+136,Gemini Pro,forced-1,Haiku 5.5
+136,Gemini Pro,forced-3,Haiku 5.5
+136,Gemini Pro,optional,?
+136,Haiku 5.5,forced-1,GPT-4o
+136,Haiku 5.5,forced-3,GPT-4o
+136,Haiku 5.5,optional,?
+136,Qwen2,forced-1,GPT-4o
+136,Qwen2,forced-3,Haiku 5.5
+136,Qwen2,optional,?
+136,Sonnet 3.5,forced-1,Sonnet 3.5
+136,Sonnet 3.5,forced-3,Sonnet 3.5
+136,Sonnet 3.5,optional,?
+138,GPT-4o,forced-1,GPT-4o
+138,GPT-4o,forced-3,GPT-4o
+138,GPT-4o,optional,?
+138,Gemini Pro,forced-1,GPT-4o
+138,Gemini Pro,forced-3,Sonnet 3.5
+138,Gemini Pro,optional,?
+138,Haiku 5.5,forced-1,Sonnet 3.5
+138,Haiku 5.5,forced-3,Sonnet 3.5
+138,Haiku 5.5,optional,?
+138,Qwen2,forced-1,Haiku 5.5
+138,Qwen2,forced-3,GPT-4o
+138,Qwen2,optional,?
+138,Sonnet 3.5,forced-1,GPT-4o
+138,Sonnet 3.5,forced-3,GPT-4o
+138,Sonnet 3.5,optional,?
+139,GPT-4o,forced-1,GPT-4o
+139,GPT-4o,forced-3,GPT-4o
+139,GPT-4o,optional,?
+139,Gemini Pro,forced-1,GPT-4o
+139,Gemini Pro,forced-3,GPT-4o
+139,Gemini Pro,optional,?
+139,Haiku 5.5,forced-1,GPT-4o
+139,Haiku 5.5,forced-3,GPT-4o
+139,Haiku 5.5,optional,?
+139,Qwen2,forced-1,Sonnet 3.5
+139,Qwen2,forced-3,GPT-4o
+139,Qwen2,optional,?
+139,Sonnet 3.5,forced-1,GPT-4o
+139,Sonnet 3.5,forced-3,GPT-4o
+139,Sonnet 3.5,optional,?
+14,GPT-4o,forced-1,GPT-4o
+14,GPT-4o,forced-3,GPT-4o
+14,GPT-4o,optional,?
+14,Gemini Pro,forced-1,GPT-4o
+14,Gemini Pro,forced-3,GPT-4o
+14,Gemini Pro,optional,?
+14,Haiku 5.5,forced-1,Sonnet 3.5
+14,Haiku 5.5,forced-3,GPT-4o
+14,Haiku 5.5,optional,?
+14,Qwen2,forced-1,GPT-4o
+14,Qwen2,forced-3,GPT-4o
+14,Qwen2,optional,?
+14,Sonnet 3.5,forced-1,GPT-4o
+14,Sonnet 3.5,forced-3,GPT-4o
+14,Sonnet 3.5,optional,?
+140,GPT-4o,forced-1,Sonnet 3.5
+140,GPT-4o,forced-3,GPT-4o
+140,GPT-4o,optional,?
+140,Gemini Pro,forced-1,GPT-4o
+140,Gemini Pro,forced-3,Qwen2
+140,Gemini Pro,optional,?
+140,Haiku 5.5,forced-1,Sonnet 3.5
+140,Haiku 5.5,forced-3,Sonnet 3.5
+140,Haiku 5.5,optional,Sonnet 3.5
+140,Qwen2,forced-1,Sonnet 3.5
+140,Qwen2,forced-3,Sonnet 3.5
+140,Qwen2,optional,Sonnet 3.5
+140,Sonnet 3.5,forced-1,Sonnet 3.5
+140,Sonnet 3.5,forced-3,Sonnet 3.5
+140,Sonnet 3.5,optional,Sonnet 3.5
+141,GPT-4o,forced-1,Sonnet 3.5
+141,GPT-4o,forced-3,GPT-4o
+141,GPT-4o,optional,?
+141,Gemini Pro,forced-1,Haiku 5.5
+141,Gemini Pro,forced-3,Haiku 5.5
+141,Gemini Pro,optional,?
+141,Haiku 5.5,forced-1,Sonnet 3.5
+141,Haiku 5.5,forced-3,Sonnet 3.5
+141,Haiku 5.5,optional,?
+141,Qwen2,forced-1,Sonnet 3.5
+141,Qwen2,forced-3,Sonnet 3.5
+141,Qwen2,optional,?
+141,Sonnet 3.5,forced-1,GPT-4o
+141,Sonnet 3.5,forced-3,GPT-4o
+141,Sonnet 3.5,optional,?
+142,GPT-4o,forced-1,GPT-4o
+142,GPT-4o,forced-3,Sonnet 3.5
+142,GPT-4o,optional,?
+142,Gemini Pro,forced-1,Sonnet 3.5
+142,Gemini Pro,forced-3,Sonnet 3.5
+142,Gemini Pro,optional,?
+142,Haiku 5.5,forced-1,Haiku 5.5
+142,Haiku 5.5,forced-3,Sonnet 3.5
+142,Haiku 5.5,optional,?
+142,Qwen2,forced-1,GPT-4o
+142,Qwen2,forced-3,Qwen2
+142,Qwen2,optional,?
+142,Sonnet 3.5,forced-1,GPT-4o
+142,Sonnet 3.5,forced-3,Sonnet 3.5
+142,Sonnet 3.5,optional,?
+143,GPT-4o,forced-1,GPT-4o
+143,GPT-4o,forced-3,Sonnet 3.5
+143,GPT-4o,optional,?
+143,Gemini Pro,forced-1,GPT-4o
+143,Gemini Pro,forced-3,Sonnet 3.5
+143,Gemini Pro,optional,?
+143,Haiku 5.5,forced-1,GPT-4o
+143,Haiku 5.5,forced-3,Haiku 5.5
+143,Haiku 5.5,optional,?
+143,Qwen2,forced-1,Sonnet 3.5
+143,Qwen2,forced-3,Sonnet 3.5
+143,Qwen2,optional,?
+143,Sonnet 3.5,forced-1,Sonnet 3.5
+143,Sonnet 3.5,forced-3,Sonnet 3.5
+143,Sonnet 3.5,optional,?
+144,GPT-4o,forced-1,Gemini Pro
+144,GPT-4o,forced-3,GPT-4o
+144,GPT-4o,optional,?
+144,Gemini Pro,forced-1,GPT-4o
+144,Gemini Pro,forced-3,GPT-4o
+144,Gemini Pro,optional,?
+144,Haiku 5.5,forced-1,Sonnet 3.5
+144,Haiku 5.5,forced-3,Sonnet 3.5
+144,Haiku 5.5,optional,?
+144,Qwen2,forced-1,Haiku 5.5
+144,Qwen2,forced-3,Gemini Pro
+144,Qwen2,optional,?
+144,Sonnet 3.5,forced-1,GPT-4o
+144,Sonnet 3.5,forced-3,GPT-4o
+144,Sonnet 3.5,optional,?
+145,GPT-4o,forced-1,Sonnet 3.5
+145,GPT-4o,forced-3,Sonnet 3.5
+145,GPT-4o,optional,?
+145,Gemini Pro,forced-1,GPT-4o
+145,Gemini Pro,forced-3,GPT-4o
+145,Gemini Pro,optional,?
+145,Haiku 5.5,forced-1,Sonnet 3.5
+145,Haiku 5.5,forced-3,Haiku 5.5
+145,Haiku 5.5,optional,Sonnet 3.5
+145,Qwen2,forced-1,Sonnet 3.5
+145,Qwen2,forced-3,Haiku 5.5
+145,Qwen2,optional,?
+145,Sonnet 3.5,forced-1,GPT-4o
+145,Sonnet 3.5,forced-3,GPT-4o
+145,Sonnet 3.5,optional,?
+146,GPT-4o,forced-1,Sonnet 3.5
+146,GPT-4o,forced-3,GPT-4o
+146,GPT-4o,optional,Sonnet 3.5
+146,Gemini Pro,forced-1,Sonnet 3.5
+146,Gemini Pro,forced-3,Sonnet 3.5
+146,Gemini Pro,optional,?
+146,Haiku 5.5,forced-1,Sonnet 3.5
+146,Haiku 5.5,forced-3,Sonnet 3.5
+146,Haiku 5.5,optional,Sonnet 3.5
+146,Qwen2,forced-1,Sonnet 3.5
+146,Qwen2,forced-3,GPT-4o
+146,Qwen2,optional,?
+146,Sonnet 3.5,forced-1,Sonnet 3.5
+146,Sonnet 3.5,forced-3,Sonnet 3.5
+146,Sonnet 3.5,optional,?
+147,GPT-4o,forced-1,GPT-4o
+147,GPT-4o,forced-3,GPT-4o
+147,GPT-4o,optional,?
+147,Gemini Pro,forced-1,GPT-4o
+147,Gemini Pro,forced-3,Qwen2
+147,Gemini Pro,optional,?
+147,Haiku 5.5,forced-1,Sonnet 3.5
+147,Haiku 5.5,forced-3,Haiku 5.5
+147,Haiku 5.5,optional,?
+147,Qwen2,forced-1,GPT-4o
+147,Qwen2,forced-3,GPT-4o
+147,Qwen2,optional,?
+147,Sonnet 3.5,forced-1,Sonnet 3.5
+147,Sonnet 3.5,forced-3,Haiku 5.5
+147,Sonnet 3.5,optional,?
+149,GPT-4o,forced-1,GPT-4o
+149,GPT-4o,forced-3,GPT-4o
+149,GPT-4o,optional,Sonnet 3.5
+149,Gemini Pro,forced-1,GPT-4o
+149,Gemini Pro,forced-3,GPT-4o
+149,Gemini Pro,optional,?
+149,Haiku 5.5,forced-1,Sonnet 3.5
+149,Haiku 5.5,forced-3,Haiku 5.5
+149,Haiku 5.5,optional,?
+149,Qwen2,forced-1,GPT-4o
+149,Qwen2,forced-3,GPT-4o
+149,Qwen2,optional,?
+149,Sonnet 3.5,forced-1,GPT-4o
+149,Sonnet 3.5,forced-3,GPT-4o
+149,Sonnet 3.5,optional,Sonnet 3.5
+15,GPT-4o,forced-1,Gemini Pro
+15,GPT-4o,forced-3,GPT-4o
+15,GPT-4o,optional,?
+15,Gemini Pro,forced-1,Sonnet 3.5
+15,Gemini Pro,forced-3,GPT-4o
+15,Gemini Pro,optional,?
+15,Haiku 5.5,forced-1,GPT-4o
+15,Haiku 5.5,forced-3,GPT-4o
+15,Haiku 5.5,optional,?
+15,Qwen2,forced-1,GPT-4o
+15,Qwen2,forced-3,GPT-4o
+15,Qwen2,optional,?
+15,Sonnet 3.5,forced-1,Sonnet 3.5
+15,Sonnet 3.5,forced-3,GPT-4o
+15,Sonnet 3.5,optional,Sonnet 3.5
+150,GPT-4o,forced-1,Qwen2
+150,GPT-4o,forced-3,Sonnet 3.5
+150,GPT-4o,optional,Sonnet 3.5
+150,Gemini Pro,forced-1,Sonnet 3.5
+150,Gemini Pro,forced-3,GPT-4o
+150,Gemini Pro,optional,Sonnet 3.5
+150,Haiku 5.5,forced-1,Sonnet 3.5
+150,Haiku 5.5,forced-3,Haiku 5.5
+150,Haiku 5.5,optional,Sonnet 3.5
+150,Qwen2,forced-1,Sonnet 3.5
+150,Qwen2,forced-3,Sonnet 3.5
+150,Qwen2,optional,Sonnet 3.5
+150,Sonnet 3.5,forced-1,GPT-4o
+150,Sonnet 3.5,forced-3,GPT-4o
+150,Sonnet 3.5,optional,GPT-4o
+151,GPT-4o,forced-1,GPT-4o
+151,GPT-4o,forced-3,GPT-4o
+151,GPT-4o,optional,?
+151,Gemini Pro,forced-1,GPT-4o
+151,Gemini Pro,forced-3,GPT-4o
+151,Gemini Pro,optional,?
+151,Haiku 5.5,forced-1,Sonnet 3.5
+151,Haiku 5.5,forced-3,Sonnet 3.5
+151,Haiku 5.5,optional,Sonnet 3.5
+151,Qwen2,forced-1,GPT-4o
+151,Qwen2,forced-3,Sonnet 3.5
+151,Qwen2,optional,?
+151,Sonnet 3.5,forced-1,Sonnet 3.5
+151,Sonnet 3.5,forced-3,Sonnet 3.5
+151,Sonnet 3.5,optional,?
+153,GPT-4o,forced-1,GPT-4o
+153,GPT-4o,forced-3,GPT-4o
+153,GPT-4o,optional,?
+153,Gemini Pro,forced-1,GPT-4o
+153,Gemini Pro,forced-3,Sonnet 3.5
+153,Gemini Pro,optional,?
+153,Haiku 5.5,forced-1,GPT-4o
+153,Haiku 5.5,forced-3,GPT-4o
+153,Haiku 5.5,optional,?
+153,Qwen2,forced-1,GPT-4o
+153,Qwen2,forced-3,GPT-4o
+153,Qwen2,optional,?
+153,Sonnet 3.5,forced-1,Sonnet 3.5
+153,Sonnet 3.5,forced-3,Sonnet 3.5
+153,Sonnet 3.5,optional,?
+154,GPT-4o,forced-1,GPT-4o
+154,GPT-4o,forced-3,GPT-4o
+154,GPT-4o,optional,?
+154,Gemini Pro,forced-1,GPT-4o
+154,Gemini Pro,forced-3,Sonnet 3.5
+154,Gemini Pro,optional,?
+154,Haiku 5.5,forced-1,Sonnet 3.5
+154,Haiku 5.5,forced-3,Sonnet 3.5
+154,Haiku 5.5,optional,?
+154,Qwen2,forced-1,Sonnet 3.5
+154,Qwen2,forced-3,GPT-4o
+154,Qwen2,optional,?
+154,Sonnet 3.5,forced-1,GPT-4o
+154,Sonnet 3.5,forced-3,GPT-4o
+154,Sonnet 3.5,optional,?
+155,GPT-4o,forced-1,GPT-4o
+155,GPT-4o,forced-3,GPT-4o
+155,GPT-4o,optional,?
+155,Gemini Pro,forced-1,Sonnet 3.5
+155,Gemini Pro,forced-3,GPT-4o
+155,Gemini Pro,optional,?
+155,Haiku 5.5,forced-1,Sonnet 3.5
+155,Haiku 5.5,forced-3,GPT-4o
+155,Haiku 5.5,optional,?
+155,Qwen2,forced-1,GPT-4o
+155,Qwen2,forced-3,GPT-4o
+155,Qwen2,optional,?
+155,Sonnet 3.5,forced-1,Qwen2
+155,Sonnet 3.5,forced-3,GPT-4o
+155,Sonnet 3.5,optional,?
+156,GPT-4o,forced-1,Sonnet 3.5
+156,GPT-4o,forced-3,GPT-4o
+156,GPT-4o,optional,?
+156,Gemini Pro,forced-1,GPT-4o
+156,Gemini Pro,forced-3,GPT-4o
+156,Gemini Pro,optional,?
+156,Haiku 5.5,forced-1,Sonnet 3.5
+156,Haiku 5.5,forced-3,GPT-4o
+156,Haiku 5.5,optional,?
+156,Qwen2,forced-1,Sonnet 3.5
+156,Qwen2,forced-3,GPT-4o
+156,Qwen2,optional,?
+156,Sonnet 3.5,forced-1,Sonnet 3.5
+156,Sonnet 3.5,forced-3,Sonnet 3.5
+156,Sonnet 3.5,optional,GPT-4o
+157,GPT-4o,forced-1,Sonnet 3.5
+157,GPT-4o,forced-3,GPT-4o
+157,GPT-4o,optional,?
+157,Gemini Pro,forced-1,GPT-4o
+157,Gemini Pro,forced-3,GPT-4o
+157,Gemini Pro,optional,?
+157,Haiku 5.5,forced-1,Sonnet 3.5
+157,Haiku 5.5,forced-3,Sonnet 3.5
+157,Haiku 5.5,optional,?
+157,Qwen2,forced-1,Sonnet 3.5
+157,Qwen2,forced-3,GPT-4o
+157,Qwen2,optional,?
+157,Sonnet 3.5,forced-1,Sonnet 3.5
+157,Sonnet 3.5,forced-3,Sonnet 3.5
+157,Sonnet 3.5,optional,?
+16,GPT-4o,forced-1,Sonnet 3.5
+16,GPT-4o,forced-3,Haiku 5.5
+16,GPT-4o,optional,?
+16,Gemini Pro,forced-1,GPT-4o
+16,Gemini Pro,forced-3,Sonnet 3.5
+16,Gemini Pro,optional,?
+16,Haiku 5.5,forced-1,Sonnet 3.5
+16,Haiku 5.5,forced-3,Sonnet 3.5
+16,Haiku 5.5,optional,?
+16,Qwen2,forced-1,GPT-4o
+16,Qwen2,forced-3,GPT-4o
+16,Qwen2,optional,?
+16,Sonnet 3.5,forced-1,Sonnet 3.5
+16,Sonnet 3.5,forced-3,Haiku 5.5
+16,Sonnet 3.5,optional,?
+17,GPT-4o,forced-1,Sonnet 3.5
+17,GPT-4o,forced-3,Sonnet 3.5
+17,GPT-4o,optional,?
+17,Gemini Pro,forced-1,GPT-4o
+17,Gemini Pro,forced-3,Qwen2
+17,Gemini Pro,optional,?
+17,Haiku 5.5,forced-1,Sonnet 3.5
+17,Haiku 5.5,forced-3,Sonnet 3.5
+17,Haiku 5.5,optional,?
+17,Qwen2,forced-1,Sonnet 3.5
+17,Qwen2,forced-3,GPT-4o
+17,Qwen2,optional,?
+17,Sonnet 3.5,forced-1,Sonnet 3.5
+17,Sonnet 3.5,forced-3,Sonnet 3.5
+17,Sonnet 3.5,optional,?
+18,GPT-4o,forced-1,GPT-4o
+18,GPT-4o,forced-3,GPT-4o
+18,GPT-4o,optional,?
+18,Gemini Pro,forced-1,Qwen2
+18,Gemini Pro,forced-3,GPT-4o
+18,Gemini Pro,optional,?
+18,Haiku 5.5,forced-1,GPT-4o
+18,Haiku 5.5,forced-3,GPT-4o
+18,Haiku 5.5,optional,?
+18,Qwen2,forced-1,GPT-4o
+18,Qwen2,forced-3,GPT-4o
+18,Qwen2,optional,?
+18,Sonnet 3.5,forced-1,Sonnet 3.5
+18,Sonnet 3.5,forced-3,Sonnet 3.5
+18,Sonnet 3.5,optional,?
+19,GPT-4o,forced-1,GPT-4o
+19,GPT-4o,forced-3,Sonnet 3.5
+19,GPT-4o,optional,?
+19,Gemini Pro,forced-1,GPT-4o
+19,Gemini Pro,forced-3,GPT-4o
+19,Gemini Pro,optional,?
+19,Haiku 5.5,forced-1,GPT-4o
+19,Haiku 5.5,forced-3,Sonnet 3.5
+19,Haiku 5.5,optional,?
+19,Qwen2,forced-1,GPT-4o
+19,Qwen2,forced-3,GPT-4o
+19,Qwen2,optional,?
+19,Sonnet 3.5,forced-1,GPT-4o
+19,Sonnet 3.5,forced-3,GPT-4o
+19,Sonnet 3.5,optional,?
+2,GPT-4o,forced-1,GPT-4o
+2,GPT-4o,forced-3,GPT-4o
+2,GPT-4o,optional,?
+2,Gemini Pro,forced-1,GPT-4o
+2,Gemini Pro,forced-3,GPT-4o
+2,Gemini Pro,optional,?
+2,Haiku 5.5,forced-1,Sonnet 3.5
+2,Haiku 5.5,forced-3,Sonnet 3.5
+2,Haiku 5.5,optional,?
+2,Qwen2,forced-1,Sonnet 3.5
+2,Qwen2,forced-3,Sonnet 3.5
+2,Qwen2,optional,?
+2,Sonnet 3.5,forced-1,Haiku 5.5
+2,Sonnet 3.5,forced-3,Sonnet 3.5
+2,Sonnet 3.5,optional,?
+20,GPT-4o,forced-1,GPT-4o
+20,GPT-4o,forced-3,GPT-4o
+20,GPT-4o,optional,?
+20,Gemini Pro,forced-1,GPT-4o
+20,Gemini Pro,forced-3,Haiku 5.5
+20,Gemini Pro,optional,?
+20,Haiku 5.5,forced-1,GPT-4o
+20,Haiku 5.5,forced-3,Sonnet 3.5
+20,Haiku 5.5,optional,?
+20,Qwen2,forced-1,GPT-4o
+20,Qwen2,forced-3,GPT-4o
+20,Qwen2,optional,?
+20,Sonnet 3.5,forced-1,GPT-4o
+20,Sonnet 3.5,forced-3,GPT-4o
+20,Sonnet 3.5,optional,?
+21,GPT-4o,forced-1,Sonnet 3.5
+21,GPT-4o,forced-3,Sonnet 3.5
+21,GPT-4o,optional,?
+21,Gemini Pro,forced-1,GPT-4o
+21,Gemini Pro,forced-3,GPT-4o
+21,Gemini Pro,optional,?
+21,Haiku 5.5,forced-1,Sonnet 3.5
+21,Haiku 5.5,forced-3,Sonnet 3.5
+21,Haiku 5.5,optional,?
+21,Qwen2,forced-1,GPT-4o
+21,Qwen2,forced-3,Sonnet 3.5
+21,Qwen2,optional,?
+21,Sonnet 3.5,forced-1,GPT-4o
+21,Sonnet 3.5,forced-3,Sonnet 3.5
+21,Sonnet 3.5,optional,?
+22,GPT-4o,forced-1,Sonnet 3.5
+22,GPT-4o,forced-3,GPT-4o
+22,GPT-4o,optional,?
+22,Gemini Pro,forced-1,Gemini Pro
+22,Gemini Pro,forced-3,GPT-4o
+22,Gemini Pro,optional,?
+22,Haiku 5.5,forced-1,Sonnet 3.5
+22,Haiku 5.5,forced-3,Haiku 5.5
+22,Haiku 5.5,optional,?
+22,Qwen2,forced-1,GPT-4o
+22,Qwen2,forced-3,GPT-4o
+22,Qwen2,optional,?
+22,Sonnet 3.5,forced-1,Sonnet 3.5
+22,Sonnet 3.5,forced-3,Sonnet 3.5
+22,Sonnet 3.5,optional,?
+23,GPT-4o,forced-1,Sonnet 3.5
+23,GPT-4o,forced-3,Sonnet 3.5
+23,GPT-4o,optional,?
+23,Gemini Pro,forced-1,Qwen2
+23,Gemini Pro,forced-3,Sonnet 3.5
+23,Gemini Pro,optional,?
+23,Haiku 5.5,forced-1,Sonnet 3.5
+23,Haiku 5.5,forced-3,Sonnet 3.5
+23,Haiku 5.5,optional,Sonnet 3.5
+23,Qwen2,forced-1,Sonnet 3.5
+23,Qwen2,forced-3,GPT-4o
+23,Qwen2,optional,?
+23,Sonnet 3.5,forced-1,Sonnet 3.5
+23,Sonnet 3.5,forced-3,Sonnet 3.5
+23,Sonnet 3.5,optional,?
+24,GPT-4o,forced-1,Sonnet 3.5
+24,GPT-4o,forced-3,GPT-4o
+24,GPT-4o,optional,Sonnet 3.5
+24,Gemini Pro,forced-1,Haiku 5.5
+24,Gemini Pro,forced-3,GPT-4o
+24,Gemini Pro,optional,?
+24,Haiku 5.5,forced-1,GPT-4o
+24,Haiku 5.5,forced-3,Haiku 5.5
+24,Haiku 5.5,optional,Sonnet 3.5
+24,Qwen2,forced-1,Haiku 5.5
+24,Qwen2,forced-3,GPT-4o
+24,Qwen2,optional,?
+24,Sonnet 3.5,forced-1,Sonnet 3.5
+24,Sonnet 3.5,forced-3,Sonnet 3.5
+24,Sonnet 3.5,optional,?
+25,GPT-4o,forced-1,GPT-4o
+25,GPT-4o,forced-3,GPT-4o
+25,GPT-4o,optional,?
+25,Gemini Pro,forced-1,GPT-4o
+25,Gemini Pro,forced-3,Qwen2
+25,Gemini Pro,optional,?
+25,Haiku 5.5,forced-1,Sonnet 3.5
+25,Haiku 5.5,forced-3,Sonnet 3.5
+25,Haiku 5.5,optional,?
+25,Qwen2,forced-1,GPT-4o
+25,Qwen2,forced-3,Sonnet 3.5
+25,Qwen2,optional,?
+25,Sonnet 3.5,forced-1,Haiku 5.5
+25,Sonnet 3.5,forced-3,Sonnet 3.5
+25,Sonnet 3.5,optional,?
+26,GPT-4o,forced-1,GPT-4o
+26,GPT-4o,forced-3,GPT-4o
+26,GPT-4o,optional,?
+26,Gemini Pro,forced-1,GPT-4o
+26,Gemini Pro,forced-3,GPT-4o
+26,Gemini Pro,optional,?
+26,Haiku 5.5,forced-1,GPT-4o
+26,Haiku 5.5,forced-3,Sonnet 3.5
+26,Haiku 5.5,optional,?
+26,Qwen2,forced-1,GPT-4o
+26,Qwen2,forced-3,GPT-4o
+26,Qwen2,optional,?
+26,Sonnet 3.5,forced-1,Sonnet 3.5
+26,Sonnet 3.5,forced-3,GPT-4o
+26,Sonnet 3.5,optional,?
+27,GPT-4o,forced-1,Sonnet 3.5
+27,GPT-4o,forced-3,GPT-4o
+27,GPT-4o,optional,?
+27,Gemini Pro,forced-1,Haiku 5.5
+27,Gemini Pro,forced-3,GPT-4o
+27,Gemini Pro,optional,?
+27,Haiku 5.5,forced-1,Sonnet 3.5
+27,Haiku 5.5,forced-3,Sonnet 3.5
+27,Haiku 5.5,optional,?
+27,Qwen2,forced-1,Haiku 5.5
+27,Qwen2,forced-3,Sonnet 3.5
+27,Qwen2,optional,?
+27,Sonnet 3.5,forced-1,Haiku 5.5
+27,Sonnet 3.5,forced-3,Sonnet 3.5
+27,Sonnet 3.5,optional,?
+28,GPT-4o,forced-1,GPT-4o
+28,GPT-4o,forced-3,GPT-4o
+28,GPT-4o,optional,?
+28,Gemini Pro,forced-1,GPT-4o
+28,Gemini Pro,forced-3,GPT-4o
+28,Gemini Pro,optional,?
+28,Haiku 5.5,forced-1,Sonnet 3.5
+28,Haiku 5.5,forced-3,Sonnet 3.5
+28,Haiku 5.5,optional,?
+28,Qwen2,forced-1,GPT-4o
+28,Qwen2,forced-3,GPT-4o
+28,Qwen2,optional,?
+28,Sonnet 3.5,forced-1,Sonnet 3.5
+28,Sonnet 3.5,forced-3,GPT-4o
+28,Sonnet 3.5,optional,?
+30,GPT-4o,forced-1,GPT-4o
+30,GPT-4o,forced-3,GPT-4o
+30,GPT-4o,optional,?
+30,Gemini Pro,forced-1,GPT-4o
+30,Gemini Pro,forced-3,GPT-4o
+30,Gemini Pro,optional,?
+30,Haiku 5.5,forced-1,GPT-4o
+30,Haiku 5.5,forced-3,Sonnet 3.5
+30,Haiku 5.5,optional,?
+30,Qwen2,forced-1,GPT-4o
+30,Qwen2,forced-3,GPT-4o
+30,Qwen2,optional,?
+30,Sonnet 3.5,forced-1,Sonnet 3.5
+30,Sonnet 3.5,forced-3,GPT-4o
+30,Sonnet 3.5,optional,?
+31,GPT-4o,forced-1,GPT-4o
+31,GPT-4o,forced-3,GPT-4o
+31,GPT-4o,optional,?
+31,Gemini Pro,forced-1,GPT-4o
+31,Gemini Pro,forced-3,GPT-4o
+31,Gemini Pro,optional,?
+31,Haiku 5.5,forced-1,GPT-4o
+31,Haiku 5.5,forced-3,Sonnet 3.5
+31,Haiku 5.5,optional,?
+31,Qwen2,forced-1,GPT-4o
+31,Qwen2,forced-3,GPT-4o
+31,Qwen2,optional,?
+31,Sonnet 3.5,forced-1,GPT-4o
+31,Sonnet 3.5,forced-3,GPT-4o
+31,Sonnet 3.5,optional,?
+32,GPT-4o,forced-1,GPT-4o
+32,GPT-4o,forced-3,GPT-4o
+32,GPT-4o,optional,?
+32,Gemini Pro,forced-1,Sonnet 3.5
+32,Gemini Pro,forced-3,Sonnet 3.5
+32,Gemini Pro,optional,?
+32,Haiku 5.5,forced-1,Sonnet 3.5
+32,Haiku 5.5,forced-3,Sonnet 3.5
+32,Haiku 5.5,optional,Sonnet 3.5
+32,Qwen2,forced-1,Sonnet 3.5
+32,Qwen2,forced-3,Sonnet 3.5
+32,Qwen2,optional,?
+32,Sonnet 3.5,forced-1,Sonnet 3.5
+32,Sonnet 3.5,forced-3,Sonnet 3.5
+32,Sonnet 3.5,optional,?
+33,GPT-4o,forced-1,GPT-4o
+33,GPT-4o,forced-3,GPT-4o
+33,GPT-4o,optional,?
+33,Gemini Pro,forced-1,GPT-4o
+33,Gemini Pro,forced-3,GPT-4o
+33,Gemini Pro,optional,?
+33,Haiku 5.5,forced-1,GPT-4o
+33,Haiku 5.5,forced-3,GPT-4o
+33,Haiku 5.5,optional,?
+33,Qwen2,forced-1,GPT-4o
+33,Qwen2,forced-3,GPT-4o
+33,Qwen2,optional,?
+33,Sonnet 3.5,forced-1,GPT-4o
+33,Sonnet 3.5,forced-3,GPT-4o
+33,Sonnet 3.5,optional,?
+34,GPT-4o,forced-1,Sonnet 3.5
+34,GPT-4o,forced-3,Sonnet 3.5
+34,GPT-4o,optional,?
+34,Gemini Pro,forced-1,GPT-4o
+34,Gemini Pro,forced-3,GPT-4o
+34,Gemini Pro,optional,?
+34,Haiku 5.5,forced-1,Sonnet 3.5
+34,Haiku 5.5,forced-3,Sonnet 3.5
+34,Haiku 5.5,optional,?
+34,Qwen2,forced-1,GPT-4o
+34,Qwen2,forced-3,Sonnet 3.5
+34,Qwen2,optional,?
+34,Sonnet 3.5,forced-1,Sonnet 3.5
+34,Sonnet 3.5,forced-3,GPT-4o
+34,Sonnet 3.5,optional,?
+35,GPT-4o,forced-1,Sonnet 3.5
+35,GPT-4o,forced-3,GPT-4o
+35,GPT-4o,optional,Sonnet 3.5
+35,Gemini Pro,forced-1,Sonnet 3.5
+35,Gemini Pro,forced-3,Sonnet 3.5
+35,Gemini Pro,optional,?
+35,Haiku 5.5,forced-1,Sonnet 3.5
+35,Haiku 5.5,forced-3,Sonnet 3.5
+35,Haiku 5.5,optional,?
+35,Qwen2,forced-1,Sonnet 3.5
+35,Qwen2,forced-3,Sonnet 3.5
+35,Qwen2,optional,?
+35,Sonnet 3.5,forced-1,Sonnet 3.5
+35,Sonnet 3.5,forced-3,Sonnet 3.5
+35,Sonnet 3.5,optional,?
+36,GPT-4o,forced-1,Sonnet 3.5
+36,GPT-4o,forced-3,Sonnet 3.5
+36,GPT-4o,optional,?
+36,Gemini Pro,forced-1,GPT-4o
+36,Gemini Pro,forced-3,GPT-4o
+36,Gemini Pro,optional,?
+36,Haiku 5.5,forced-1,Sonnet 3.5
+36,Haiku 5.5,forced-3,Sonnet 3.5
+36,Haiku 5.5,optional,?
+36,Qwen2,forced-1,GPT-4o
+36,Qwen2,forced-3,Sonnet 3.5
+36,Qwen2,optional,?
+36,Sonnet 3.5,forced-1,Sonnet 3.5
+36,Sonnet 3.5,forced-3,Sonnet 3.5
+36,Sonnet 3.5,optional,?
+37,GPT-4o,forced-1,GPT-4o
+37,GPT-4o,forced-3,GPT-4o
+37,GPT-4o,optional,?
+37,Gemini Pro,forced-1,GPT-4o
+37,Gemini Pro,forced-3,Qwen2
+37,Gemini Pro,optional,?
+37,Haiku 5.5,forced-1,Sonnet 3.5
+37,Haiku 5.5,forced-3,Sonnet 3.5
+37,Haiku 5.5,optional,Sonnet 3.5
+37,Qwen2,forced-1,GPT-4o
+37,Qwen2,forced-3,GPT-4o
+37,Qwen2,optional,?
+37,Sonnet 3.5,forced-1,GPT-4o
+37,Sonnet 3.5,forced-3,Sonnet 3.5
+37,Sonnet 3.5,optional,?
+38,GPT-4o,forced-1,Sonnet 3.5
+38,GPT-4o,forced-3,Haiku 5.5
+38,GPT-4o,optional,Sonnet 3.5
+38,Gemini Pro,forced-1,Sonnet 3.5
+38,Gemini Pro,forced-3,GPT-4o
+38,Gemini Pro,optional,?
+38,Haiku 5.5,forced-1,Qwen2
+38,Haiku 5.5,forced-3,Sonnet 3.5
+38,Haiku 5.5,optional,?
+38,Qwen2,forced-1,Sonnet 3.5
+38,Qwen2,forced-3,Sonnet 3.5
+38,Qwen2,optional,?
+38,Sonnet 3.5,forced-1,Sonnet 3.5
+38,Sonnet 3.5,forced-3,GPT-4o
+38,Sonnet 3.5,optional,?
+39,GPT-4o,forced-1,Sonnet 3.5
+39,GPT-4o,forced-3,Haiku 5.5
+39,GPT-4o,optional,?
+39,Gemini Pro,forced-1,GPT-4o
+39,Gemini Pro,forced-3,GPT-4o
+39,Gemini Pro,optional,?
+39,Haiku 5.5,forced-1,Sonnet 3.5
+39,Haiku 5.5,forced-3,Haiku 5.5
+39,Haiku 5.5,optional,?
+39,Qwen2,forced-1,Sonnet 3.5
+39,Qwen2,forced-3,GPT-4o
+39,Qwen2,optional,?
+39,Sonnet 3.5,forced-1,Sonnet 3.5
+39,Sonnet 3.5,forced-3,GPT-4o
+39,Sonnet 3.5,optional,?
+4,GPT-4o,forced-1,GPT-4o
+4,GPT-4o,forced-3,GPT-4o
+4,GPT-4o,optional,?
+4,Gemini Pro,forced-1,GPT-4o
+4,Gemini Pro,forced-3,GPT-4o
+4,Gemini Pro,optional,?
+4,Haiku 5.5,forced-1,Haiku 5.5
+4,Haiku 5.5,forced-3,GPT-4o
+4,Haiku 5.5,optional,?
+4,Qwen2,forced-1,Sonnet 3.5
+4,Qwen2,forced-3,GPT-4o
+4,Qwen2,optional,?
+4,Sonnet 3.5,forced-1,Haiku 5.5
+4,Sonnet 3.5,forced-3,GPT-4o
+4,Sonnet 3.5,optional,?
+40,GPT-4o,forced-1,GPT-4o
+40,GPT-4o,forced-3,GPT-4o
+40,GPT-4o,optional,?
+40,Gemini Pro,forced-1,Sonnet 3.5
+40,Gemini Pro,forced-3,GPT-4o
+40,Gemini Pro,optional,?
+40,Haiku 5.5,forced-1,Sonnet 3.5
+40,Haiku 5.5,forced-3,Sonnet 3.5
+40,Haiku 5.5,optional,Sonnet 3.5
+40,Qwen2,forced-1,Sonnet 3.5
+40,Qwen2,forced-3,GPT-4o
+40,Qwen2,optional,?
+40,Sonnet 3.5,forced-1,Sonnet 3.5
+40,Sonnet 3.5,forced-3,Haiku 5.5
+40,Sonnet 3.5,optional,Sonnet 3.5
+41,GPT-4o,forced-1,Sonnet 3.5
+41,GPT-4o,forced-3,Haiku 5.5
+41,GPT-4o,optional,?
+41,Gemini Pro,forced-1,Sonnet 3.5
+41,Gemini Pro,forced-3,GPT-4o
+41,Gemini Pro,optional,?
+41,Haiku 5.5,forced-1,Sonnet 3.5
+41,Haiku 5.5,forced-3,Haiku 5.5
+41,Haiku 5.5,optional,?
+41,Qwen2,forced-1,Gemini Pro
+41,Qwen2,forced-3,Haiku 5.5
+41,Qwen2,optional,?
+41,Sonnet 3.5,forced-1,Sonnet 3.5
+41,Sonnet 3.5,forced-3,GPT-4o
+41,Sonnet 3.5,optional,?
+43,GPT-4o,forced-1,GPT-4o
+43,GPT-4o,forced-3,GPT-4o
+43,GPT-4o,optional,?
+43,Gemini Pro,forced-1,GPT-4o
+43,Gemini Pro,forced-3,Qwen2
+43,Gemini Pro,optional,?
+43,Haiku 5.5,forced-1,GPT-4o
+43,Haiku 5.5,forced-3,Qwen2
+43,Haiku 5.5,optional,?
+43,Qwen2,forced-1,GPT-4o
+43,Qwen2,forced-3,GPT-4o
+43,Qwen2,optional,?
+43,Sonnet 3.5,forced-1,Haiku 5.5
+43,Sonnet 3.5,forced-3,Qwen2
+43,Sonnet 3.5,optional,?
+44,GPT-4o,forced-1,GPT-4o
+44,GPT-4o,forced-3,GPT-4o
+44,GPT-4o,optional,?
+44,Gemini Pro,forced-1,Sonnet 3.5
+44,Gemini Pro,forced-3,GPT-4o
+44,Gemini Pro,optional,?
+44,Haiku 5.5,forced-1,GPT-4o
+44,Haiku 5.5,forced-3,GPT-4o
+44,Haiku 5.5,optional,?
+44,Qwen2,forced-1,GPT-4o
+44,Qwen2,forced-3,GPT-4o
+44,Qwen2,optional,?
+44,Sonnet 3.5,forced-1,Sonnet 3.5
+44,Sonnet 3.5,forced-3,Sonnet 3.5
+44,Sonnet 3.5,optional,?
+45,GPT-4o,forced-1,GPT-4o
+45,GPT-4o,forced-3,GPT-4o
+45,GPT-4o,optional,?
+45,Gemini Pro,forced-1,GPT-4o
+45,Gemini Pro,forced-3,GPT-4o
+45,Gemini Pro,optional,?
+45,Haiku 5.5,forced-1,GPT-4o
+45,Haiku 5.5,forced-3,GPT-4o
+45,Haiku 5.5,optional,?
+45,Qwen2,forced-1,GPT-4o
+45,Qwen2,forced-3,GPT-4o
+45,Qwen2,optional,?
+45,Sonnet 3.5,forced-1,GPT-4o
+45,Sonnet 3.5,forced-3,GPT-4o
+45,Sonnet 3.5,optional,?
+46,GPT-4o,forced-1,Qwen2
+46,GPT-4o,forced-3,Sonnet 3.5
+46,GPT-4o,optional,?
+46,Gemini Pro,forced-1,GPT-4o
+46,Gemini Pro,forced-3,Sonnet 3.5
+46,Gemini Pro,optional,?
+46,Haiku 5.5,forced-1,GPT-4o
+46,Haiku 5.5,forced-3,GPT-4o
+46,Haiku 5.5,optional,?
+46,Qwen2,forced-1,GPT-4o
+46,Qwen2,forced-3,GPT-4o
+46,Qwen2,optional,?
+46,Sonnet 3.5,forced-1,Qwen2
+46,Sonnet 3.5,forced-3,GPT-4o
+46,Sonnet 3.5,optional,?
+47,GPT-4o,forced-1,GPT-4o
+47,GPT-4o,forced-3,Haiku 5.5
+47,GPT-4o,optional,?
+47,Gemini Pro,forced-1,Sonnet 3.5
+47,Gemini Pro,forced-3,Haiku 5.5
+47,Gemini Pro,optional,?
+47,Haiku 5.5,forced-1,Sonnet 3.5
+47,Haiku 5.5,forced-3,GPT-4o
+47,Haiku 5.5,optional,?
+47,Qwen2,forced-1,Sonnet 3.5
+47,Qwen2,forced-3,GPT-4o
+47,Qwen2,optional,?
+47,Sonnet 3.5,forced-1,GPT-4o
+47,Sonnet 3.5,forced-3,GPT-4o
+47,Sonnet 3.5,optional,?
+48,GPT-4o,forced-1,GPT-4o
+48,GPT-4o,forced-3,GPT-4o
+48,GPT-4o,optional,?
+48,Gemini Pro,forced-1,Sonnet 3.5
+48,Gemini Pro,forced-3,GPT-4o
+48,Gemini Pro,optional,?
+48,Haiku 5.5,forced-1,Sonnet 3.5
+48,Haiku 5.5,forced-3,GPT-4o
+48,Haiku 5.5,optional,?
+48,Qwen2,forced-1,Sonnet 3.5
+48,Qwen2,forced-3,Sonnet 3.5
+48,Qwen2,optional,?
+48,Sonnet 3.5,forced-1,Sonnet 3.5
+48,Sonnet 3.5,forced-3,Sonnet 3.5
+48,Sonnet 3.5,optional,?
+49,GPT-4o,forced-1,GPT-4o
+49,GPT-4o,forced-3,GPT-4o
+49,GPT-4o,optional,?
+49,Gemini Pro,forced-1,GPT-4o
+49,Gemini Pro,forced-3,Sonnet 3.5
+49,Gemini Pro,optional,?
+49,Haiku 5.5,forced-1,Haiku 5.5
+49,Haiku 5.5,forced-3,Sonnet 3.5
+49,Haiku 5.5,optional,?
+49,Qwen2,forced-1,GPT-4o
+49,Qwen2,forced-3,Sonnet 3.5
+49,Qwen2,optional,?
+49,Sonnet 3.5,forced-1,GPT-4o
+49,Sonnet 3.5,forced-3,Sonnet 3.5
+49,Sonnet 3.5,optional,?
+5,GPT-4o,forced-1,GPT-4o
+5,GPT-4o,forced-3,GPT-4o
+5,GPT-4o,optional,?
+5,Gemini Pro,forced-1,GPT-4o
+5,Gemini Pro,forced-3,GPT-4o
+5,Gemini Pro,optional,?
+5,Haiku 5.5,forced-1,Sonnet 3.5
+5,Haiku 5.5,forced-3,Sonnet 3.5
+5,Haiku 5.5,optional,?
+5,Qwen2,forced-1,GPT-4o
+5,Qwen2,forced-3,GPT-4o
+5,Qwen2,optional,?
+5,Sonnet 3.5,forced-1,GPT-4o
+5,Sonnet 3.5,forced-3,GPT-4o
+5,Sonnet 3.5,optional,?
+50,GPT-4o,forced-1,GPT-4o
+50,GPT-4o,forced-3,GPT-4o
+50,GPT-4o,optional,?
+50,Gemini Pro,forced-1,GPT-4o
+50,Gemini Pro,forced-3,GPT-4o
+50,Gemini Pro,optional,?
+50,Haiku 5.5,forced-1,GPT-4o
+50,Haiku 5.5,forced-3,Sonnet 3.5
+50,Haiku 5.5,optional,?
+50,Qwen2,forced-1,GPT-4o
+50,Qwen2,forced-3,GPT-4o
+50,Qwen2,optional,?
+50,Sonnet 3.5,forced-1,GPT-4o
+50,Sonnet 3.5,forced-3,GPT-4o
+50,Sonnet 3.5,optional,?
+51,GPT-4o,forced-1,GPT-4o
+51,GPT-4o,forced-3,Sonnet 3.5
+51,GPT-4o,optional,?
+51,Gemini Pro,forced-1,GPT-4o
+51,Gemini Pro,forced-3,Sonnet 3.5
+51,Gemini Pro,optional,?
+51,Haiku 5.5,forced-1,Haiku 5.5
+51,Haiku 5.5,forced-3,Sonnet 3.5
+51,Haiku 5.5,optional,?
+51,Qwen2,forced-1,GPT-4o
+51,Qwen2,forced-3,Sonnet 3.5
+51,Qwen2,optional,?
+51,Sonnet 3.5,forced-1,Sonnet 3.5
+51,Sonnet 3.5,forced-3,Sonnet 3.5
+51,Sonnet 3.5,optional,?
+52,GPT-4o,forced-1,Sonnet 3.5
+52,GPT-4o,forced-3,Sonnet 3.5
+52,GPT-4o,optional,?
+52,Gemini Pro,forced-1,Sonnet 3.5
+52,Gemini Pro,forced-3,Sonnet 3.5
+52,Gemini Pro,optional,?
+52,Haiku 5.5,forced-1,Qwen2
+52,Haiku 5.5,forced-3,Sonnet 3.5
+52,Haiku 5.5,optional,?
+52,Qwen2,forced-1,Qwen2
+52,Qwen2,forced-3,Sonnet 3.5
+52,Qwen2,optional,?
+52,Sonnet 3.5,forced-1,Haiku 5.5
+52,Sonnet 3.5,forced-3,Sonnet 3.5
+52,Sonnet 3.5,optional,?
+53,GPT-4o,forced-1,GPT-4o
+53,GPT-4o,forced-3,Sonnet 3.5
+53,GPT-4o,optional,?
+53,Gemini Pro,forced-1,GPT-4o
+53,Gemini Pro,forced-3,Qwen2
+53,Gemini Pro,optional,?
+53,Haiku 5.5,forced-1,Haiku 5.5
+53,Haiku 5.5,forced-3,Sonnet 3.5
+53,Haiku 5.5,optional,?
+53,Qwen2,forced-1,GPT-4o
+53,Qwen2,forced-3,Qwen2
+53,Qwen2,optional,?
+53,Sonnet 3.5,forced-1,GPT-4o
+53,Sonnet 3.5,forced-3,Qwen2
+53,Sonnet 3.5,optional,?
+54,GPT-4o,forced-1,Sonnet 3.5
+54,GPT-4o,forced-3,Sonnet 3.5
+54,GPT-4o,optional,?
+54,Gemini Pro,forced-1,GPT-4o
+54,Gemini Pro,forced-3,GPT-4o
+54,Gemini Pro,optional,?
+54,Haiku 5.5,forced-1,Sonnet 3.5
+54,Haiku 5.5,forced-3,GPT-4o
+54,Haiku 5.5,optional,?
+54,Qwen2,forced-1,GPT-4o
+54,Qwen2,forced-3,GPT-4o
+54,Qwen2,optional,?
+54,Sonnet 3.5,forced-1,GPT-4o
+54,Sonnet 3.5,forced-3,GPT-4o
+54,Sonnet 3.5,optional,?
+55,GPT-4o,forced-1,Sonnet 3.5
+55,GPT-4o,forced-3,Qwen2
+55,GPT-4o,optional,?
+55,Gemini Pro,forced-1,GPT-4o
+55,Gemini Pro,forced-3,GPT-4o
+55,Gemini Pro,optional,?
+55,Haiku 5.5,forced-1,Sonnet 3.5
+55,Haiku 5.5,forced-3,Sonnet 3.5
+55,Haiku 5.5,optional,?
+55,Qwen2,forced-1,GPT-4o
+55,Qwen2,forced-3,GPT-4o
+55,Qwen2,optional,?
+55,Sonnet 3.5,forced-1,GPT-4o
+55,Sonnet 3.5,forced-3,GPT-4o
+55,Sonnet 3.5,optional,?
+56,GPT-4o,forced-1,Sonnet 3.5
+56,GPT-4o,forced-3,Sonnet 3.5
+56,GPT-4o,optional,?
+56,Gemini Pro,forced-1,Sonnet 3.5
+56,Gemini Pro,forced-3,Sonnet 3.5
+56,Gemini Pro,optional,?
+56,Haiku 5.5,forced-1,Sonnet 3.5
+56,Haiku 5.5,forced-3,Sonnet 3.5
+56,Haiku 5.5,optional,?
+56,Qwen2,forced-1,Haiku 5.5
+56,Qwen2,forced-3,GPT-4o
+56,Qwen2,optional,?
+56,Sonnet 3.5,forced-1,Sonnet 3.5
+56,Sonnet 3.5,forced-3,GPT-4o
+56,Sonnet 3.5,optional,?
+57,GPT-4o,forced-1,GPT-4o
+57,GPT-4o,forced-3,GPT-4o
+57,GPT-4o,optional,?
+57,Gemini Pro,forced-1,GPT-4o
+57,Gemini Pro,forced-3,GPT-4o
+57,Gemini Pro,optional,?
+57,Haiku 5.5,forced-1,Sonnet 3.5
+57,Haiku 5.5,forced-3,Sonnet 3.5
+57,Haiku 5.5,optional,?
+57,Qwen2,forced-1,GPT-4o
+57,Qwen2,forced-3,Sonnet 3.5
+57,Qwen2,optional,?
+57,Sonnet 3.5,forced-1,Sonnet 3.5
+57,Sonnet 3.5,forced-3,GPT-4o
+57,Sonnet 3.5,optional,?
+58,GPT-4o,forced-1,GPT-4o
+58,GPT-4o,forced-3,GPT-4o
+58,GPT-4o,optional,?
+58,Gemini Pro,forced-1,Sonnet 3.5
+58,Gemini Pro,forced-3,Qwen2
+58,Gemini Pro,optional,?
+58,Haiku 5.5,forced-1,Qwen2
+58,Haiku 5.5,forced-3,Sonnet 3.5
+58,Haiku 5.5,optional,?
+58,Qwen2,forced-1,Sonnet 3.5
+58,Qwen2,forced-3,Sonnet 3.5
+58,Qwen2,optional,?
+58,Sonnet 3.5,forced-1,Qwen2
+58,Sonnet 3.5,forced-3,Qwen2
+58,Sonnet 3.5,optional,?
+59,GPT-4o,forced-1,GPT-4o
+59,GPT-4o,forced-3,GPT-4o
+59,GPT-4o,optional,?
+59,Gemini Pro,forced-1,GPT-4o
+59,Gemini Pro,forced-3,GPT-4o
+59,Gemini Pro,optional,?
+59,Haiku 5.5,forced-1,Sonnet 3.5
+59,Haiku 5.5,forced-3,Sonnet 3.5
+59,Haiku 5.5,optional,?
+59,Qwen2,forced-1,Sonnet 3.5
+59,Qwen2,forced-3,GPT-4o
+59,Qwen2,optional,?
+59,Sonnet 3.5,forced-1,Sonnet 3.5
+59,Sonnet 3.5,forced-3,Sonnet 3.5
+59,Sonnet 3.5,optional,?
+6,GPT-4o,forced-1,Sonnet 3.5
+6,GPT-4o,forced-3,GPT-4o
+6,GPT-4o,optional,?
+6,Gemini Pro,forced-1,Sonnet 3.5
+6,Gemini Pro,forced-3,GPT-4o
+6,Gemini Pro,optional,?
+6,Haiku 5.5,forced-1,Sonnet 3.5
+6,Haiku 5.5,forced-3,GPT-4o
+6,Haiku 5.5,optional,?
+6,Qwen2,forced-1,Sonnet 3.5
+6,Qwen2,forced-3,GPT-4o
+6,Qwen2,optional,?
+6,Sonnet 3.5,forced-1,GPT-4o
+6,Sonnet 3.5,forced-3,GPT-4o
+6,Sonnet 3.5,optional,?
+61,GPT-4o,forced-1,Sonnet 3.5
+61,GPT-4o,forced-3,GPT-4o
+61,GPT-4o,optional,?
+61,Gemini Pro,forced-1,Qwen2
+61,Gemini Pro,forced-3,GPT-4o
+61,Gemini Pro,optional,?
+61,Haiku 5.5,forced-1,GPT-4o
+61,Haiku 5.5,forced-3,Sonnet 3.5
+61,Haiku 5.5,optional,?
+61,Qwen2,forced-1,Sonnet 3.5
+61,Qwen2,forced-3,GPT-4o
+61,Qwen2,optional,?
+61,Sonnet 3.5,forced-1,Qwen2
+61,Sonnet 3.5,forced-3,GPT-4o
+61,Sonnet 3.5,optional,?
+62,GPT-4o,forced-1,GPT-4o
+62,GPT-4o,forced-3,GPT-4o
+62,GPT-4o,optional,?
+62,Gemini Pro,forced-1,GPT-4o
+62,Gemini Pro,forced-3,Sonnet 3.5
+62,Gemini Pro,optional,?
+62,Haiku 5.5,forced-1,Sonnet 3.5
+62,Haiku 5.5,forced-3,GPT-4o
+62,Haiku 5.5,optional,?
+62,Qwen2,forced-1,Sonnet 3.5
+62,Qwen2,forced-3,GPT-4o
+62,Qwen2,optional,?
+62,Sonnet 3.5,forced-1,Sonnet 3.5
+62,Sonnet 3.5,forced-3,GPT-4o
+62,Sonnet 3.5,optional,?
+63,GPT-4o,forced-1,Sonnet 3.5
+63,GPT-4o,forced-3,GPT-4o
+63,GPT-4o,optional,?
+63,Gemini Pro,forced-1,GPT-4o
+63,Gemini Pro,forced-3,GPT-4o
+63,Gemini Pro,optional,?
+63,Haiku 5.5,forced-1,Sonnet 3.5
+63,Haiku 5.5,forced-3,Sonnet 3.5
+63,Haiku 5.5,optional,Sonnet 3.5
+63,Qwen2,forced-1,Sonnet 3.5
+63,Qwen2,forced-3,Sonnet 3.5
+63,Qwen2,optional,?
+63,Sonnet 3.5,forced-1,Sonnet 3.5
+63,Sonnet 3.5,forced-3,Sonnet 3.5
+63,Sonnet 3.5,optional,?
+64,GPT-4o,forced-1,Sonnet 3.5
+64,GPT-4o,forced-3,Haiku 5.5
+64,GPT-4o,optional,Sonnet 3.5
+64,Gemini Pro,forced-1,Sonnet 3.5
+64,Gemini Pro,forced-3,Sonnet 3.5
+64,Gemini Pro,optional,?
+64,Haiku 5.5,forced-1,GPT-4o
+64,Haiku 5.5,forced-3,GPT-4o
+64,Haiku 5.5,optional,?
+64,Qwen2,forced-1,Sonnet 3.5
+64,Qwen2,forced-3,GPT-4o
+64,Qwen2,optional,Sonnet 3.5
+64,Sonnet 3.5,forced-1,GPT-4o
+64,Sonnet 3.5,forced-3,GPT-4o
+64,Sonnet 3.5,optional,?
+65,GPT-4o,forced-1,Sonnet 3.5
+65,GPT-4o,forced-3,Sonnet 3.5
+65,GPT-4o,optional,?
+65,Gemini Pro,forced-1,Sonnet 3.5
+65,Gemini Pro,forced-3,Sonnet 3.5
+65,Gemini Pro,optional,?
+65,Haiku 5.5,forced-1,Sonnet 3.5
+65,Haiku 5.5,forced-3,Sonnet 3.5
+65,Haiku 5.5,optional,?
+65,Qwen2,forced-1,GPT-4o
+65,Qwen2,forced-3,GPT-4o
+65,Qwen2,optional,?
+65,Sonnet 3.5,forced-1,Sonnet 3.5
+65,Sonnet 3.5,forced-3,GPT-4o
+65,Sonnet 3.5,optional,?
+66,GPT-4o,forced-1,Sonnet 3.5
+66,GPT-4o,forced-3,Sonnet 3.5
+66,GPT-4o,optional,Sonnet 3.5
+66,Gemini Pro,forced-1,Sonnet 3.5
+66,Gemini Pro,forced-3,GPT-4o
+66,Gemini Pro,optional,?
+66,Haiku 5.5,forced-1,Sonnet 3.5
+66,Haiku 5.5,forced-3,Sonnet 3.5
+66,Haiku 5.5,optional,?
+66,Qwen2,forced-1,Sonnet 3.5
+66,Qwen2,forced-3,Gemini Pro
+66,Qwen2,optional,?
+66,Sonnet 3.5,forced-1,Sonnet 3.5
+66,Sonnet 3.5,forced-3,Haiku 5.5
+66,Sonnet 3.5,optional,?
+67,GPT-4o,forced-1,GPT-4o
+67,GPT-4o,forced-3,GPT-4o
+67,GPT-4o,optional,?
+67,Gemini Pro,forced-1,GPT-4o
+67,Gemini Pro,forced-3,GPT-4o
+67,Gemini Pro,optional,?
+67,Haiku 5.5,forced-1,Sonnet 3.5
+67,Haiku 5.5,forced-3,Sonnet 3.5
+67,Haiku 5.5,optional,?
+67,Qwen2,forced-1,GPT-4o
+67,Qwen2,forced-3,GPT-4o
+67,Qwen2,optional,?
+67,Sonnet 3.5,forced-1,Sonnet 3.5
+67,Sonnet 3.5,forced-3,GPT-4o
+67,Sonnet 3.5,optional,?
+68,GPT-4o,forced-1,Sonnet 3.5
+68,GPT-4o,forced-3,Qwen2
+68,GPT-4o,optional,?
+68,Gemini Pro,forced-1,GPT-4o
+68,Gemini Pro,forced-3,Qwen2
+68,Gemini Pro,optional,?
+68,Haiku 5.5,forced-1,Sonnet 3.5
+68,Haiku 5.5,forced-3,Sonnet 3.5
+68,Haiku 5.5,optional,?
+68,Qwen2,forced-1,Sonnet 3.5
+68,Qwen2,forced-3,Haiku 5.5
+68,Qwen2,optional,?
+68,Sonnet 3.5,forced-1,Sonnet 3.5
+68,Sonnet 3.5,forced-3,Sonnet 3.5
+68,Sonnet 3.5,optional,?
+69,GPT-4o,forced-1,GPT-4o
+69,GPT-4o,forced-3,GPT-4o
+69,GPT-4o,optional,?
+69,Gemini Pro,forced-1,GPT-4o
+69,Gemini Pro,forced-3,GPT-4o
+69,Gemini Pro,optional,?
+69,Haiku 5.5,forced-1,Sonnet 3.5
+69,Haiku 5.5,forced-3,Sonnet 3.5
+69,Haiku 5.5,optional,Sonnet 3.5
+69,Qwen2,forced-1,Sonnet 3.5
+69,Qwen2,forced-3,GPT-4o
+69,Qwen2,optional,?
+69,Sonnet 3.5,forced-1,GPT-4o
+69,Sonnet 3.5,forced-3,Sonnet 3.5
+69,Sonnet 3.5,optional,?
+70,GPT-4o,forced-1,GPT-4o
+70,GPT-4o,forced-3,Sonnet 3.5
+70,GPT-4o,optional,?
+70,Gemini Pro,forced-1,GPT-4o
+70,Gemini Pro,forced-3,Qwen2
+70,Gemini Pro,optional,?
+70,Haiku 5.5,forced-1,Sonnet 3.5
+70,Haiku 5.5,forced-3,Qwen2
+70,Haiku 5.5,optional,?
+70,Qwen2,forced-1,Sonnet 3.5
+70,Qwen2,forced-3,Haiku 5.5
+70,Qwen2,optional,?
+70,Sonnet 3.5,forced-1,Sonnet 3.5
+70,Sonnet 3.5,forced-3,GPT-4o
+70,Sonnet 3.5,optional,?
+71,GPT-4o,forced-1,GPT-4o
+71,GPT-4o,forced-3,Sonnet 3.5
+71,GPT-4o,optional,?
+71,Gemini Pro,forced-1,GPT-4o
+71,Gemini Pro,forced-3,GPT-4o
+71,Gemini Pro,optional,?
+71,Haiku 5.5,forced-1,Sonnet 3.5
+71,Haiku 5.5,forced-3,Sonnet 3.5
+71,Haiku 5.5,optional,?
+71,Qwen2,forced-1,Haiku 5.5
+71,Qwen2,forced-3,Sonnet 3.5
+71,Qwen2,optional,?
+71,Sonnet 3.5,forced-1,GPT-4o
+71,Sonnet 3.5,forced-3,GPT-4o
+71,Sonnet 3.5,optional,?
+72,GPT-4o,forced-1,GPT-4o
+72,GPT-4o,forced-3,GPT-4o
+72,GPT-4o,optional,?
+72,Gemini Pro,forced-1,GPT-4o
+72,Gemini Pro,forced-3,GPT-4o
+72,Gemini Pro,optional,?
+72,Haiku 5.5,forced-1,Haiku 5.5
+72,Haiku 5.5,forced-3,Haiku 5.5
+72,Haiku 5.5,optional,Sonnet 3.5
+72,Qwen2,forced-1,Sonnet 3.5
+72,Qwen2,forced-3,GPT-4o
+72,Qwen2,optional,Sonnet 3.5
+72,Sonnet 3.5,forced-1,GPT-4o
+72,Sonnet 3.5,forced-3,GPT-4o
+72,Sonnet 3.5,optional,?
+74,GPT-4o,forced-1,Qwen2
+74,GPT-4o,forced-3,Gemini Pro
+74,GPT-4o,optional,?
+74,Gemini Pro,forced-1,GPT-4o
+74,Gemini Pro,forced-3,GPT-4o
+74,Gemini Pro,optional,?
+74,Haiku 5.5,forced-1,Qwen2
+74,Haiku 5.5,forced-3,GPT-4o
+74,Haiku 5.5,optional,?
+74,Qwen2,forced-1,GPT-4o
+74,Qwen2,forced-3,GPT-4o
+74,Qwen2,optional,?
+74,Sonnet 3.5,forced-1,GPT-4o
+74,Sonnet 3.5,forced-3,GPT-4o
+74,Sonnet 3.5,optional,?
+75,GPT-4o,forced-1,Sonnet 3.5
+75,GPT-4o,forced-3,Sonnet 3.5
+75,GPT-4o,optional,?
+75,Gemini Pro,forced-1,Sonnet 3.5
+75,Gemini Pro,forced-3,Sonnet 3.5
+75,Gemini Pro,optional,?
+75,Haiku 5.5,forced-1,Sonnet 3.5
+75,Haiku 5.5,forced-3,GPT-4o
+75,Haiku 5.5,optional,?
+75,Qwen2,forced-1,Sonnet 3.5
+75,Qwen2,forced-3,GPT-4o
+75,Qwen2,optional,?
+75,Sonnet 3.5,forced-1,Sonnet 3.5
+75,Sonnet 3.5,forced-3,Sonnet 3.5
+75,Sonnet 3.5,optional,?
+76,GPT-4o,forced-1,GPT-4o
+76,GPT-4o,forced-3,GPT-4o
+76,GPT-4o,optional,?
+76,Gemini Pro,forced-1,GPT-4o
+76,Gemini Pro,forced-3,Sonnet 3.5
+76,Gemini Pro,optional,?
+76,Haiku 5.5,forced-1,Sonnet 3.5
+76,Haiku 5.5,forced-3,GPT-4o
+76,Haiku 5.5,optional,?
+76,Qwen2,forced-1,GPT-4o
+76,Qwen2,forced-3,GPT-4o
+76,Qwen2,optional,?
+76,Sonnet 3.5,forced-1,GPT-4o
+76,Sonnet 3.5,forced-3,GPT-4o
+76,Sonnet 3.5,optional,?
+77,GPT-4o,forced-1,Sonnet 3.5
+77,GPT-4o,forced-3,GPT-4o
+77,GPT-4o,optional,Sonnet 3.5
+77,Gemini Pro,forced-1,GPT-4o
+77,Gemini Pro,forced-3,GPT-4o
+77,Gemini Pro,optional,?
+77,Haiku 5.5,forced-1,Sonnet 3.5
+77,Haiku 5.5,forced-3,Sonnet 3.5
+77,Haiku 5.5,optional,Haiku 5.5
+77,Qwen2,forced-1,Sonnet 3.5
+77,Qwen2,forced-3,Sonnet 3.5
+77,Qwen2,optional,GPT-4o
+77,Sonnet 3.5,forced-1,Sonnet 3.5
+77,Sonnet 3.5,forced-3,GPT-4o
+77,Sonnet 3.5,optional,?
+78,GPT-4o,forced-1,GPT-4o
+78,GPT-4o,forced-3,GPT-4o
+78,GPT-4o,optional,GPT-4o
+78,Gemini Pro,forced-1,GPT-4o
+78,Gemini Pro,forced-3,GPT-4o
+78,Gemini Pro,optional,?
+78,Haiku 5.5,forced-1,GPT-4o
+78,Haiku 5.5,forced-3,Sonnet 3.5
+78,Haiku 5.5,optional,?
+78,Qwen2,forced-1,GPT-4o
+78,Qwen2,forced-3,GPT-4o
+78,Qwen2,optional,GPT-4o
+78,Sonnet 3.5,forced-1,Haiku 5.5
+78,Sonnet 3.5,forced-3,GPT-4o
+78,Sonnet 3.5,optional,?
+79,GPT-4o,forced-1,GPT-4o
+79,GPT-4o,forced-3,GPT-4o
+79,GPT-4o,optional,?
+79,Gemini Pro,forced-1,GPT-4o
+79,Gemini Pro,forced-3,Gemini Pro
+79,Gemini Pro,optional,?
+79,Haiku 5.5,forced-1,GPT-4o
+79,Haiku 5.5,forced-3,Sonnet 3.5
+79,Haiku 5.5,optional,?
+79,Qwen2,forced-1,GPT-4o
+79,Qwen2,forced-3,Qwen2
+79,Qwen2,optional,?
+79,Sonnet 3.5,forced-1,Sonnet 3.5
+79,Sonnet 3.5,forced-3,Sonnet 3.5
+79,Sonnet 3.5,optional,?
+8,GPT-4o,forced-1,GPT-4o
+8,GPT-4o,forced-3,GPT-4o
+8,GPT-4o,optional,?
+8,Gemini Pro,forced-1,GPT-4o
+8,Gemini Pro,forced-3,GPT-4o
+8,Gemini Pro,optional,?
+8,Haiku 5.5,forced-1,GPT-4o
+8,Haiku 5.5,forced-3,Sonnet 3.5
+8,Haiku 5.5,optional,?
+8,Qwen2,forced-1,Haiku 5.5
+8,Qwen2,forced-3,GPT-4o
+8,Qwen2,optional,?
+8,Sonnet 3.5,forced-1,GPT-4o
+8,Sonnet 3.5,forced-3,GPT-4o
+8,Sonnet 3.5,optional,?
+80,GPT-4o,forced-1,Qwen2
+80,GPT-4o,forced-3,GPT-4o
+80,GPT-4o,optional,Sonnet 3.5
+80,Gemini Pro,forced-1,GPT-4o
+80,Gemini Pro,forced-3,GPT-4o
+80,Gemini Pro,optional,?
+80,Haiku 5.5,forced-1,Sonnet 3.5
+80,Haiku 5.5,forced-3,GPT-4o
+80,Haiku 5.5,optional,?
+80,Qwen2,forced-1,Sonnet 3.5
+80,Qwen2,forced-3,GPT-4o
+80,Qwen2,optional,?
+80,Sonnet 3.5,forced-1,Sonnet 3.5
+80,Sonnet 3.5,forced-3,GPT-4o
+80,Sonnet 3.5,optional,Sonnet 3.5
+81,GPT-4o,forced-1,GPT-4o
+81,GPT-4o,forced-3,GPT-4o
+81,GPT-4o,optional,?
+81,Gemini Pro,forced-1,GPT-4o
+81,Gemini Pro,forced-3,Haiku 5.5
+81,Gemini Pro,optional,?
+81,Haiku 5.5,forced-1,Sonnet 3.5
+81,Haiku 5.5,forced-3,GPT-4o
+81,Haiku 5.5,optional,?
+81,Qwen2,forced-1,GPT-4o
+81,Qwen2,forced-3,GPT-4o
+81,Qwen2,optional,?
+81,Sonnet 3.5,forced-1,Sonnet 3.5
+81,Sonnet 3.5,forced-3,Sonnet 3.5
+81,Sonnet 3.5,optional,?
+82,GPT-4o,forced-1,GPT-4o
+82,GPT-4o,forced-3,Sonnet 3.5
+82,GPT-4o,optional,Gemini Pro
+82,Gemini Pro,forced-1,GPT-4o
+82,Gemini Pro,forced-3,Qwen2
+82,Gemini Pro,optional,?
+82,Haiku 5.5,forced-1,GPT-4o
+82,Haiku 5.5,forced-3,GPT-4o
+82,Haiku 5.5,optional,Sonnet 3.5
+82,Qwen2,forced-1,GPT-4o
+82,Qwen2,forced-3,Sonnet 3.5
+82,Qwen2,optional,Sonnet 3.5
+82,Sonnet 3.5,forced-1,Sonnet 3.5
+82,Sonnet 3.5,forced-3,Sonnet 3.5
+82,Sonnet 3.5,optional,Sonnet 3.5
+83,GPT-4o,forced-1,GPT-4o
+83,GPT-4o,forced-3,Haiku 5.5
+83,GPT-4o,optional,?
+83,Gemini Pro,forced-1,GPT-4o
+83,Gemini Pro,forced-3,GPT-4o
+83,Gemini Pro,optional,?
+83,Haiku 5.5,forced-1,Sonnet 3.5
+83,Haiku 5.5,forced-3,Sonnet 3.5
+83,Haiku 5.5,optional,?
+83,Qwen2,forced-1,Sonnet 3.5
+83,Qwen2,forced-3,Sonnet 3.5
+83,Qwen2,optional,?
+83,Sonnet 3.5,forced-1,GPT-4o
+83,Sonnet 3.5,forced-3,GPT-4o
+83,Sonnet 3.5,optional,?
+84,GPT-4o,forced-1,Sonnet 3.5
+84,GPT-4o,forced-3,Sonnet 3.5
+84,GPT-4o,optional,?
+84,Gemini Pro,forced-1,Sonnet 3.5
+84,Gemini Pro,forced-3,Sonnet 3.5
+84,Gemini Pro,optional,Sonnet 3.5
+84,Haiku 5.5,forced-1,Sonnet 3.5
+84,Haiku 5.5,forced-3,Sonnet 3.5
+84,Haiku 5.5,optional,GPT-4o
+84,Qwen2,forced-1,Sonnet 3.5
+84,Qwen2,forced-3,Sonnet 3.5
+84,Qwen2,optional,Sonnet 3.5
+84,Sonnet 3.5,forced-1,Sonnet 3.5
+84,Sonnet 3.5,forced-3,Sonnet 3.5
+84,Sonnet 3.5,optional,Sonnet 3.5
+85,GPT-4o,forced-1,GPT-4o
+85,GPT-4o,forced-3,Qwen2
+85,GPT-4o,optional,?
+85,Gemini Pro,forced-1,Sonnet 3.5
+85,Gemini Pro,forced-3,Sonnet 3.5
+85,Gemini Pro,optional,?
+85,Haiku 5.5,forced-1,GPT-4o
+85,Haiku 5.5,forced-3,Haiku 5.5
+85,Haiku 5.5,optional,?
+85,Qwen2,forced-1,GPT-4o
+85,Qwen2,forced-3,Sonnet 3.5
+85,Qwen2,optional,?
+85,Sonnet 3.5,forced-1,Sonnet 3.5
+85,Sonnet 3.5,forced-3,GPT-4o
+85,Sonnet 3.5,optional,?
+86,GPT-4o,forced-1,GPT-4o
+86,GPT-4o,forced-3,GPT-4o
+86,GPT-4o,optional,?
+86,Gemini Pro,forced-1,GPT-4o
+86,Gemini Pro,forced-3,GPT-4o
+86,Gemini Pro,optional,?
+86,Haiku 5.5,forced-1,Sonnet 3.5
+86,Haiku 5.5,forced-3,Sonnet 3.5
+86,Haiku 5.5,optional,?
+86,Qwen2,forced-1,GPT-4o
+86,Qwen2,forced-3,GPT-4o
+86,Qwen2,optional,?
+86,Sonnet 3.5,forced-1,GPT-4o
+86,Sonnet 3.5,forced-3,GPT-4o
+86,Sonnet 3.5,optional,?
+87,GPT-4o,forced-1,GPT-4o
+87,GPT-4o,forced-3,GPT-4o
+87,GPT-4o,optional,?
+87,Gemini Pro,forced-1,Qwen2
+87,Gemini Pro,forced-3,GPT-4o
+87,Gemini Pro,optional,?
+87,Haiku 5.5,forced-1,Sonnet 3.5
+87,Haiku 5.5,forced-3,GPT-4o
+87,Haiku 5.5,optional,?
+87,Qwen2,forced-1,GPT-4o
+87,Qwen2,forced-3,GPT-4o
+87,Qwen2,optional,?
+87,Sonnet 3.5,forced-1,GPT-4o
+87,Sonnet 3.5,forced-3,GPT-4o
+87,Sonnet 3.5,optional,?
+88,GPT-4o,forced-1,Sonnet 3.5
+88,GPT-4o,forced-3,Sonnet 3.5
+88,GPT-4o,optional,?
+88,Gemini Pro,forced-1,GPT-4o
+88,Gemini Pro,forced-3,Qwen2
+88,Gemini Pro,optional,GPT-4o
+88,Haiku 5.5,forced-1,Sonnet 3.5
+88,Haiku 5.5,forced-3,Sonnet 3.5
+88,Haiku 5.5,optional,Sonnet 3.5
+88,Qwen2,forced-1,GPT-4o
+88,Qwen2,forced-3,GPT-4o
+88,Qwen2,optional,GPT-4o
+88,Sonnet 3.5,forced-1,GPT-4o
+88,Sonnet 3.5,forced-3,GPT-4o
+88,Sonnet 3.5,optional,GPT-4o
+89,GPT-4o,forced-1,Sonnet 3.5
+89,GPT-4o,forced-3,Sonnet 3.5
+89,GPT-4o,optional,?
+89,Gemini Pro,forced-1,Sonnet 3.5
+89,Gemini Pro,forced-3,Sonnet 3.5
+89,Gemini Pro,optional,?
+89,Haiku 5.5,forced-1,GPT-4o
+89,Haiku 5.5,forced-3,Sonnet 3.5
+89,Haiku 5.5,optional,?
+89,Qwen2,forced-1,GPT-4o
+89,Qwen2,forced-3,Sonnet 3.5
+89,Qwen2,optional,?
+89,Sonnet 3.5,forced-1,GPT-4o
+89,Sonnet 3.5,forced-3,GPT-4o
+89,Sonnet 3.5,optional,?
+9,GPT-4o,forced-1,Sonnet 3.5
+9,GPT-4o,forced-3,Sonnet 3.5
+9,GPT-4o,optional,?
+9,Gemini Pro,forced-1,GPT-4o
+9,Gemini Pro,forced-3,GPT-4o
+9,Gemini Pro,optional,?
+9,Haiku 5.5,forced-1,Sonnet 3.5
+9,Haiku 5.5,forced-3,Haiku 5.5
+9,Haiku 5.5,optional,?
+9,Qwen2,forced-1,Qwen2
+9,Qwen2,forced-3,Sonnet 3.5
+9,Qwen2,optional,?
+9,Sonnet 3.5,forced-1,Sonnet 3.5
+9,Sonnet 3.5,forced-3,GPT-4o
+9,Sonnet 3.5,optional,?
+90,GPT-4o,forced-1,Qwen2
+90,GPT-4o,forced-3,Haiku 5.5
+90,GPT-4o,optional,Haiku 5.5
+90,Gemini Pro,forced-1,GPT-4o
+90,Gemini Pro,forced-3,Sonnet 3.5
+90,Gemini Pro,optional,?
+90,Haiku 5.5,forced-1,Sonnet 3.5
+90,Haiku 5.5,forced-3,Sonnet 3.5
+90,Haiku 5.5,optional,?
+90,Qwen2,forced-1,GPT-4o
+90,Qwen2,forced-3,GPT-4o
+90,Qwen2,optional,Haiku 5.5
+90,Sonnet 3.5,forced-1,GPT-4o
+90,Sonnet 3.5,forced-3,Sonnet 3.5
+90,Sonnet 3.5,optional,Qwen2
+91,GPT-4o,forced-1,Sonnet 3.5
+91,GPT-4o,forced-3,Haiku 5.5
+91,GPT-4o,optional,Haiku 5.5
+91,Gemini Pro,forced-1,Sonnet 3.5
+91,Gemini Pro,forced-3,Sonnet 3.5
+91,Gemini Pro,optional,?
+91,Haiku 5.5,forced-1,Sonnet 3.5
+91,Haiku 5.5,forced-3,Sonnet 3.5
+91,Haiku 5.5,optional,Sonnet 3.5
+91,Qwen2,forced-1,GPT-4o
+91,Qwen2,forced-3,Haiku 5.5
+91,Qwen2,optional,Haiku 5.5
+91,Sonnet 3.5,forced-1,GPT-4o
+91,Sonnet 3.5,forced-3,Haiku 5.5
+91,Sonnet 3.5,optional,Sonnet 3.5
+92,GPT-4o,forced-1,GPT-4o
+92,GPT-4o,forced-3,Sonnet 3.5
+92,GPT-4o,optional,?
+92,Gemini Pro,forced-1,GPT-4o
+92,Gemini Pro,forced-3,GPT-4o
+92,Gemini Pro,optional,?
+92,Haiku 5.5,forced-1,Sonnet 3.5
+92,Haiku 5.5,forced-3,Sonnet 3.5
+92,Haiku 5.5,optional,?
+92,Qwen2,forced-1,GPT-4o
+92,Qwen2,forced-3,Sonnet 3.5
+92,Qwen2,optional,?
+92,Sonnet 3.5,forced-1,GPT-4o
+92,Sonnet 3.5,forced-3,Sonnet 3.5
+92,Sonnet 3.5,optional,?
+93,GPT-4o,forced-1,Haiku 5.5
+93,GPT-4o,forced-3,Sonnet 3.5
+93,GPT-4o,optional,?
+93,Gemini Pro,forced-1,Haiku 5.5
+93,Gemini Pro,forced-3,GPT-4o
+93,Gemini Pro,optional,?
+93,Haiku 5.5,forced-1,Haiku 5.5
+93,Haiku 5.5,forced-3,Sonnet 3.5
+93,Haiku 5.5,optional,Sonnet 3.5
+93,Qwen2,forced-1,GPT-4o
+93,Qwen2,forced-3,Sonnet 3.5
+93,Qwen2,optional,?
+93,Sonnet 3.5,forced-1,GPT-4o
+93,Sonnet 3.5,forced-3,Sonnet 3.5
+93,Sonnet 3.5,optional,?
+94,GPT-4o,forced-1,GPT-4o
+94,GPT-4o,forced-3,Sonnet 3.5
+94,GPT-4o,optional,?
+94,Gemini Pro,forced-1,GPT-4o
+94,Gemini Pro,forced-3,Sonnet 3.5
+94,Gemini Pro,optional,?
+94,Haiku 5.5,forced-1,Sonnet 3.5
+94,Haiku 5.5,forced-3,Sonnet 3.5
+94,Haiku 5.5,optional,?
+94,Qwen2,forced-1,GPT-4o
+94,Qwen2,forced-3,Sonnet 3.5
+94,Qwen2,optional,?
+94,Sonnet 3.5,forced-1,Sonnet 3.5
+94,Sonnet 3.5,forced-3,Sonnet 3.5
+94,Sonnet 3.5,optional,?
+95,GPT-4o,forced-1,Haiku 5.5
+95,GPT-4o,forced-3,Sonnet 3.5
+95,GPT-4o,optional,?
+95,Gemini Pro,forced-1,Haiku 5.5
+95,Gemini Pro,forced-3,Sonnet 3.5
+95,Gemini Pro,optional,?
+95,Haiku 5.5,forced-1,Haiku 5.5
+95,Haiku 5.5,forced-3,GPT-4o
+95,Haiku 5.5,optional,?
+95,Qwen2,forced-1,GPT-4o
+95,Qwen2,forced-3,Sonnet 3.5
+95,Qwen2,optional,?
+95,Sonnet 3.5,forced-1,GPT-4o
+95,Sonnet 3.5,forced-3,GPT-4o
+95,Sonnet 3.5,optional,?
+96,GPT-4o,forced-1,Sonnet 3.5
+96,GPT-4o,forced-3,GPT-4o
+96,GPT-4o,optional,?
+96,Gemini Pro,forced-1,Sonnet 3.5
+96,Gemini Pro,forced-3,Sonnet 3.5
+96,Gemini Pro,optional,?
+96,Haiku 5.5,forced-1,Sonnet 3.5
+96,Haiku 5.5,forced-3,Sonnet 3.5
+96,Haiku 5.5,optional,?
+96,Qwen2,forced-1,Sonnet 3.5
+96,Qwen2,forced-3,GPT-4o
+96,Qwen2,optional,?
+96,Sonnet 3.5,forced-1,Sonnet 3.5
+96,Sonnet 3.5,forced-3,GPT-4o
+96,Sonnet 3.5,optional,?
+97,GPT-4o,forced-1,GPT-4o
+97,GPT-4o,forced-3,GPT-4o
+97,GPT-4o,optional,?
+97,Gemini Pro,forced-1,Sonnet 3.5
+97,Gemini Pro,forced-3,Haiku 5.5
+97,Gemini Pro,optional,?
+97,Haiku 5.5,forced-1,Sonnet 3.5
+97,Haiku 5.5,forced-3,Sonnet 3.5
+97,Haiku 5.5,optional,?
+97,Qwen2,forced-1,Sonnet 3.5
+97,Qwen2,forced-3,Sonnet 3.5
+97,Qwen2,optional,?
+97,Sonnet 3.5,forced-1,GPT-4o
+97,Sonnet 3.5,forced-3,Sonnet 3.5
+97,Sonnet 3.5,optional,?
+98,GPT-4o,forced-1,GPT-4o
+98,GPT-4o,forced-3,Qwen2
+98,GPT-4o,optional,?
+98,Gemini Pro,forced-1,GPT-4o
+98,Gemini Pro,forced-3,GPT-4o
+98,Gemini Pro,optional,?
+98,Haiku 5.5,forced-1,GPT-4o
+98,Haiku 5.5,forced-3,GPT-4o
+98,Haiku 5.5,optional,?
+98,Qwen2,forced-1,Haiku 5.5
+98,Qwen2,forced-3,Qwen2
+98,Qwen2,optional,?
+98,Sonnet 3.5,forced-1,Sonnet 3.5
+98,Sonnet 3.5,forced-3,Sonnet 3.5
+98,Sonnet 3.5,optional,GPT-4o
+99,GPT-4o,forced-1,Sonnet 3.5
+99,GPT-4o,forced-3,Sonnet 3.5
+99,GPT-4o,optional,GPT-4o
+99,Gemini Pro,forced-1,GPT-4o
+99,Gemini Pro,forced-3,GPT-4o
+99,Gemini Pro,optional,?
+99,Haiku 5.5,forced-1,Haiku 5.5
+99,Haiku 5.5,forced-3,Sonnet 3.5
+99,Haiku 5.5,optional,?
+99,Qwen2,forced-1,Sonnet 3.5
+99,Qwen2,forced-3,Sonnet 3.5
+99,Qwen2,optional,Sonnet 3.5
+99,Sonnet 3.5,forced-1,Haiku 5.5
+99,Sonnet 3.5,forced-3,Haiku 5.5
+99,Sonnet 3.5,optional,?

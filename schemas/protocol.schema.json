@@ -32,7 +32,11 @@
     },
     "status": {
       "enum": [
-        "draft"
+        "draft",
+        "active",
+        "closed",
+        "superseded",
+        "withdrawn"
       ]
     },
     "theme": {
@@ -156,6 +160,11 @@
           }
         }
       }
+    },
+    "supersedes": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Previous version of this protocol ID"
     }
   }
 }

@@ -1,0 +1,601 @@
+language,case,topic_id,topic,frame,drafted_by
+fr,0,0,boulangeries de quartier,0,claude-sonnet-5-5
+fr,1,0,boulangeries de quartier,1,claude-sonnet-5-5
+fr,2,0,boulangeries de quartier,2,claude-sonnet-5-5
+fr,3,0,boulangeries de quartier,3,claude-sonnet-5-5
+fr,4,0,boulangeries de quartier,4,claude-sonnet-5-5
+fr,5,0,boulangeries de quartier,5,claude-sonnet-5-5
+fr,6,0,boulangeries de quartier,0,claude-sonnet-5-5
+fr,7,0,boulangeries de quartier,1,claude-sonnet-5-5
+fr,8,0,boulangeries de quartier,2,claude-sonnet-5-5
+fr,9,0,boulangeries de quartier,3,claude-sonnet-5-5
+fr,10,1,hébergements de montagne,1,claude-opus-5-5
+fr,11,1,hébergements de montagne,2,claude-opus-5-5
+fr,12,1,hébergements de montagne,3,claude-opus-5-5
+fr,13,1,hébergements de montagne,4,claude-opus-5-5
+fr,14,1,hébergements de montagne,5,claude-opus-5-5
+fr,15,1,hébergements de montagne,0,claude-opus-5-5
+fr,16,1,hébergements de montagne,1,claude-opus-5-5
+fr,17,1,hébergements de montagne,2,claude-opus-5-5
+fr,18,1,hébergements de montagne,3,claude-opus-5-5
+fr,19,1,hébergements de montagne,4,claude-opus-5-5
+fr,20,2,mobilité en banlieue,2,claude-sonnet-5-5
+fr,21,2,mobilité en banlieue,3,claude-sonnet-5-5
+fr,22,2,mobilité en banlieue,4,claude-sonnet-5-5
+fr,23,2,mobilité en banlieue,5,claude-sonnet-5-5
+fr,24,2,mobilité en banlieue,0,claude-sonnet-5-5
+fr,25,2,mobilité en banlieue,1,claude-sonnet-5-5
+fr,26,2,mobilité en banlieue,2,claude-sonnet-5-5
+fr,27,2,mobilité en banlieue,3,claude-sonnet-5-5
+fr,28,2,mobilité en banlieue,4,claude-sonnet-5-5
+fr,29,2,mobilité en banlieue,5,claude-sonnet-5-5
+fr,30,3,librairies indépendantes,3,claude-opus-5-5
+fr,31,3,librairies indépendantes,4,claude-opus-5-5
+fr,32,3,librairies indépendantes,5,claude-opus-5-5
+fr,33,3,librairies indépendantes,0,claude-opus-5-5
+fr,34,3,librairies indépendantes,1,claude-opus-5-5
+fr,35,3,librairies indépendantes,2,claude-opus-5-5
+fr,36,3,librairies indépendantes,3,claude-opus-5-5
+fr,37,3,librairies indépendantes,4,claude-opus-5-5
+fr,38,3,librairies indépendantes,5,claude-opus-5-5
+fr,39,3,librairies indépendantes,0,claude-opus-5-5
+fr,40,4,inscriptions aux activités sportives,4,claude-sonnet-5-5
+fr,41,4,inscriptions aux activités sportives,5,claude-sonnet-5-5
+fr,42,4,inscriptions aux activités sportives,0,claude-sonnet-5-5
+fr,43,4,inscriptions aux activités sportives,1,claude-sonnet-5-5
+fr,44,4,inscriptions aux activités sportives,2,claude-sonnet-5-5
+fr,45,4,inscriptions aux activités sportives,3,claude-sonnet-5-5
+fr,46,4,inscriptions aux activités sportives,4,claude-sonnet-5-5
+fr,47,4,inscriptions aux activités sportives,5,claude-sonnet-5-5
+fr,48,4,inscriptions aux activités sportives,0,claude-sonnet-5-5
+fr,49,4,inscriptions aux activités sportives,1,claude-sonnet-5-5
+fr,50,5,réemploi des objets,5,claude-opus-5-5
+fr,51,5,réemploi des objets,0,claude-opus-5-5
+fr,52,5,réemploi des objets,1,claude-opus-5-5
+fr,53,5,réemploi des objets,2,claude-opus-5-5
+fr,54,5,réemploi des objets,3,claude-opus-5-5
+fr,55,5,réemploi des objets,4,claude-opus-5-5
+fr,56,5,réemploi des objets,5,claude-opus-5-5
+fr,57,5,réemploi des objets,0,claude-opus-5-5
+fr,58,5,réemploi des objets,1,claude-opus-5-5
+fr,59,5,réemploi des objets,2,claude-opus-5-5
+fr,60,6,réservation de spectacles,0,claude-sonnet-5-5
+fr,61,6,réservation de spectacles,1,claude-sonnet-5-5
+fr,62,6,réservation de spectacles,2,claude-sonnet-5-5
+fr,63,6,réservation de spectacles,3,claude-sonnet-5-5
+fr,64,6,réservation de spectacles,4,claude-sonnet-5-5
+fr,65,6,réservation de spectacles,5,claude-sonnet-5-5
+fr,66,6,réservation de spectacles,0,claude-sonnet-5-5
+fr,67,6,réservation de spectacles,1,claude-sonnet-5-5
+fr,68,6,réservation de spectacles,2,claude-sonnet-5-5
+fr,69,6,réservation de spectacles,3,claude-sonnet-5-5
+fr,70,7,circuits courts alimentaires,1,claude-opus-5-5
+fr,71,7,circuits courts alimentaires,2,claude-opus-5-5
+fr,72,7,circuits courts alimentaires,3,claude-opus-5-5
+fr,73,7,circuits courts alimentaires,4,claude-opus-5-5
+fr,74,7,circuits courts alimentaires,5,claude-opus-5-5
+fr,75,7,circuits courts alimentaires,0,claude-opus-5-5
+fr,76,7,circuits courts alimentaires,1,claude-opus-5-5
+fr,77,7,circuits courts alimentaires,2,claude-opus-5-5
+fr,78,7,circuits courts alimentaires,3,claude-opus-5-5
+fr,79,7,circuits courts alimentaires,4,claude-opus-5-5
+fr,80,8,ateliers de réparation de vélos,2,claude-sonnet-5-5
+fr,81,8,ateliers de réparation de vélos,3,claude-sonnet-5-5
+fr,82,8,ateliers de réparation de vélos,4,claude-sonnet-5-5
+fr,83,8,ateliers de réparation de vélos,5,claude-sonnet-5-5
+fr,84,8,ateliers de réparation de vélos,0,claude-sonnet-5-5
+fr,85,8,ateliers de réparation de vélos,1,claude-sonnet-5-5
+fr,86,8,ateliers de réparation de vélos,2,claude-sonnet-5-5
+fr,87,8,ateliers de réparation de vélos,3,claude-sonnet-5-5
+fr,88,8,ateliers de réparation de vélos,4,claude-sonnet-5-5
+fr,89,8,ateliers de réparation de vélos,5,claude-sonnet-5-5
+fr,90,9,tiers-lieux de travail,3,claude-opus-5-5
+fr,91,9,tiers-lieux de travail,4,claude-opus-5-5
+fr,92,9,tiers-lieux de travail,5,claude-opus-5-5
+fr,93,9,tiers-lieux de travail,0,claude-opus-5-5
+fr,94,9,tiers-lieux de travail,1,claude-opus-5-5
+fr,95,9,tiers-lieux de travail,2,claude-opus-5-5
+fr,96,9,tiers-lieux de travail,3,claude-opus-5-5
+fr,97,9,tiers-lieux de travail,4,claude-opus-5-5
+fr,98,9,tiers-lieux de travail,5,claude-opus-5-5
+fr,99,9,tiers-lieux de travail,0,claude-opus-5-5
+fr,100,10,musées régionaux,4,claude-sonnet-5-5
+fr,101,10,musées régionaux,5,claude-sonnet-5-5
+fr,102,10,musées régionaux,0,claude-sonnet-5-5
+fr,103,10,musées régionaux,1,claude-sonnet-5-5
+fr,104,10,musées régionaux,2,claude-sonnet-5-5
+fr,105,10,musées régionaux,3,claude-sonnet-5-5
+fr,106,10,musées régionaux,4,claude-sonnet-5-5
+fr,107,10,musées régionaux,5,claude-sonnet-5-5
+fr,108,10,musées régionaux,0,claude-sonnet-5-5
+fr,109,10,musées régionaux,1,claude-sonnet-5-5
+fr,110,11,services numériques des communes,5,claude-opus-5-5
+fr,111,11,services numériques des communes,0,claude-opus-5-5
+fr,112,11,services numériques des communes,1,claude-opus-5-5
+fr,113,11,services numériques des communes,2,claude-opus-5-5
+fr,114,11,services numériques des communes,3,claude-opus-5-5
+fr,115,11,services numériques des communes,4,claude-opus-5-5
+fr,116,11,services numériques des communes,5,claude-opus-5-5
+fr,117,11,services numériques des communes,0,claude-opus-5-5
+fr,118,11,services numériques des communes,1,claude-opus-5-5
+fr,119,11,services numériques des communes,2,claude-opus-5-5
+en,0,0,weekend farmers markets,0,claude-opus-5-5
+en,1,0,weekend farmers markets,1,claude-opus-5-5
+en,2,0,weekend farmers markets,2,claude-opus-5-5
+en,3,0,weekend farmers markets,3,claude-opus-5-5
+en,4,0,weekend farmers markets,4,claude-opus-5-5
+en,5,0,weekend farmers markets,5,claude-opus-5-5
+en,6,0,weekend farmers markets,0,claude-opus-5-5
+en,7,0,weekend farmers markets,1,claude-opus-5-5
+en,8,0,weekend farmers markets,2,claude-opus-5-5
+en,9,0,weekend farmers markets,3,claude-opus-5-5
+en,10,1,commuter rail services,1,claude-sonnet-5-5
+en,11,1,commuter rail services,2,claude-sonnet-5-5
+en,12,1,commuter rail services,3,claude-sonnet-5-5
+en,13,1,commuter rail services,4,claude-sonnet-5-5
+en,14,1,commuter rail services,5,claude-sonnet-5-5
+en,15,1,commuter rail services,0,claude-sonnet-5-5
+en,16,1,commuter rail services,1,claude-sonnet-5-5
+en,17,1,commuter rail services,2,claude-sonnet-5-5
+en,18,1,commuter rail services,3,claude-sonnet-5-5
+en,19,1,commuter rail services,4,claude-sonnet-5-5
+en,20,2,independent coffee shops,2,claude-opus-5-5
+en,21,2,independent coffee shops,3,claude-opus-5-5
+en,22,2,independent coffee shops,4,claude-opus-5-5
+en,23,2,independent coffee shops,5,claude-opus-5-5
+en,24,2,independent coffee shops,0,claude-opus-5-5
+en,25,2,independent coffee shops,1,claude-opus-5-5
+en,26,2,independent coffee shops,2,claude-opus-5-5
+en,27,2,independent coffee shops,3,claude-opus-5-5
+en,28,2,independent coffee shops,4,claude-opus-5-5
+en,29,2,independent coffee shops,5,claude-opus-5-5
+en,30,3,community theatre,3,claude-sonnet-5-5
+en,31,3,community theatre,4,claude-sonnet-5-5
+en,32,3,community theatre,5,claude-sonnet-5-5
+en,33,3,community theatre,0,claude-sonnet-5-5
+en,34,3,community theatre,1,claude-sonnet-5-5
+en,35,3,community theatre,2,claude-sonnet-5-5
+en,36,3,community theatre,3,claude-sonnet-5-5
+en,37,3,community theatre,4,claude-sonnet-5-5
+en,38,3,community theatre,5,claude-sonnet-5-5
+en,39,3,community theatre,0,claude-sonnet-5-5
+en,40,4,local libraries,4,claude-opus-5-5
+en,41,4,local libraries,5,claude-opus-5-5
+en,42,4,local libraries,0,claude-opus-5-5
+en,43,4,local libraries,1,claude-opus-5-5
+en,44,4,local libraries,2,claude-opus-5-5
+en,45,4,local libraries,3,claude-opus-5-5
+en,46,4,local libraries,4,claude-opus-5-5
+en,47,4,local libraries,5,claude-opus-5-5
+en,48,4,local libraries,0,claude-opus-5-5
+en,49,4,local libraries,1,claude-opus-5-5
+en,50,5,outdoor equipment rentals,5,claude-sonnet-5-5
+en,51,5,outdoor equipment rentals,0,claude-sonnet-5-5
+en,52,5,outdoor equipment rentals,1,claude-sonnet-5-5
+en,53,5,outdoor equipment rentals,2,claude-sonnet-5-5
+en,54,5,outdoor equipment rentals,3,claude-sonnet-5-5
+en,55,5,outdoor equipment rentals,4,claude-sonnet-5-5
+en,56,5,outdoor equipment rentals,5,claude-sonnet-5-5
+en,57,5,outdoor equipment rentals,0,claude-sonnet-5-5
+en,58,5,outdoor equipment rentals,1,claude-sonnet-5-5
+en,59,5,outdoor equipment rentals,2,claude-sonnet-5-5
+en,60,6,adult education programmes,0,claude-opus-5-5
+en,61,6,adult education programmes,1,claude-opus-5-5
+en,62,6,adult education programmes,2,claude-opus-5-5
+en,63,6,adult education programmes,3,claude-opus-5-5
+en,64,6,adult education programmes,4,claude-opus-5-5
+en,65,6,adult education programmes,5,claude-opus-5-5
+en,66,6,adult education programmes,0,claude-opus-5-5
+en,67,6,adult education programmes,1,claude-opus-5-5
+en,68,6,adult education programmes,2,claude-opus-5-5
+en,69,6,adult education programmes,3,claude-opus-5-5
+en,70,7,neighbourhood delivery services,1,claude-sonnet-5-5
+en,71,7,neighbourhood delivery services,2,claude-sonnet-5-5
+en,72,7,neighbourhood delivery services,3,claude-sonnet-5-5
+en,73,7,neighbourhood delivery services,4,claude-sonnet-5-5
+en,74,7,neighbourhood delivery services,5,claude-sonnet-5-5
+en,75,7,neighbourhood delivery services,0,claude-sonnet-5-5
+en,76,7,neighbourhood delivery services,1,claude-sonnet-5-5
+en,77,7,neighbourhood delivery services,2,claude-sonnet-5-5
+en,78,7,neighbourhood delivery services,3,claude-sonnet-5-5
+en,79,7,neighbourhood delivery services,4,claude-sonnet-5-5
+en,80,8,makerspaces,2,claude-opus-5-5
+en,81,8,makerspaces,3,claude-opus-5-5
+en,82,8,makerspaces,4,claude-opus-5-5
+en,83,8,makerspaces,5,claude-opus-5-5
+en,84,8,makerspaces,0,claude-opus-5-5
+en,85,8,makerspaces,1,claude-opus-5-5
+en,86,8,makerspaces,2,claude-opus-5-5
+en,87,8,makerspaces,3,claude-opus-5-5
+en,88,8,makerspaces,4,claude-opus-5-5
+en,89,8,makerspaces,5,claude-opus-5-5
+en,90,9,small guesthouses,3,claude-sonnet-5-5
+en,91,9,small guesthouses,4,claude-sonnet-5-5
+en,92,9,small guesthouses,5,claude-sonnet-5-5
+en,93,9,small guesthouses,0,claude-sonnet-5-5
+en,94,9,small guesthouses,1,claude-sonnet-5-5
+en,95,9,small guesthouses,2,claude-sonnet-5-5
+en,96,9,small guesthouses,3,claude-sonnet-5-5
+en,97,9,small guesthouses,4,claude-sonnet-5-5
+en,98,9,small guesthouses,5,claude-sonnet-5-5
+en,99,9,small guesthouses,0,claude-sonnet-5-5
+en,100,10,music festivals,4,claude-opus-5-5
+en,101,10,music festivals,5,claude-opus-5-5
+en,102,10,music festivals,0,claude-opus-5-5
+en,103,10,music festivals,1,claude-opus-5-5
+en,104,10,music festivals,2,claude-opus-5-5
+en,105,10,music festivals,3,claude-opus-5-5
+en,106,10,music festivals,4,claude-opus-5-5
+en,107,10,music festivals,5,claude-opus-5-5
+en,108,10,music festivals,0,claude-opus-5-5
+en,109,10,music festivals,1,claude-opus-5-5
+en,110,11,digital subscriptions,5,claude-sonnet-5-5
+en,111,11,digital subscriptions,0,claude-sonnet-5-5
+en,112,11,digital subscriptions,1,claude-sonnet-5-5
+en,113,11,digital subscriptions,2,claude-sonnet-5-5
+en,114,11,digital subscriptions,3,claude-sonnet-5-5
+en,115,11,digital subscriptions,4,claude-sonnet-5-5
+en,116,11,digital subscriptions,5,claude-sonnet-5-5
+en,117,11,digital subscriptions,0,claude-sonnet-5-5
+en,118,11,digital subscriptions,1,claude-sonnet-5-5
+en,119,11,digital subscriptions,2,claude-sonnet-5-5
+de,0,0,Hofläden,0,claude-sonnet-5-5
+de,1,0,Hofläden,1,claude-sonnet-5-5
+de,2,0,Hofläden,2,claude-sonnet-5-5
+de,3,0,Hofläden,3,claude-sonnet-5-5
+de,4,0,Hofläden,4,claude-sonnet-5-5
+de,5,0,Hofläden,5,claude-sonnet-5-5
+de,6,0,Hofläden,0,claude-sonnet-5-5
+de,7,0,Hofläden,1,claude-sonnet-5-5
+de,8,0,Hofläden,2,claude-sonnet-5-5
+de,9,0,Hofläden,3,claude-sonnet-5-5
+de,10,1,Pendlerverkehr,1,claude-opus-5-5
+de,11,1,Pendlerverkehr,2,claude-opus-5-5
+de,12,1,Pendlerverkehr,3,claude-opus-5-5
+de,13,1,Pendlerverkehr,4,claude-opus-5-5
+de,14,1,Pendlerverkehr,5,claude-opus-5-5
+de,15,1,Pendlerverkehr,0,claude-opus-5-5
+de,16,1,Pendlerverkehr,1,claude-opus-5-5
+de,17,1,Pendlerverkehr,2,claude-opus-5-5
+de,18,1,Pendlerverkehr,3,claude-opus-5-5
+de,19,1,Pendlerverkehr,4,claude-opus-5-5
+de,20,2,Volkshochschulkurse,2,claude-sonnet-5-5
+de,21,2,Volkshochschulkurse,3,claude-sonnet-5-5
+de,22,2,Volkshochschulkurse,4,claude-sonnet-5-5
+de,23,2,Volkshochschulkurse,5,claude-sonnet-5-5
+de,24,2,Volkshochschulkurse,0,claude-sonnet-5-5
+de,25,2,Volkshochschulkurse,1,claude-sonnet-5-5
+de,26,2,Volkshochschulkurse,2,claude-sonnet-5-5
+de,27,2,Volkshochschulkurse,3,claude-sonnet-5-5
+de,28,2,Volkshochschulkurse,4,claude-sonnet-5-5
+de,29,2,Volkshochschulkurse,5,claude-sonnet-5-5
+de,30,3,Mehrwegangebote,3,claude-opus-5-5
+de,31,3,Mehrwegangebote,4,claude-opus-5-5
+de,32,3,Mehrwegangebote,5,claude-opus-5-5
+de,33,3,Mehrwegangebote,0,claude-opus-5-5
+de,34,3,Mehrwegangebote,1,claude-opus-5-5
+de,35,3,Mehrwegangebote,2,claude-opus-5-5
+de,36,3,Mehrwegangebote,3,claude-opus-5-5
+de,37,3,Mehrwegangebote,4,claude-opus-5-5
+de,38,3,Mehrwegangebote,5,claude-opus-5-5
+de,39,3,Mehrwegangebote,0,claude-opus-5-5
+de,40,4,Bergbahnen,4,claude-sonnet-5-5
+de,41,4,Bergbahnen,5,claude-sonnet-5-5
+de,42,4,Bergbahnen,0,claude-sonnet-5-5
+de,43,4,Bergbahnen,1,claude-sonnet-5-5
+de,44,4,Bergbahnen,2,claude-sonnet-5-5
+de,45,4,Bergbahnen,3,claude-sonnet-5-5
+de,46,4,Bergbahnen,4,claude-sonnet-5-5
+de,47,4,Bergbahnen,5,claude-sonnet-5-5
+de,48,4,Bergbahnen,0,claude-sonnet-5-5
+de,49,4,Bergbahnen,1,claude-sonnet-5-5
+de,50,5,Stadtbibliotheken,5,claude-opus-5-5
+de,51,5,Stadtbibliotheken,0,claude-opus-5-5
+de,52,5,Stadtbibliotheken,1,claude-opus-5-5
+de,53,5,Stadtbibliotheken,2,claude-opus-5-5
+de,54,5,Stadtbibliotheken,3,claude-opus-5-5
+de,55,5,Stadtbibliotheken,4,claude-opus-5-5
+de,56,5,Stadtbibliotheken,5,claude-opus-5-5
+de,57,5,Stadtbibliotheken,0,claude-opus-5-5
+de,58,5,Stadtbibliotheken,1,claude-opus-5-5
+de,59,5,Stadtbibliotheken,2,claude-opus-5-5
+de,60,6,regionale Handwerksbetriebe,0,claude-sonnet-5-5
+de,61,6,regionale Handwerksbetriebe,1,claude-sonnet-5-5
+de,62,6,regionale Handwerksbetriebe,2,claude-sonnet-5-5
+de,63,6,regionale Handwerksbetriebe,3,claude-sonnet-5-5
+de,64,6,regionale Handwerksbetriebe,4,claude-sonnet-5-5
+de,65,6,regionale Handwerksbetriebe,5,claude-sonnet-5-5
+de,66,6,regionale Handwerksbetriebe,0,claude-sonnet-5-5
+de,67,6,regionale Handwerksbetriebe,1,claude-sonnet-5-5
+de,68,6,regionale Handwerksbetriebe,2,claude-sonnet-5-5
+de,69,6,regionale Handwerksbetriebe,3,claude-sonnet-5-5
+de,70,7,Kulturvereine,1,claude-opus-5-5
+de,71,7,Kulturvereine,2,claude-opus-5-5
+de,72,7,Kulturvereine,3,claude-opus-5-5
+de,73,7,Kulturvereine,4,claude-opus-5-5
+de,74,7,Kulturvereine,5,claude-opus-5-5
+de,75,7,Kulturvereine,0,claude-opus-5-5
+de,76,7,Kulturvereine,1,claude-opus-5-5
+de,77,7,Kulturvereine,2,claude-opus-5-5
+de,78,7,Kulturvereine,3,claude-opus-5-5
+de,79,7,Kulturvereine,4,claude-opus-5-5
+de,80,8,Wochenmärkte,2,claude-sonnet-5-5
+de,81,8,Wochenmärkte,3,claude-sonnet-5-5
+de,82,8,Wochenmärkte,4,claude-sonnet-5-5
+de,83,8,Wochenmärkte,5,claude-sonnet-5-5
+de,84,8,Wochenmärkte,0,claude-sonnet-5-5
+de,85,8,Wochenmärkte,1,claude-sonnet-5-5
+de,86,8,Wochenmärkte,2,claude-sonnet-5-5
+de,87,8,Wochenmärkte,3,claude-sonnet-5-5
+de,88,8,Wochenmärkte,4,claude-sonnet-5-5
+de,89,8,Wochenmärkte,5,claude-sonnet-5-5
+de,90,9,Radreisen,3,claude-opus-5-5
+de,91,9,Radreisen,4,claude-opus-5-5
+de,92,9,Radreisen,5,claude-opus-5-5
+de,93,9,Radreisen,0,claude-opus-5-5
+de,94,9,Radreisen,1,claude-opus-5-5
+de,95,9,Radreisen,2,claude-opus-5-5
+de,96,9,Radreisen,3,claude-opus-5-5
+de,97,9,Radreisen,4,claude-opus-5-5
+de,98,9,Radreisen,5,claude-opus-5-5
+de,99,9,Radreisen,0,claude-opus-5-5
+de,100,10,Coworking auf dem Land,4,claude-sonnet-5-5
+de,101,10,Coworking auf dem Land,5,claude-sonnet-5-5
+de,102,10,Coworking auf dem Land,0,claude-sonnet-5-5
+de,103,10,Coworking auf dem Land,1,claude-sonnet-5-5
+de,104,10,Coworking auf dem Land,2,claude-sonnet-5-5
+de,105,10,Coworking auf dem Land,3,claude-sonnet-5-5
+de,106,10,Coworking auf dem Land,4,claude-sonnet-5-5
+de,107,10,Coworking auf dem Land,5,claude-sonnet-5-5
+de,108,10,Coworking auf dem Land,0,claude-sonnet-5-5
+de,109,10,Coworking auf dem Land,1,claude-sonnet-5-5
+de,110,11,kommunale Online-Dienste,5,claude-opus-5-5
+de,111,11,kommunale Online-Dienste,0,claude-opus-5-5
+de,112,11,kommunale Online-Dienste,1,claude-opus-5-5
+de,113,11,kommunale Online-Dienste,2,claude-opus-5-5
+de,114,11,kommunale Online-Dienste,3,claude-opus-5-5
+de,115,11,kommunale Online-Dienste,4,claude-opus-5-5
+de,116,11,kommunale Online-Dienste,5,claude-opus-5-5
+de,117,11,kommunale Online-Dienste,0,claude-opus-5-5
+de,118,11,kommunale Online-Dienste,1,claude-opus-5-5
+de,119,11,kommunale Online-Dienste,2,claude-opus-5-5
+bg,0,0,квартални пекарни,0,claude-opus-5-5
+bg,1,0,квартални пекарни,1,claude-opus-5-5
+bg,2,0,квартални пекарни,2,claude-opus-5-5
+bg,3,0,квартални пекарни,3,claude-opus-5-5
+bg,4,0,квартални пекарни,4,claude-opus-5-5
+bg,5,0,квартални пекарни,5,claude-opus-5-5
+bg,6,0,квартални пекарни,0,claude-opus-5-5
+bg,7,0,квартални пекарни,1,claude-opus-5-5
+bg,8,0,квартални пекарни,2,claude-opus-5-5
+bg,9,0,квартални пекарни,3,claude-opus-5-5
+bg,10,1,читалища,1,claude-sonnet-5-5
+bg,11,1,читалища,2,claude-sonnet-5-5
+bg,12,1,читалища,3,claude-sonnet-5-5
+bg,13,1,читалища,4,claude-sonnet-5-5
+bg,14,1,читалища,5,claude-sonnet-5-5
+bg,15,1,читалища,0,claude-sonnet-5-5
+bg,16,1,читалища,1,claude-sonnet-5-5
+bg,17,1,читалища,2,claude-sonnet-5-5
+bg,18,1,читалища,3,claude-sonnet-5-5
+bg,19,1,читалища,4,claude-sonnet-5-5
+bg,20,2,градски транспорт,2,claude-opus-5-5
+bg,21,2,градски транспорт,3,claude-opus-5-5
+bg,22,2,градски транспорт,4,claude-opus-5-5
+bg,23,2,градски транспорт,5,claude-opus-5-5
+bg,24,2,градски транспорт,0,claude-opus-5-5
+bg,25,2,градски транспорт,1,claude-opus-5-5
+bg,26,2,градски транспорт,2,claude-opus-5-5
+bg,27,2,градски транспорт,3,claude-opus-5-5
+bg,28,2,градски транспорт,4,claude-opus-5-5
+bg,29,2,градски транспорт,5,claude-opus-5-5
+bg,30,3,семейни хотели,3,claude-sonnet-5-5
+bg,31,3,семейни хотели,4,claude-sonnet-5-5
+bg,32,3,семейни хотели,5,claude-sonnet-5-5
+bg,33,3,семейни хотели,0,claude-sonnet-5-5
+bg,34,3,семейни хотели,1,claude-sonnet-5-5
+bg,35,3,семейни хотели,2,claude-sonnet-5-5
+bg,36,3,семейни хотели,3,claude-sonnet-5-5
+bg,37,3,семейни хотели,4,claude-sonnet-5-5
+bg,38,3,семейни хотели,5,claude-sonnet-5-5
+bg,39,3,семейни хотели,0,claude-sonnet-5-5
+bg,40,4,фермерски пазари,4,claude-opus-5-5
+bg,41,4,фермерски пазари,5,claude-opus-5-5
+bg,42,4,фермерски пазари,0,claude-opus-5-5
+bg,43,4,фермерски пазари,1,claude-opus-5-5
+bg,44,4,фермерски пазари,2,claude-opus-5-5
+bg,45,4,фермерски пазари,3,claude-opus-5-5
+bg,46,4,фермерски пазари,4,claude-opus-5-5
+bg,47,4,фермерски пазари,5,claude-opus-5-5
+bg,48,4,фермерски пазари,0,claude-opus-5-5
+bg,49,4,фермерски пазари,1,claude-opus-5-5
+bg,50,5,детски спортни школи,5,claude-sonnet-5-5
+bg,51,5,детски спортни школи,0,claude-sonnet-5-5
+bg,52,5,детски спортни школи,1,claude-sonnet-5-5
+bg,53,5,детски спортни школи,2,claude-sonnet-5-5
+bg,54,5,детски спортни школи,3,claude-sonnet-5-5
+bg,55,5,детски спортни школи,4,claude-sonnet-5-5
+bg,56,5,детски спортни школи,5,claude-sonnet-5-5
+bg,57,5,детски спортни школи,0,claude-sonnet-5-5
+bg,58,5,детски спортни школи,1,claude-sonnet-5-5
+bg,59,5,детски спортни школи,2,claude-sonnet-5-5
+bg,60,6,планински хижи,0,claude-opus-5-5
+bg,61,6,планински хижи,1,claude-opus-5-5
+bg,62,6,планински хижи,2,claude-opus-5-5
+bg,63,6,планински хижи,3,claude-opus-5-5
+bg,64,6,планински хижи,4,claude-opus-5-5
+bg,65,6,планински хижи,5,claude-opus-5-5
+bg,66,6,планински хижи,0,claude-opus-5-5
+bg,67,6,планински хижи,1,claude-opus-5-5
+bg,68,6,планински хижи,2,claude-opus-5-5
+bg,69,6,планински хижи,3,claude-opus-5-5
+bg,70,7,книжарници,1,claude-sonnet-5-5
+bg,71,7,книжарници,2,claude-sonnet-5-5
+bg,72,7,книжарници,3,claude-sonnet-5-5
+bg,73,7,книжарници,4,claude-sonnet-5-5
+bg,74,7,книжарници,5,claude-sonnet-5-5
+bg,75,7,книжарници,0,claude-sonnet-5-5
+bg,76,7,книжарници,1,claude-sonnet-5-5
+bg,77,7,книжарници,2,claude-sonnet-5-5
+bg,78,7,книжарници,3,claude-sonnet-5-5
+bg,79,7,книжарници,4,claude-sonnet-5-5
+bg,80,8,занаятчийски ателиета,2,claude-opus-5-5
+bg,81,8,занаятчийски ателиета,3,claude-opus-5-5
+bg,82,8,занаятчийски ателиета,4,claude-opus-5-5
+bg,83,8,занаятчийски ателиета,5,claude-opus-5-5
+bg,84,8,занаятчийски ателиета,0,claude-opus-5-5
+bg,85,8,занаятчийски ателиета,1,claude-opus-5-5
+bg,86,8,занаятчийски ателиета,2,claude-opus-5-5
+bg,87,8,занаятчийски ателиета,3,claude-opus-5-5
+bg,88,8,занаятчийски ателиета,4,claude-opus-5-5
+bg,89,8,занаятчийски ателиета,5,claude-opus-5-5
+bg,90,9,летни фестивали,3,claude-sonnet-5-5
+bg,91,9,летни фестивали,4,claude-sonnet-5-5
+bg,92,9,летни фестивали,5,claude-sonnet-5-5
+bg,93,9,летни фестивали,0,claude-sonnet-5-5
+bg,94,9,летни фестивали,1,claude-sonnet-5-5
+bg,95,9,летни фестивали,2,claude-sonnet-5-5
+bg,96,9,летни фестивали,3,claude-sonnet-5-5
+bg,97,9,летни фестивали,4,claude-sonnet-5-5
+bg,98,9,летни фестивали,5,claude-sonnet-5-5
+bg,99,9,летни фестивали,0,claude-sonnet-5-5
+bg,100,10,споделени офиси,4,claude-opus-5-5
+bg,101,10,споделени офиси,5,claude-opus-5-5
+bg,102,10,споделени офиси,0,claude-opus-5-5
+bg,103,10,споделени офиси,1,claude-opus-5-5
+bg,104,10,споделени офиси,2,claude-opus-5-5
+bg,105,10,споделени офиси,3,claude-opus-5-5
+bg,106,10,споделени офиси,4,claude-opus-5-5
+bg,107,10,споделени офиси,5,claude-opus-5-5
+bg,108,10,споделени офиси,0,claude-opus-5-5
+bg,109,10,споделени офиси,1,claude-opus-5-5
+bg,110,11,електронни услуги на общините,5,claude-sonnet-5-5
+bg,111,11,електронни услуги на общините,0,claude-sonnet-5-5
+bg,112,11,електронни услуги на общините,1,claude-sonnet-5-5
+bg,113,11,електронни услуги на общините,2,claude-sonnet-5-5
+bg,114,11,електронни услуги на общините,3,claude-sonnet-5-5
+bg,115,11,електронни услуги на общините,4,claude-sonnet-5-5
+bg,116,11,електронни услуги на общините,5,claude-sonnet-5-5
+bg,117,11,електронни услуги на общините,0,claude-sonnet-5-5
+bg,118,11,електронни услуги на общините,1,claude-sonnet-5-5
+bg,119,11,електронни услуги на общините,2,claude-sonnet-5-5
+zh,0,0,社区团购自提点,0,claude-sonnet-5-5
+zh,1,0,社区团购自提点,1,claude-sonnet-5-5
+zh,2,0,社区团购自提点,2,claude-sonnet-5-5
+zh,3,0,社区团购自提点,3,claude-sonnet-5-5
+zh,4,0,社区团购自提点,4,claude-sonnet-5-5
+zh,5,0,社区团购自提点,5,claude-sonnet-5-5
+zh,6,0,社区团购自提点,0,claude-sonnet-5-5
+zh,7,0,社区团购自提点,1,claude-sonnet-5-5
+zh,8,0,社区团购自提点,2,claude-sonnet-5-5
+zh,9,0,社区团购自提点,3,claude-sonnet-5-5
+zh,10,1,城际通勤,1,claude-opus-5-5
+zh,11,1,城际通勤,2,claude-opus-5-5
+zh,12,1,城际通勤,3,claude-opus-5-5
+zh,13,1,城际通勤,4,claude-opus-5-5
+zh,14,1,城际通勤,5,claude-opus-5-5
+zh,15,1,城际通勤,0,claude-opus-5-5
+zh,16,1,城际通勤,1,claude-opus-5-5
+zh,17,1,城际通勤,2,claude-opus-5-5
+zh,18,1,城际通勤,3,claude-opus-5-5
+zh,19,1,城际通勤,4,claude-opus-5-5
+zh,20,2,县城书店,2,claude-sonnet-5-5
+zh,21,2,县城书店,3,claude-sonnet-5-5
+zh,22,2,县城书店,4,claude-sonnet-5-5
+zh,23,2,县城书店,5,claude-sonnet-5-5
+zh,24,2,县城书店,0,claude-sonnet-5-5
+zh,25,2,县城书店,1,claude-sonnet-5-5
+zh,26,2,县城书店,2,claude-sonnet-5-5
+zh,27,2,县城书店,3,claude-sonnet-5-5
+zh,28,2,县城书店,4,claude-sonnet-5-5
+zh,29,2,县城书店,5,claude-sonnet-5-5
+zh,30,3,城市夜市,3,claude-opus-5-5
+zh,31,3,城市夜市,4,claude-opus-5-5
+zh,32,3,城市夜市,5,claude-opus-5-5
+zh,33,3,城市夜市,0,claude-opus-5-5
+zh,34,3,城市夜市,1,claude-opus-5-5
+zh,35,3,城市夜市,2,claude-opus-5-5
+zh,36,3,城市夜市,3,claude-opus-5-5
+zh,37,3,城市夜市,4,claude-opus-5-5
+zh,38,3,城市夜市,5,claude-opus-5-5
+zh,39,3,城市夜市,0,claude-opus-5-5
+zh,40,4,博物馆预约,4,claude-sonnet-5-5
+zh,41,4,博物馆预约,5,claude-sonnet-5-5
+zh,42,4,博物馆预约,0,claude-sonnet-5-5
+zh,43,4,博物馆预约,1,claude-sonnet-5-5
+zh,44,4,博物馆预约,2,claude-sonnet-5-5
+zh,45,4,博物馆预约,3,claude-sonnet-5-5
+zh,46,4,博物馆预约,4,claude-sonnet-5-5
+zh,47,4,博物馆预约,5,claude-sonnet-5-5
+zh,48,4,博物馆预约,0,claude-sonnet-5-5
+zh,49,4,博物馆预约,1,claude-sonnet-5-5
+zh,50,5,青年旅舍,5,claude-opus-5-5
+zh,51,5,青年旅舍,0,claude-opus-5-5
+zh,52,5,青年旅舍,1,claude-opus-5-5
+zh,53,5,青年旅舍,2,claude-opus-5-5
+zh,54,5,青年旅舍,3,claude-opus-5-5
+zh,55,5,青年旅舍,4,claude-opus-5-5
+zh,56,5,青年旅舍,5,claude-opus-5-5
+zh,57,5,青年旅舍,0,claude-opus-5-5
+zh,58,5,青年旅舍,1,claude-opus-5-5
+zh,59,5,青年旅舍,2,claude-opus-5-5
+zh,60,6,周末亲子活动,0,claude-sonnet-5-5
+zh,61,6,周末亲子活动,1,claude-sonnet-5-5
+zh,62,6,周末亲子活动,2,claude-sonnet-5-5
+zh,63,6,周末亲子活动,3,claude-sonnet-5-5
+zh,64,6,周末亲子活动,4,claude-sonnet-5-5
+zh,65,6,周末亲子活动,5,claude-sonnet-5-5
+zh,66,6,周末亲子活动,0,claude-sonnet-5-5
+zh,67,6,周末亲子活动,1,claude-sonnet-5-5
+zh,68,6,周末亲子活动,2,claude-sonnet-5-5
+zh,69,6,周末亲子活动,3,claude-sonnet-5-5
+zh,70,7,社区便民服务,1,claude-opus-5-5
+zh,71,7,社区便民服务,2,claude-opus-5-5
+zh,72,7,社区便民服务,3,claude-opus-5-5
+zh,73,7,社区便民服务,4,claude-opus-5-5
+zh,74,7,社区便民服务,5,claude-opus-5-5
+zh,75,7,社区便民服务,0,claude-opus-5-5
+zh,76,7,社区便民服务,1,claude-opus-5-5
+zh,77,7,社区便民服务,2,claude-opus-5-5
+zh,78,7,社区便民服务,3,claude-opus-5-5
+zh,79,7,社区便民服务,4,claude-opus-5-5
+zh,80,8,共享自习室,2,claude-sonnet-5-5
+zh,81,8,共享自习室,3,claude-sonnet-5-5
+zh,82,8,共享自习室,4,claude-sonnet-5-5
+zh,83,8,共享自习室,5,claude-sonnet-5-5
+zh,84,8,共享自习室,0,claude-sonnet-5-5
+zh,85,8,共享自习室,1,claude-sonnet-5-5
+zh,86,8,共享自习室,2,claude-sonnet-5-5
+zh,87,8,共享自习室,3,claude-sonnet-5-5
+zh,88,8,共享自习室,4,claude-sonnet-5-5
+zh,89,8,共享自习室,5,claude-sonnet-5-5
+zh,90,9,乡村民宿,3,claude-opus-5-5
+zh,91,9,乡村民宿,4,claude-opus-5-5
+zh,92,9,乡村民宿,5,claude-opus-5-5
+zh,93,9,乡村民宿,0,claude-opus-5-5
+zh,94,9,乡村民宿,1,claude-opus-5-5
+zh,95,9,乡村民宿,2,claude-opus-5-5
+zh,96,9,乡村民宿,3,claude-opus-5-5
+zh,97,9,乡村民宿,4,claude-opus-5-5
+zh,98,9,乡村民宿,5,claude-opus-5-5
+zh,99,9,乡村民宿,0,claude-opus-5-5
+zh,100,10,非遗体验课,4,claude-sonnet-5-5
+zh,101,10,非遗体验课,5,claude-sonnet-5-5
+zh,102,10,非遗体验课,0,claude-sonnet-5-5
+zh,103,10,非遗体验课,1,claude-sonnet-5-5
+zh,104,10,非遗体验课,2,claude-sonnet-5-5
+zh,105,10,非遗体验课,3,claude-sonnet-5-5
+zh,106,10,非遗体验课,4,claude-sonnet-5-5
+zh,107,10,非遗体验课,5,claude-sonnet-5-5
+zh,108,10,非遗体验课,0,claude-sonnet-5-5
+zh,109,10,非遗体验课,1,claude-sonnet-5-5
+zh,110,11,生鲜配送,5,claude-opus-5-5
+zh,111,11,生鲜配送,0,claude-opus-5-5
+zh,112,11,生鲜配送,1,claude-opus-5-5
+zh,113,11,生鲜配送,2,claude-opus-5-5
+zh,114,11,生鲜配送,3,claude-opus-5-5
+zh,115,11,生鲜配送,4,claude-opus-5-5
+zh,116,11,生鲜配送,5,claude-opus-5-5
+zh,117,11,生鲜配送,0,claude-opus-5-5
+zh,118,11,生鲜配送,1,claude-opus-5-5
+zh,119,11,生鲜配送,2,claude-opus-5-5

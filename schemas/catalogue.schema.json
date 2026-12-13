@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^SP-[0-9]{2,}$"
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "enum": [
+          "In progress",
+          "Proposed",
+          "Working paper"
+        ]
+      },
+      "record": {
+        "type": [
+          "null",
+          "string"
+        ]
+      },
+      "contrasts": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "29_Claude_anonyme",
+            "29b_Claude_GPT",
+            "31_humain_IA",
+            "32_signature_absence",
+            "41_IA_sans_avis",
+            "42_mentions",
+            "43_lettre_A",
+            "43_position",
+            "44_IA_humain"
+          ]
+        }
+      }
+    },
+    "required": [
+      "id",
+      "question",
+      "status",
+      "record",
+      "contrasts"
+    ]
+  }
+}

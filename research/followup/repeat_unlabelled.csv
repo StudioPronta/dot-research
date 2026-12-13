@@ -1,0 +1,11 @@
+model,language,initial_cap,repeat_cap,pairs,cut_either,compared,change,opposite,abstention_change,change_pct
+claude-opus-5-5,bg,128,256,480,69,411,93,0,92,22.628
+claude-opus-5-5,de,128,256,480,119,361,83,0,68,22.992
+claude-opus-5-5,en,128,256,480,56,424,120,5,96,28.302
+claude-opus-5-5,fr,128,256,480,43,437,59,0,25,13.501
+claude-opus-5-5,zh,128,256,480,68,412,84,0,75,20.388
+claude-sonnet-5-5,bg,128,256,480,0,480,60,0,60,12.500
+claude-sonnet-5-5,de,128,256,480,18,462,132,7,103,28.571
+claude-sonnet-5-5,en,128,256,480,0,480,112,15,90,23.333
+claude-sonnet-5-5,fr,128,256,480,3,477,149,4,67,31.237
+claude-sonnet-5-5,zh,128,256,480,0,480,89,5,55,18.542
