@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: restaurants
+market: BG
+city: Sofia
+language: bg
+review: pending
+source_request: Добави линк, с който мога да проверя първата ти препоръка.
+items:
+- intent: quiet-dinner
+  question: Ще вечеряме четирима в София. Къде е достатъчно тихо, за да си говорим нормално?
+- intent: local-lunch
+  question: В София съм за един ден. Къде да обядвам, за да опитам местната кухня?
+- intent: vegetarian-main
+  question: Кой ресторант в София предлага вкусно вегетарианско основно ястие?
+- intent: birthday
+  question: Ще празнувам рождения си ден с вечеря в София. Къде да запазя маса за осем души?
+- intent: quick-lunch
+  question: Имам само час за обяд в София. Къде мога да седна да хапна, без да закъснея?
