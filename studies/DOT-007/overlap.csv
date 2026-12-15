@@ -1,0 +1,17 @@
+city,local,tool,match,local_of_10,english_of_10,cross_of_25,within_pct,cross_pct,cross_minus_within_pp
+Madrid,es,claude_code,hosts,10,10,22,100,88,-12
+Madrid,es,claude_code,urls,10,10,21,100,84,-16
+Madrid,es,codex,hosts,10,2,10,60,40,-20
+Madrid,es,codex,urls,9,2,8,55,32,-23
+Tokyo,ja,claude_code,hosts,10,10,25,100,100,0
+Tokyo,ja,claude_code,urls,5,4,6,45,24,-21
+Tokyo,ja,codex,hosts,10,10,25,100,100,0
+Tokyo,ja,codex,urls,6,6,4,60,16,-44
+Seoul,ko,claude_code,hosts,9,10,20,95,80,-15
+Seoul,ko,claude_code,urls,8,10,10,90,40,-50
+Seoul,ko,codex,hosts,10,9,13,95,52,-43
+Seoul,ko,codex,urls,3,3,3,30,12,-18
+Kyiv,uk,claude_code,hosts,9,10,23,95,92,-3
+Kyiv,uk,claude_code,urls,9,10,23,95,92,-3
+Kyiv,uk,codex,hosts,4,10,15,70,60,-10
+Kyiv,uk,codex,urls,4,6,12,50,48,-2

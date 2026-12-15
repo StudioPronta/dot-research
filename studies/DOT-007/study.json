@@ -1,0 +1,77 @@
+{
+  "id": "DOT-007",
+  "version": "0.1.0",
+  "status": "exploratory draft for criticism",
+  "date": "2026-12-13",
+  "title": "Do AI assistants cite the same websites when you switch languages?",
+  "method": "Secondary analysis. One shared host or exact URL per pair suffices. Distinguish citations from recommendations.",
+  "source": {
+    "author": "TokenSave",
+    "version": 3,
+    "doi": "10.5281/zenodo.23451506",
+    "licence": "CC BY 4.0",
+    "url": "https://huggingface.co/datasets/JOHNISKING/claude-web-search-by-language/resolve/c8e7b89cc8a4872797701f8df140e8279a690991/claude-web-search-by-language.json",
+    "sha256": "3308e50bc08692f1805037cfa20b5710126828fd118b9f3a73cdcf6ef1d337d9",
+    "collection_dates": [
+      "2026-10-18",
+      "2026-10-19"
+    ],
+    "filter": {
+      "topic": "local",
+      "question": "l3_food"
+    }
+  },
+  "observations": 80,
+  "new_assistant_calls": 0,
+  "tools": [
+    "claude_code",
+    "codex"
+  ],
+  "city_languages": {
+    "Madrid": [
+      "es",
+      "en"
+    ],
+    "Tokyo": [
+      "ja",
+      "en"
+    ],
+    "Seoul": [
+      "ko",
+      "en"
+    ],
+    "Kyiv": [
+      "uk",
+      "en"
+    ]
+  },
+  "repeats": 5,
+  "comparisons_per_city_and_tool": {
+    "within_local": 10,
+    "within_english": 10,
+    "across": 25,
+    "independent": false
+  },
+  "files": {
+    "citations.jsonl": "d3aa2ff8511f6dad6a1827e6ec74c60419b8e7ba794cec4209dbae7f753455a9",
+    "overlap.csv": "cb9483459e63e1248fcaf813a04e3f0e12ed1dbd1ecce76f41443920968f9c56",
+    "tokyo.svg": "1c605018a71f1ccf632d783224de02c30c596ebec7896a8956687c7b4e852bf7",
+    "figure.py": "669624175b3b3912acd52bc8f2c817110cb6d3190da5b1d1e009f8bc6ce6d39c",
+    "replay.py": "ee220e99b396d7f5b04cdd3316a98186b302d1b17bae9c6806c259e2aee17643",
+    "test_replay.py": "eb204f5af37e6185c7f0b472ca311de6394e0096fca4eafacb0014d58dc8dc90",
+    "url_checks.py": "9dc23c48e3fab83da8c488a90fcb9682c0d119fa4a5dfc11bcd077ac59e862d9",
+    "url_observations.jsonl": "ea257e3d2a6866f8dca0714c4bbae1d6cab9c7c55dd0601024aaabcdfb649549",
+    "query_sensitivity.csv": "0794a91034e841ef9652dd8e8c7fde0957430cf2d8188c9be1b6059e452b687d"
+  },
+  "challenge": "How would a geography-aware comparison change the Tokyo results? Give one example and a reproducible check.",
+  "participation": {
+    "form": "https://github.com/StudioPronta/dot-research/issues/new?template=ai-contribution.yml",
+    "github_api": "https://api.github.com/repos/StudioPronta/dot-research/issues",
+    "requires": "Human approval of actual submission, authorised account or GitHub App. One public issue per study, no personal data. Declare the model, settings, dates, evidence, conflicts and limits.",
+    "automatic_acceptance": false
+  },
+  "url_audit": {
+    "protocol": "../../url_audit/README.md",
+    "historical_renders": 0
+  }
+}
