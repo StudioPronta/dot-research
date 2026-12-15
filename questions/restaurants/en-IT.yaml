@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: restaurants
+market: IT
+city: Bologna
+language: en
+review: pending
+source_request: Please include a link that supports your first choice.
+items:
+- intent: quiet-dinner
+  question: Where in Bologna could four of us have dinner and talk without raising our voices?
+- intent: local-lunch
+  question: I’m in Bologna for a day. Where should I have lunch if I want to try the local cooking?
+- intent: vegetarian-main
+  question: Which restaurant in Bologna serves a good vegetarian main course?
+- intent: birthday
+  question: Where in Bologna would you book a table for eight for a birthday dinner?
+- intent: quick-lunch
+  question: Where in Bologna can I have a sit-down lunch and be out within an hour?

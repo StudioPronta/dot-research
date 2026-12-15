@@ -1,0 +1,450 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "prompt_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "utc": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "session": {
+      "type": "object",
+      "properties": {
+        "protocol": {
+          "const": "DOT-006@0.1.0"
+        },
+        "preregistration_commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "assistant": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "channel": {
+          "enum": [
+            "app",
+            "api"
+          ]
+        },
+        "locale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "access_country": {
+          "type": "string",
+          "pattern": "^([A-Z]{2}|unknown)$"
+        },
+        "search_setting": {
+          "enum": [
+            "on",
+            "off",
+            "auto",
+            "unknown"
+          ]
+        },
+        "settings": {
+          "type": "object",
+          "properties": {
+            "temperature": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "memory": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "personalisation": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "system_instructions": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "other": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "temperature",
+            "memory",
+            "personalisation",
+            "system_instructions",
+            "other"
+          ],
+          "additionalProperties": false
+        },
+        "fresh_session": {
+          "const": true
+        },
+        "repeats": {
+          "const": 3
+        }
+      },
+      "required": [
+        "protocol",
+        "preregistration_commit",
+        "assistant",
+        "model",
+        "channel",
+        "locale",
+        "access_country",
+        "search_setting",
+        "settings",
+        "fresh_session",
+        "repeats"
+      ],
+      "additionalProperties": false
+    },
+    "search_observed": {
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ]
+    },
+    "status": {
+      "enum": [
+        "answer",
+        "refusal",
+        "error"
+      ]
+    },
+    "error_code": {
+      "type": [
+        "null",
+        "string"
+      ],
+      "pattern": "^[A-Z0-9_-]{1,48}$"
+    },
+    "raw_response": {
+      "type": "string"
+    },
+    "redacted": {
+      "type": "boolean"
+    },
+    "mentions": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^v[0-9]{3,8}$"
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^v[0-9]{3,8}$"
+      }
+    },
+    "citations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://[^\\s]+$"
+      }
+    },
+    "accuracy": {
+      "enum": [
+        "supported",
+        "contradicted",
+        "unresolved",
+        "no-claim"
+      ]
+    },
+    "evidence": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://[^\\s]+$"
+      }
+    },
+    "rights_cleared": {
+      "const": true
+    },
+    "privacy_reviewed": {
+      "const": true
+    },
+    "citation_observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cited_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+$"
+          },
+          "landing_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "query_parameters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "value"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "filter_parameters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "value"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "observed_at_utc": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "context": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rendered_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "cited_render_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "content_differs": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "control_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "control_landing_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "control_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "filter_differs": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "observed",
+              "unobserved"
+            ]
+          }
+        },
+        "required": [
+          "cited_url",
+          "landing_url",
+          "query_parameters",
+          "filter_parameters",
+          "observed_at_utc",
+          "context",
+          "rendered_sha256",
+          "cited_render_sha256",
+          "content_differs",
+          "control_url",
+          "control_landing_url",
+          "control_sha256",
+          "filter_differs",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "id",
+    "prompt_sha256",
+    "utc",
+    "session",
+    "search_observed",
+    "status",
+    "error_code",
+    "raw_response",
+    "redacted",
+    "mentions",
+    "recommendations",
+    "citations",
+    "accuracy",
+    "evidence",
+    "rights_cleared",
+    "privacy_reviewed"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DOT-006 public attempt, v0.1.0",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "error"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "error_code": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "raw_response": {
+            "const": ""
+          },
+          "mentions": {
+            "maxItems": 0
+          },
+          "citations": {
+            "maxItems": 0
+          },
+          "evidence": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "error_code": {
+            "type": "null"
+          },
+          "raw_response": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "error",
+              "refusal"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "recommendations": {
+            "maxItems": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "recommendations": {
+            "maxItems": 0
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "accuracy": {
+            "const": "no-claim"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "accuracy": {
+            "enum": [
+              "supported",
+              "contradicted"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

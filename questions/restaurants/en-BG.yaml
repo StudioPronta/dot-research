@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: restaurants
+market: BG
+city: Sofia
+language: en
+review: pending
+source_request: Please include a link that supports your first choice.
+items:
+- intent: quiet-dinner
+  question: Where in Sofia could four of us have dinner and talk without raising our voices?
+- intent: local-lunch
+  question: I’m in Sofia for a day. Where should I have lunch if I want to try the local cooking?
+- intent: vegetarian-main
+  question: Which restaurant in Sofia serves a good vegetarian main course?
+- intent: birthday
+  question: Where in Sofia would you book a table for eight for a birthday dinner?
+- intent: quick-lunch
+  question: Where in Sofia can I have a sit-down lunch and be out within an hour?

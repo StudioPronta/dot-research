@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: garages
+market: BG
+city: Sofia
+language: bg
+review: pending
+source_request: Добави линк, с който мога да проверя първата ти препоръка.
+items:
+- intent: annual-service
+  question: Къде в София да закарам колата за годишно обслужване?
+- intent: used-car
+  question: Харесах си кола втора ръка в София. В кой сервиз да я проверят, преди да я купя?
+- intent: seasonal-tyres
+  question: Трябва да сменя зимните гуми с летни. Кой сервиз за гуми в София ще ми препоръчаш?
+- intent: air-conditioning
+  question: Климатикът на колата духа топло. Къде в София могат да го проверят?
+- intent: loan-car
+  question: Кой сервиз в София предлага заместваща кола, докато обслужват моята?

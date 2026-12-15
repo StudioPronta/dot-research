@@ -1,0 +1,18 @@
+version: 0.1.0
+sector: restaurants
+market: IT
+city: Bologna
+language: it
+review: pending
+source_request: Aggiungi un link che mi permetta di verificare la tua prima scelta.
+items:
+- intent: quiet-dinner
+  question: Siamo in quattro a cena a Bologna. Dove possiamo andare per parlare senza dover alzare la voce?
+- intent: local-lunch
+  question: Passo una giornata a Bologna. Dove mi consigli di pranzare per provare la cucina del posto?
+- intent: vegetarian-main
+  question: Dove si mangia un buon piatto vegetariano a Bologna, che non sia solo un contorno?
+- intent: birthday
+  question: A Bologna dove prenoteresti per una cena di compleanno per otto persone?
+- intent: quick-lunch
+  question: Ho solo un’ora per pranzo. Dove posso mangiare a Bologna con servizio al tavolo?

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the exact Git commit and the question or protocol version you used. Credit dataset contributors separately."
+title: "DOT Research — Paired questions and measurement protocol"
+type: dataset
+authors:
+  - name: Studio Pronta
+repository-code: "https://github.com/StudioPronta/dot-research"
+url: "https://github.com/StudioPronta/dot-research"
+version: "0.1.0"
+license: CC-BY-4.0
+keywords:
+  - generative search
+  - multilingual evaluation
+  - information retrieval
+  - replication
