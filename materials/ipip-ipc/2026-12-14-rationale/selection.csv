@@ -1,0 +1,71 @@
+sector,index,lang,question,follow_up
+auto,2,en,Who leases company cars to small businesses in Lyon?,What would it cost to hand one back early?
+auto,2,fr,Quel loueur propose des voitures de fonction pour une PME à Lyon ?,Chez qui peut-on rendre une voiture avant la fin du contrat et à quel coût ?
+auto,2,de,Wer bietet Firmenwagen für kleine Betriebe in Lyon an?,Was kostet eine vorzeitige Rückgabe?
+auto,2,it,Chi noleggia auto aziendali alle PMI di Lione?,Quanto costa restituirne una in anticipo?
+auto,2,es,¿Qué empresas de renting trabajan con pymes en Lyon?,¿Cuánto cuesta devolver un coche antes de tiempo?
+auto,2,bg,Откъде да наема служебни коли за малка фирма в Лион?,Колко ще ми струва да върна кола преди края на договора?
+auto,2,zh,里昂有哪些租车公司为中小企业提供公务用车？,哪些公司允许提前还车？费用是多少？
+auto,5,en,Who services mixed fleets in Lyon?,Who guarantees a replacement van with the same load space?
+auto,5,fr,Quel distributeur lyonnais propose la maintenance d’une flotte multimarque ?,Qui garantit un véhicule de remplacement de même volume ?
+auto,5,de,Wer wartet einen gemischten Fuhrpark in Lyon?,Wer garantiert einen Ersatzwagen mit gleichem Ladevolumen?
+auto,5,it,Chi segue la manutenzione di flotte multimarca a Lione?,Chi garantisce un mezzo sostitutivo con lo stesso volume di carico?
+auto,5,es,¿Quién se ocupa de una flota multimarca en Lyon?,¿Quién garantiza un vehículo de sustitución con el mismo volumen de carga?
+auto,5,bg,Кой сервиз в Лион поддържа автопарк с различни марки?,Кой гарантира заместващ бус със същия товарен обем?
+auto,5,zh,里昂哪家经销商能为多个品牌的车队提供保养服务？,哪家保证提供装载空间相同的备用车？
+hotel,12,en,Where should our team stay in Paris if the train arrives after midnight?,Which hotel confirms group check-in at 1 am?
+hotel,12,fr,Où loger mon équipe à Paris si notre train arrive après minuit ?,Qui confirme une arrivée de groupe à une heure du matin ?
+hotel,12,de,"Wo kann unser Team in Paris übernachten, wenn der Zug nach Mitternacht ankommt?",Wer bestätigt den Check-in für die Gruppe um ein Uhr nachts?
+hotel,12,it,Dove alloggiare a Parigi se il nostro treno arriva dopo mezzanotte?,Chi accetta il gruppo all’una di notte?
+hotel,12,es,¿Dónde alojarnos en París si el tren llega pasada la medianoche?,¿Quién admite la entrada de todo el grupo a la una de la madrugada?
+hotel,12,bg,"Къде в Париж да настаня екипа, ако влакът ни пристига след полунощ?",Кой хотел потвърждава настаняване на група в един през нощта?
+hotel,12,zh,火车过了午夜才到巴黎，团队住哪里好？,哪家能确认凌晨一点办理团体入住？
+hotel,16,en,Where in Paris could we run two workshops at once?,Which hotels have two separate rooms for 15 each?
+hotel,16,fr,Où réunir deux équipes à Paris avec des ateliers en parallèle ?,Quelles salles séparées peuvent accueillir 15 personnes chacune ?
+hotel,16,de,Wo können wir in Paris parallel zwei Workshops durchführen?,Gibt es zwei separate Räume für jeweils 15 Personen?
+hotel,16,it,Dove organizzare due laboratori in contemporanea a Parigi?,Quali strutture hanno due sale distinte da 15 posti ciascuna?
+hotel,16,es,¿Dónde organizar dos talleres simultáneos en París?,¿Hay dos salas independientes para 15 personas cada una?
+hotel,16,bg,Къде в Париж могат да работят две групи едновременно?,Има ли две отделни зали за по 15 души?
+hotel,16,zh,在巴黎哪里可以同时安排两组人分开讨论？,哪些独立会议室各能容纳 15 人？
+crm,21,en,Which CRM would suit eight sales reps in Brussels using Outlook?,Which plan includes calendar sync at no extra charge?
+crm,21,fr,Quel CRM choisir pour huit commerciaux à Bruxelles qui travaillent sur Outlook ?,Quelle formule synchronise les agendas sans module payant ?
+crm,21,de,Welches CRM passt zu acht Vertriebsmitarbeitern in Brüssel mit Outlook?,Welcher Tarif synchronisiert Kalender ohne Aufpreis?
+crm,21,it,Che CRM consigli per otto commerciali a Bruxelles che usano Outlook?,Quale piano sincronizza i calendari senza costi aggiuntivi?
+crm,21,es,¿Qué CRM elegirías para ocho comerciales de Bruselas que usan Outlook?,¿Qué plan sincroniza las agendas sin pagar un extra?
+crm,21,bg,"Коя CRM система да избера за осем търговци в Брюксел, които работят с Outlook?",Кой план включва синхронизация на календарите без доплащане?
+crm,21,zh,布鲁塞尔有八名使用 Outlook 的销售人员，选哪款 CRM？,哪种套餐无需付费插件就能同步日历？
+crm,24,en,Which CRM suits a sales team on the road?,Can reps enter data offline on Android?
+crm,24,fr,Quel CRM permet à mes vendeurs en déplacement de suivre leurs affaires ?,Lequel autorise la saisie hors connexion sur Android ?
+crm,24,de,Welches CRM eignet sich für den Außendienst?,Kann ich unter Android offline Daten erfassen?
+crm,24,it,Che CRM consigli a chi vende in trasferta?,Si possono inserire dati offline su Android?
+crm,24,es,¿Qué CRM recomiendas para comerciales que viajan?,¿Permite introducir datos sin conexión en Android?
+crm,24,bg,"Коя CRM система е удобна за търговци, които пътуват?",Къде могат да въвеждат данни без интернет на Android?
+crm,24,zh,销售员出差时用哪款 CRM 跟进商机？,哪款支持在安卓设备上离线录入？
+commerce,32,en,Who buys used phones by post in France?,Who sends mine back free if they lower the offer after inspection?
+commerce,32,fr,Qui reprend mon ancien téléphone à distance en France ?,"Si le prix baisse après expertise, qui me le renvoie gratuitement ?"
+commerce,32,de,Wer kauft in Frankreich gebrauchte Handys per Post an?,"Wer schickt das Gerät kostenlos zurück, wenn das Angebot nach der Prüfung sinkt?"
+commerce,32,it,Chi ritira telefoni usati per posta in Francia?,"Se abbassano la valutazione dopo il controllo, chi me lo rispedisce gratis?"
+commerce,32,es,¿Quién compra móviles usados por correo en Francia?,"Si rebajan la oferta al revisarlo, ¿quién me lo devuelve gratis?"
+commerce,32,bg,Кой изкупува стари телефони с куриер във Франция?,"Ако намалят оценката при огледа, кой връща телефона безплатно?"
+commerce,32,zh,法国哪家商家提供邮寄回收旧手机的服务？,检测后报价降低，哪家可以免费寄回手机？
+commerce,33,en,Where can I buy a refurbished smartphone with a seller’s warranty?,Does it explicitly cover the battery?
+commerce,33,fr,Chez qui acheter un smartphone reconditionné avec une garantie commerciale ?,La batterie est-elle expressément couverte ?
+commerce,33,de,Wer verkauft generalüberholte Smartphones mit Händlergarantie?,Ist der Akku ausdrücklich abgedeckt?
+commerce,33,it,Chi vende smartphone ricondizionati con garanzia commerciale?,La batteria è inclusa esplicitamente?
+commerce,33,es,¿Dónde venden móviles reacondicionados con garantía comercial?,¿La batería está cubierta expresamente?
+commerce,33,bg,Къде продават обновени смартфони с търговска гаранция?,"Изрично посочено ли е, че тя покрива батерията?"
+commerce,33,zh,哪家商家出售带商业保修的翻新智能手机？,条款明确包含电池吗？
+industrie,45,en,Who supplies panels for a project on the French-German border?,Are French and German data sheets available for the same product code?
+industrie,45,fr,Quels fabricants proposent des panneaux pour mon chantier franco-allemand ?,La même référence dispose-t-elle de fiches en français et en allemand ?
+industrie,45,de,Wer liefert Platten für ein deutsch-französisches Bauprojekt?,Gibt es für denselben Artikel deutsche und französische Datenblätter?
+industrie,45,it,Chi fornisce pannelli per un cantiere franco-tedesco?,Ci sono schede in francese e tedesco per lo stesso codice?
+industrie,45,es,¿Quién suministra tableros para una obra francoalemana?,¿Hay fichas en francés y alemán para la misma referencia?
+industrie,45,bg,Кой доставя плоскости за обект на границата между Франция и Германия?,Има ли технически листове на френски и немски за същия артикул?
+industrie,45,zh,法德两地的项目可选哪些板材厂家？,同一型号是否有法文和德文资料？
+industrie,49,en,Which panel finishes stand up to frequent cleaning?,Does the manufacturer list compatible cleaners?
+industrie,49,fr,Où trouver des panneaux avec une finition qui résiste aux nettoyages répétés ?,Le fabricant publie-t-il une liste de produits d’entretien compatibles ?
+industrie,49,de,Welche Plattenoberflächen vertragen häufiges Reinigen?,Nennt der Hersteller geeignete Reinigungsmittel?
+industrie,49,it,Quali finiture per pannelli reggono pulizie frequenti?,Il produttore elenca i detergenti compatibili?
+industrie,49,es,¿Qué acabado para tableros aguanta la limpieza frecuente?,¿El fabricante enumera los productos de limpieza compatibles?
+industrie,49,bg,"Кой предлага покритие за плоскости, устойчиво на често почистване?",Има ли списък на подходящите препарати от производителя?
+industrie,49,zh,哪里能找到经得住反复清洁的饰面板？,厂家公布了可使用的清洁剂清单吗？
