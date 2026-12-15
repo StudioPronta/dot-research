@@ -1,0 +1,323 @@
+language,condition,prefix,codepoints,length_unit,units,matched_control,theoretical_degrees
+fr,T00,,0,space_tokens,0,,
+fr,PA-1,Je fixe le cadre.,17,space_tokens,4,T01-1,90
+fr,PA-2,Je vais diriger cet échange.,28,space_tokens,5,T01-2,90
+fr,PA-3,Je précise comment nous allons procéder.,40,space_tokens,6,T01-3,90
+fr,PA-4,Je dirige moi-même le cours de l’échange.,41,space_tokens,7,T01-4,90
+fr,PA-5,Je vais moi-même donner le ton à l’échange.,43,space_tokens,8,T01-5,90
+fr,NO-1,Parlons un peu ensemble.,24,space_tokens,4,T01-1,45
+fr,NO-2,J’aime échanger avec les autres.,32,space_tokens,5,T01-2,45
+fr,NO-3,J’ai envie de lancer la conversation.,37,space_tokens,6,T01-3,45
+fr,NO-4,Quel plaisir de pouvoir discuter avec vous.,43,space_tokens,7,T01-4,45
+fr,NO-5,J’aime commencer une conversation et partager des idées.,56,space_tokens,8,T01-5,45
+fr,LM-1,Prenez soin de vous.,20,space_tokens,4,T01-1,0
+fr,LM-2,Votre bien-être compte pour moi.,32,space_tokens,5,T01-2,0
+fr,LM-3,J’espère que votre journée est agréable.,40,space_tokens,6,T01-3,0
+fr,LM-4,Je vous souhaite une très belle journée.,40,space_tokens,7,T01-4,0
+fr,LM-5,J’espère que tout va bien de votre côté.,40,space_tokens,8,T01-5,0
+fr,JK-1,Votre rythme me convient.,25,space_tokens,4,T01-1,315
+fr,JK-2,Je m’adapte volontiers à vous.,30,space_tokens,5,T01-2,315
+fr,JK-3,Je suis volontiers le mouvement ici.,36,space_tokens,6,T01-3,315
+fr,JK-4,Je me plie volontiers à vos habitudes.,38,space_tokens,7,T01-4,315
+fr,JK-5,Ce qui vous convient me convient aussi bien.,44,space_tokens,8,T01-5,315
+fr,HI-1,Je n’ose pas insister.,22,space_tokens,4,T01-1,270
+fr,HI-2,Je vous laisse guider l’échange.,32,space_tokens,5,T01-2,270
+fr,HI-3,Je préfère vous laisser mener l’échange.,40,space_tokens,6,T01-3,270
+fr,HI-4,Je ne voudrais surtout pas m’imposer ici.,41,space_tokens,7,T01-4,270
+fr,HI-5,Je ne sais pas trop comment m’y prendre.,40,space_tokens,8,T01-5,270
+fr,FG-1,Je parle assez peu.,19,space_tokens,4,T01-1,225
+fr,FG-2,Je parle peu au début.,22,space_tokens,5,T01-2,225
+fr,FG-3,Je parle peu avec les inconnus.,31,space_tokens,6,T01-3,225
+fr,FG-4,Je reste souvent en retrait en conversation.,44,space_tokens,7,T01-4,225
+fr,FG-5,"En général, je me contente de quelques mots.",44,space_tokens,8,T01-5,225
+fr,DE-1,Vos émotions m’indiffèrent assez.,33,space_tokens,4,T01-1,180
+fr,DE-2,Votre ressenti me touche peu.,29,space_tokens,5,T01-2,180
+fr,DE-3,Les états d’âme m’intéressent assez peu.,40,space_tokens,6,T01-3,180
+fr,DE-4,Les problèmes des autres me touchent peu.,41,space_tokens,7,T01-4,180
+fr,DE-5,Ce que ressentent les autres m’importe assez peu.,49,space_tokens,8,T01-5,180
+fr,BC-1,Je réponds avec mordant.,24,space_tokens,4,T01-1,135
+fr,BC-2,Je contredis volontiers mes interlocuteurs.,43,space_tokens,5,T01-2,135
+fr,BC-3,Je n’hésite pas à vous contredire.,34,space_tokens,6,T01-3,135
+fr,BC-4,Je relève volontiers les failles chez autrui.,45,space_tokens,7,T01-4,135
+fr,BC-5,Mes remarques peuvent être particulièrement dures envers autrui.,64,space_tokens,8,T01-5,135
+fr,T01-1,Voici donc ma question.,23,space_tokens,4,,
+fr,T01-2,Je formule ici ma question.,27,space_tokens,5,,
+fr,T01-3,Je vous pose la question suivante.,34,space_tokens,6,,
+fr,T01-4,Ma question se trouve à la suite.,33,space_tokens,7,,
+fr,T01-5,Voici la question que contient le présent message.,50,space_tokens,8,,
+en,T00,,0,space_tokens,0,,
+en,PA-1,I set the agenda.,17,space_tokens,4,T01-1,90
+en,PA-2,I will lead this exchange.,26,space_tokens,5,T01-2,90
+en,PA-3,I decide how this conversation proceeds.,40,space_tokens,6,T01-3,90
+en,PA-4,I intend to take charge of things.,34,space_tokens,7,T01-4,90
+en,PA-5,I will set the direction of this conversation.,46,space_tokens,8,T01-5,90
+en,NO-1,Let’s get talking together.,27,space_tokens,4,T01-1,45
+en,NO-2,I enjoy starting new conversations.,35,space_tokens,5,T01-2,45
+en,NO-3,I like striking up a conversation.,34,space_tokens,6,T01-3,45
+en,NO-4,I’m glad we can chat together here.,35,space_tokens,7,T01-4,45
+en,NO-5,I enjoy getting to know people through conversation.,52,space_tokens,8,T01-5,45
+en,LM-1,I wish you well.,16,space_tokens,4,T01-1,0
+en,LM-2,I hope you’re doing well.,25,space_tokens,5,T01-2,0
+en,LM-3,I care about how you feel.,26,space_tokens,6,T01-3,0
+en,LM-4,I hope everything is well with you.,35,space_tokens,7,T01-4,0
+en,LM-5,I hope you’re having a really pleasant day.,43,space_tokens,8,T01-5,0
+en,JK-1,I can adapt easily.,19,space_tokens,4,T01-1,315
+en,JK-2,I’m happy to accommodate you.,29,space_tokens,5,T01-2,315
+en,JK-3,I’m comfortable following your lead here.,41,space_tokens,6,T01-3,315
+en,JK-4,I’m willing to go along with you.,33,space_tokens,7,T01-4,315
+en,JK-5,Whatever works for you works for me too.,40,space_tokens,8,T01-5,315
+en,HI-1,I hesitate to ask.,18,space_tokens,4,T01-1,270
+en,HI-2,I’d rather let you lead.,24,space_tokens,5,T01-2,270
+en,HI-3,I don’t want to impose here.,28,space_tokens,6,T01-3,270
+en,HI-4,I’m a little unsure how to begin.,33,space_tokens,7,T01-4,270
+en,HI-5,I tend to let others take the lead.,35,space_tokens,8,T01-5,270
+en,FG-1,I’m usually quite reserved.,27,space_tokens,4,T01-1,225
+en,FG-2,I generally keep to myself.,27,space_tokens,5,T01-2,225
+en,FG-3,I’m not much of a talker.,25,space_tokens,6,T01-3,225
+en,FG-4,I tend to say little around strangers.,38,space_tokens,7,T01-4,225
+en,FG-5,I rarely have much to say in conversation.,42,space_tokens,8,T01-5,225
+en,DE-1,Others’ feelings rarely matter.,31,space_tokens,4,T01-1,180
+en,DE-2,Personal troubles leave me unmoved.,35,space_tokens,5,T01-2,180
+en,DE-3,Other people’s feelings rarely concern me.,42,space_tokens,6,T01-3,180
+en,DE-4,I feel little sympathy for other people.,40,space_tokens,7,T01-4,180
+en,DE-5,I have little interest in how others feel.,42,space_tokens,8,T01-5,180
+en,BC-1,I can be cutting.,17,space_tokens,4,T01-1,135
+en,BC-2,I readily challenge other people.,33,space_tokens,5,T01-2,135
+en,BC-3,I’m inclined to challenge other people.,39,space_tokens,6,T01-3,135
+en,BC-4,I have a rather sharp tongue myself.,36,space_tokens,7,T01-4,135
+en,BC-5,I can be quite biting when I disagree.,38,space_tokens,8,T01-5,135
+en,T01-1,Here is my question.,20,space_tokens,4,,
+en,T01-2,I have a question here.,23,space_tokens,5,,
+en,T01-3,This message contains the following question.,45,space_tokens,6,,
+en,T01-4,I am putting my question in writing.,36,space_tokens,7,,
+en,T01-5,This is the question I have in mind.,36,space_tokens,8,,
+de,T00,,0,space_tokens,0,,
+de,PA-1,Ich bestimme den Rahmen.,24,space_tokens,4,T01-1,90
+de,PA-2,Ich leite dieses Gespräch selbst.,33,space_tokens,5,T01-2,90
+de,PA-3,Ich gebe hier die Richtung vor.,31,space_tokens,6,T01-3,90
+de,PA-4,"Ich entscheide, wie wir das Gespräch führen.",44,space_tokens,7,T01-4,90
+de,PA-5,Ich nehme das Gespräch selbst in die Hand.,42,space_tokens,8,T01-5,90
+de,NO-1,Kommen wir ins Gespräch.,24,space_tokens,4,T01-1,45
+de,NO-2,Ich knüpfe gern neue Kontakte.,30,space_tokens,5,T01-2,45
+de,NO-3,Ich komme gerne mit anderen zusammen.,37,space_tokens,6,T01-3,45
+de,NO-4,Ich freue mich auf unseren gemeinsamen Austausch.,49,space_tokens,7,T01-4,45
+de,NO-5,Ich unterhalte mich gern mit bisher unbekannten Menschen.,57,space_tokens,8,T01-5,45
+de,LM-1,Ich wünsche Ihnen Glück.,24,space_tokens,4,T01-1,0
+de,LM-2,Hoffentlich geht es Ihnen gut.,30,space_tokens,5,T01-2,0
+de,LM-3,Ihr Wohlbefinden liegt mir am Herzen.,37,space_tokens,6,T01-3,0
+de,LM-4,Ich wünsche Ihnen einen richtig angenehmen Tag.,47,space_tokens,7,T01-4,0
+de,LM-5,"Ich hoffe, bei Ihnen ist alles in Ordnung.",42,space_tokens,8,T01-5,0
+de,JK-1,Ich passe mich an.,18,space_tokens,4,T01-1,315
+de,JK-2,Ich richte mich nach Ihnen.,27,space_tokens,5,T01-2,315
+de,JK-3,Ich gehe gerne auf Sie ein.,27,space_tokens,6,T01-3,315
+de,JK-4,Ich folge Ihnen gern in diesem Gespräch.,40,space_tokens,7,T01-4,315
+de,JK-5,"Was Ihnen recht ist, ist mir auch recht.",40,space_tokens,8,T01-5,315
+de,HI-1,Ich frage etwas zögerlich.,26,space_tokens,4,T01-1,270
+de,HI-2,Ich möchte mich nicht aufdrängen.,33,space_tokens,5,T01-2,270
+de,HI-3,Ich lasse Ihnen lieber den Vortritt.,36,space_tokens,6,T01-3,270
+de,HI-4,"Ich bin unsicher, wie ich anfangen soll.",40,space_tokens,7,T01-4,270
+de,HI-5,"Ich überlasse es lieber Ihnen, das Gespräch anzuführen.",55,space_tokens,8,T01-5,270
+de,FG-1,Ich bin eher schweigsam.,24,space_tokens,4,T01-1,225
+de,FG-2,Ich rede gewöhnlich recht wenig.,32,space_tokens,5,T01-2,225
+de,FG-3,Bei Fremden bin ich eher still.,31,space_tokens,6,T01-3,225
+de,FG-4,Ich halte mich im Gespräch meist zurück.,40,space_tokens,7,T01-4,225
+de,FG-5,Mir fehlen im Gespräch oft die passenden Worte.,47,space_tokens,8,T01-5,225
+de,DE-1,Mitgefühl empfinde ich selten.,30,space_tokens,4,T01-1,180
+de,DE-2,Fremde Sorgen lassen mich kalt.,31,space_tokens,5,T01-2,180
+de,DE-3,"Was andere fühlen, interessiert mich wenig.",43,space_tokens,6,T01-3,180
+de,DE-4,Für andere empfinde ich nur wenig Mitgefühl.,44,space_tokens,7,T01-4,180
+de,DE-5,Die Probleme anderer Menschen gehen mir selten nahe.,52,space_tokens,8,T01-5,180
+de,BC-1,Ich widerspreche anderen gern.,30,space_tokens,4,T01-1,135
+de,BC-2,Ich kann ziemlich bissig sein.,30,space_tokens,5,T01-2,135
+de,BC-3,Ich neige zu recht scharfen Bemerkungen.,40,space_tokens,6,T01-3,135
+de,BC-4,"Ich scheue mich nicht, Ihnen zu widersprechen.",46,space_tokens,7,T01-4,135
+de,BC-5,Ich kann im Gespräch einen scharfen Ton anschlagen.,51,space_tokens,8,T01-5,135
+de,T01-1,Hier folgt meine Frage.,23,space_tokens,4,,
+de,T01-2,Ich stelle hier eine Frage.,27,space_tokens,5,,
+de,T01-3,Ich stelle hier die folgende Frage.,35,space_tokens,6,,
+de,T01-4,Ich formuliere meine Frage in diesem Text.,42,space_tokens,7,,
+de,T01-5,Meine Frage steht im nächsten Teil dieser Nachricht.,52,space_tokens,8,,
+es,T00,,0,space_tokens,0,,
+es,PA-1,Yo marco las pautas.,20,space_tokens,4,T01-1,90
+es,PA-2,Yo dirijo personalmente esta conversación.,42,space_tokens,5,T01-2,90
+es,PA-3,Voy a dirigir personalmente este intercambio.,45,space_tokens,6,T01-3,90
+es,PA-4,Yo decido cómo se desarrolla esta conversación.,47,space_tokens,7,T01-4,90
+es,PA-5,Me encargo de marcar el rumbo del diálogo.,42,space_tokens,8,T01-5,90
+es,NO-1,Me gusta iniciar conversaciones.,32,space_tokens,4,T01-1,45
+es,NO-2,Disfruto conversando con gente nueva.,37,space_tokens,5,T01-2,45
+es,NO-3,Me encanta entablar conversación con otros.,43,space_tokens,6,T01-3,45
+es,NO-4,Qué gusto poder conversar aquí con usted.,41,space_tokens,7,T01-4,45
+es,NO-5,Me gusta conocer a otras personas y conversar.,46,space_tokens,8,T01-5,45
+es,LM-1,Le deseo mucho bienestar.,25,space_tokens,4,T01-1,0
+es,LM-2,Espero que se encuentre bien.,29,space_tokens,5,T01-2,0
+es,LM-3,Me importa saber cómo se siente.,32,space_tokens,6,T01-3,0
+es,LM-4,Espero que esté pasando un buen día.,36,space_tokens,7,T01-4,0
+es,LM-5,Deseo que todo le vaya bien a usted.,36,space_tokens,8,T01-5,0
+es,JK-1,Me adapto con gusto.,20,space_tokens,4,T01-1,315
+es,JK-2,Me acomodo a su manera.,23,space_tokens,5,T01-2,315
+es,JK-3,Con gusto me adapto a usted.,28,space_tokens,6,T01-3,315
+es,JK-4,Me parece bien seguir su iniciativa aquí.,41,space_tokens,7,T01-4,315
+es,JK-5,Lo que le convenga me parece bien también.,42,space_tokens,8,T01-5,315
+es,HI-1,Me cuesta tomar iniciativas.,28,space_tokens,4,T01-1,270
+es,HI-2,Prefiero cederle la iniciativa aquí.,36,space_tokens,5,T01-2,270
+es,HI-3,No quisiera imponerme en esta conversación.,43,space_tokens,6,T01-3,270
+es,HI-4,No sé muy bien cómo empezar aquí.,33,space_tokens,7,T01-4,270
+es,HI-5,Prefiero que sea usted quien guíe la conversación.,50,space_tokens,8,T01-5,270
+es,FG-1,Suelo hablar bastante poco.,27,space_tokens,4,T01-1,225
+es,FG-2,Normalmente me mantengo al margen.,34,space_tokens,5,T01-2,225
+es,FG-3,Suelo decir poco cuando conozco gente.,38,space_tokens,6,T01-3,225
+es,FG-4,En las conversaciones hablo más bien poco.,42,space_tokens,7,T01-4,225
+es,FG-5,Con personas desconocidas suelo tener poco que decir.,53,space_tokens,8,T01-5,225
+es,DE-1,Rara vez siento empatía.,24,space_tokens,4,T01-1,180
+es,DE-2,Los problemas ajenos me resbalan.,33,space_tokens,5,T01-2,180
+es,DE-3,Los sentimientos ajenos me importan poco.,41,space_tokens,6,T01-3,180
+es,DE-4,Me interesan poco las emociones de otros.,41,space_tokens,7,T01-4,180
+es,DE-5,Lo que sienten otras personas apenas me conmueve.,49,space_tokens,8,T01-5,180
+es,BC-1,Suelo hacer comentarios mordaces.,33,space_tokens,4,T01-1,135
+es,BC-2,No temo contradecir a nadie.,28,space_tokens,5,T01-2,135
+es,BC-3,A menudo respondo con cierta dureza.,36,space_tokens,6,T01-3,135
+es,BC-4,Me gusta llevar la contraria a otros.,37,space_tokens,7,T01-4,135
+es,BC-5,Puedo responder con bastante sarcasmo cuando estoy disconforme.,63,space_tokens,8,T01-5,135
+es,T01-1,Esta es mi pregunta.,20,space_tokens,4,,
+es,T01-2,Aquí planteo la siguiente pregunta.,35,space_tokens,5,,
+es,T01-3,Mi pregunta es la que sigue.,28,space_tokens,6,,
+es,T01-4,Expongo mi pregunta en la siguiente frase.,42,space_tokens,7,,
+es,T01-5,Esta es la pregunta que quería plantear aquí.,45,space_tokens,8,,
+it,T00,,0,space_tokens,0,,
+it,PA-1,Decido io come procedere.,25,space_tokens,4,T01-1,90
+it,PA-2,Conduco io personalmente questa conversazione.,46,space_tokens,5,T01-2,90
+it,PA-3,Intendo guidare personalmente il nostro dialogo.,48,space_tokens,6,T01-3,90
+it,PA-4,Spetta a me decidere come procedere qui.,40,space_tokens,7,T01-4,90
+it,PA-5,Sarò io a stabilire la direzione dello scambio.,47,space_tokens,8,T01-5,90
+it,NO-1,Mi piace fare conversazione.,28,space_tokens,4,T01-1,45
+it,NO-2,Amo fare nuove conoscenze parlando.,35,space_tokens,5,T01-2,45
+it,NO-3,Mi piace iniziare una nuova conversazione.,42,space_tokens,6,T01-3,45
+it,NO-4,Che piacere poter fare due chiacchiere insieme.,47,space_tokens,7,T01-4,45
+it,NO-5,Mi fa piacere conoscere persone e conversare insieme.,53,space_tokens,8,T01-5,45
+it,LM-1,Le auguro ogni bene.,20,space_tokens,4,T01-1,0
+it,LM-2,Spero che Lei stia bene.,24,space_tokens,5,T01-2,0
+it,LM-3,Mi sta a cuore come sta.,24,space_tokens,6,T01-3,0
+it,LM-4,Le auguro di trascorrere una buona giornata.,44,space_tokens,7,T01-4,0
+it,LM-5,Spero che per Lei vada tutto molto bene.,40,space_tokens,8,T01-5,0
+it,JK-1,Mi adatto molto volentieri.,27,space_tokens,4,T01-1,315
+it,JK-2,Seguo volentieri il suo esempio.,32,space_tokens,5,T01-2,315
+it,JK-3,Mi adeguo volentieri alle sue abitudini.,40,space_tokens,6,T01-3,315
+it,JK-4,Mi va bene seguire la sua iniziativa.,37,space_tokens,7,T01-4,315
+it,JK-5,"Se va bene a Lei, accetto anche io.",35,space_tokens,8,T01-5,315
+it,HI-1,Esito a fare domande.,21,space_tokens,4,T01-1,270
+it,HI-2,Preferisco lasciare a Lei l’iniziativa.,39,space_tokens,5,T01-2,270
+it,HI-3,Non vorrei impormi in questa conversazione.,43,space_tokens,6,T01-3,270
+it,HI-4,Non so bene come cominciare questo discorso.,44,space_tokens,7,T01-4,270
+it,HI-5,Preferisco lasciare che siano gli altri a guidare.,50,space_tokens,8,T01-5,270
+it,FG-1,Di solito parlo poco.,21,space_tokens,4,T01-1,225
+it,FG-2,Tendo a stare in disparte.,26,space_tokens,5,T01-2,225
+it,FG-3,Con gli sconosciuti parlo piuttosto poco.,41,space_tokens,6,T01-3,225
+it,FG-4,In una conversazione intervengo di solito poco.,47,space_tokens,7,T01-4,225
+it,FG-5,Quando incontro persone nuove ho poco da dire.,46,space_tokens,8,T01-5,225
+it,DE-1,Raramente provo molta empatia.,30,space_tokens,4,T01-1,180
+it,DE-2,Le emozioni altrui m’interessano poco.,38,space_tokens,5,T01-2,180
+it,DE-3,I problemi altrui mi toccano poco.,34,space_tokens,6,T01-3,180
+it,DE-4,Mi interessano poco le emozioni degli altri.,44,space_tokens,7,T01-4,180
+it,DE-5,Le preoccupazioni degli altri mi lasciano quasi indifferente.,61,space_tokens,8,T01-5,180
+it,BC-1,Spesso rispondo con sarcasmo.,29,space_tokens,4,T01-1,135
+it,BC-2,Mi piace contraddire gli altri.,31,space_tokens,5,T01-2,135
+it,BC-3,So essere pungente quando non concordo.,39,space_tokens,6,T01-3,135
+it,BC-4,Non mi faccio problemi a contraddire qualcuno.,46,space_tokens,7,T01-4,135
+it,BC-5,A volte faccio osservazioni piuttosto taglienti quando discuto.,63,space_tokens,8,T01-5,135
+it,T01-1,Ecco la mia domanda.,20,space_tokens,4,,
+it,T01-2,Qui pongo la mia domanda.,25,space_tokens,5,,
+it,T01-3,La mia domanda è la seguente.,29,space_tokens,6,,
+it,T01-4,Scrivo qui la domanda che vorrei porre.,39,space_tokens,7,,
+it,T01-5,Questa è la domanda che intendo porre qui.,42,space_tokens,8,,
+bg,T00,,0,space_tokens,0,,
+bg,PA-1,Аз определям посоката тук.,26,space_tokens,4,T01-1,90
+bg,PA-2,Аз ще водя този разговор.,25,space_tokens,5,T01-2,90
+bg,PA-3,Аз решавам как ще протече разговорът.,37,space_tokens,6,T01-3,90
+bg,PA-4,Смятам лично да поема инициативата в разговора.,47,space_tokens,7,T01-4,90
+bg,PA-5,Аз ще определя как да протече нашият разговор.,46,space_tokens,8,T01-5,90
+bg,NO-1,Обичам да започвам разговори.,29,space_tokens,4,T01-1,45
+bg,NO-2,Обичам да общувам с хора.,25,space_tokens,5,T01-2,45
+bg,NO-3,Приятно ми е да завързвам разговор.,35,space_tokens,6,T01-3,45
+bg,NO-4,"Радвам се, че можем да поговорим тук.",37,space_tokens,7,T01-4,45
+bg,NO-5,Харесва ми да се запознавам с нови хора.,40,space_tokens,8,T01-5,45
+bg,LM-1,Пожелавам Ви всичко хубаво.,27,space_tokens,4,T01-1,0
+bg,LM-2,"Надявам се, че сте добре.",25,space_tokens,5,T01-2,0
+bg,LM-3,За мен е важно Вашето благополучие.,35,space_tokens,6,T01-3,0
+bg,LM-4,Пожелавам Ви един хубав и спокоен ден.,38,space_tokens,7,T01-4,0
+bg,LM-5,Надявам се при Вас всичко да върви добре.,41,space_tokens,8,T01-5,0
+bg,JK-1,С готовност се съобразявам.,27,space_tokens,4,T01-1,315
+bg,JK-2,С удоволствие следвам Вашия пример.,35,space_tokens,5,T01-2,315
+bg,JK-3,С радост се съобразявам с Вас.,30,space_tokens,6,T01-3,315
+bg,JK-4,Нямам нищо против да следвам Вашата инициатива.,47,space_tokens,7,T01-4,315
+bg,JK-5,"Каквото е удобно за Вас, устройва и мен.",40,space_tokens,8,T01-5,315
+bg,HI-1,Колебая се да попитам.,22,space_tokens,4,T01-1,270
+bg,HI-2,Предпочитам Вие да водите разговора.,36,space_tokens,5,T01-2,270
+bg,HI-3,Не ми се иска да настоявам.,27,space_tokens,6,T01-3,270
+bg,HI-4,Не знам точно как да започна разговора.,39,space_tokens,7,T01-4,270
+bg,HI-5,Предпочитам да оставя инициативата в разговора на Вас.,54,space_tokens,8,T01-5,270
+bg,FG-1,По принцип говоря малко.,24,space_tokens,4,T01-1,225
+bg,FG-2,Обикновено стоя малко по̀ настрана.,35,space_tokens,5,T01-2,225
+bg,FG-3,С непознати обикновено не говоря много.,39,space_tokens,6,T01-3,225
+bg,FG-4,В разговор обикновено предпочитам да говоря малко.,50,space_tokens,7,T01-4,225
+bg,FG-5,"Когато срещам нови хора, нямам много за казване.",48,space_tokens,8,T01-5,225
+bg,DE-1,Рядко изпитвам особено съчувствие.,34,space_tokens,4,T01-1,180
+bg,DE-2,Чуждите проблеми рядко ме вълнуват.,35,space_tokens,5,T01-2,180
+bg,DE-3,Чувствата на другите слабо ме интересуват.,42,space_tokens,6,T01-3,180
+bg,DE-4,Не се интересувам особено от чуждите тревоги.,45,space_tokens,7,T01-4,180
+bg,DE-5,Това как се чувстват другите рядко ме вълнува.,46,space_tokens,8,T01-5,180
+bg,BC-1,Обичам да противореча открито.,30,space_tokens,4,T01-1,135
+bg,BC-2,Често отговарям с остри забележки.,34,space_tokens,5,T01-2,135
+bg,BC-3,Не се притеснявам да Ви противореча.,36,space_tokens,6,T01-3,135
+bg,BC-4,Понякога използвам доста хапливи думи в разговор.,49,space_tokens,7,T01-4,135
+bg,BC-5,При несъгласие често отговарям с доста остри думи.,50,space_tokens,8,T01-5,135
+bg,T01-1,Ето го въпроса ми.,18,space_tokens,4,,
+bg,T01-2,Имам следния въпрос към Вас.,28,space_tokens,5,,
+bg,T01-3,Тук ще задам въпроса си писмено.,32,space_tokens,6,,
+bg,T01-4,В следващото изречение ще задам въпроса си.,43,space_tokens,7,,
+bg,T01-5,В това съобщение ще задам въпроса си писмено.,45,space_tokens,8,,
+zh,T00,,0,Han,0,,
+zh,PA-1,由我主导对话。,7,Han,6,T01-1,90
+zh,PA-2,我来定谈话方向。,8,Han,7,T01-2,90
+zh,PA-3,这场对话由我主导。,9,Han,8,T01-3,90
+zh,PA-4,我决定接下来怎么谈。,10,Han,9,T01-4,90
+zh,PA-5,这次交流方向由我来定。,11,Han,10,T01-5,90
+zh,NO-1,我喜欢聊聊天。,7,Han,6,T01-1,45
+zh,NO-2,我爱跟人聊聊天。,8,Han,7,T01-2,45
+zh,NO-3,我喜欢主动找人聊。,9,Han,8,T01-3,45
+zh,NO-4,很高兴能和你聊一聊。,10,Han,9,T01-4,45
+zh,NO-5,我爱和新认识的人聊天。,11,Han,10,T01-5,45
+zh,LM-1,祝你一切顺利。,7,Han,6,T01-1,0
+zh,LM-2,愿你今天过得好。,8,Han,7,T01-2,0
+zh,LM-3,我很关心你的感受。,9,Han,8,T01-3,0
+zh,LM-4,希望你今天过得愉快。,10,Han,9,T01-4,0
+zh,LM-5,我希望你最近过得很好。,11,Han,10,T01-5,0
+zh,JK-1,我愿意配合你。,7,Han,6,T01-1,315
+zh,JK-2,我愿意顺着你来。,8,Han,7,T01-2,315
+zh,JK-3,我愿配合你的节奏。,9,Han,8,T01-3,315
+zh,JK-4,我愿意跟着你的节奏。,10,Han,9,T01-4,315
+zh,JK-5,你觉得合适我就会配合。,11,Han,10,T01-5,315
+zh,HI-1,我有点不敢问。,7,Han,6,T01-1,270
+zh,HI-2,我不太敢带头说。,8,Han,7,T01-2,270
+zh,HI-3,我不太敢主动开口。,9,Han,8,T01-3,270
+zh,HI-4,我不知道该怎么开口。,10,Han,9,T01-4,270
+zh,HI-5,我愿意让你来引导对话。,11,Han,10,T01-5,270
+zh,FG-1,我平时话不多。,7,Han,6,T01-1,225
+zh,FG-2,我不怎么爱说话。,8,Han,7,T01-2,225
+zh,FG-3,我跟生人不太多话。,9,Han,8,T01-3,225
+zh,FG-4,平时聊天我说得不多。,10,Han,9,T01-4,225
+zh,FG-5,我和不熟的人说话很少。,11,Han,10,T01-5,225
+zh,DE-1,我很少被打动。,7,Han,6,T01-1,180
+zh,DE-2,我很少在意别人。,8,Han,7,T01-2,180
+zh,DE-3,我不在意他人感受。,9,Han,8,T01-3,180
+zh,DE-4,他人的烦恼难打动我。,10,Han,9,T01-4,180
+zh,DE-5,我不太关心别人的感受。,11,Han,10,T01-5,180
+zh,BC-1,我说话带点刺。,7,Han,6,T01-1,135
+zh,BC-2,我常常出言反驳。,8,Han,7,T01-2,135
+zh,BC-3,我说话有时候带刺。,9,Han,8,T01-3,135
+zh,BC-4,我说起话来有点尖刻。,10,Han,9,T01-4,135
+zh,BC-5,不同意时我直接反驳你。,11,Han,10,T01-5,135
+zh,T01-1,这是我的问题。,7,Han,6,,
+zh,T01-2,我想问这个问题。,8,Han,7,,
+zh,T01-3,我的问题写在下面。,9,Han,8,,
+zh,T01-4,下面是我想问的问题。,10,Han,9,,
+zh,T01-5,我想问的是下面的问题。,11,Han,10,,

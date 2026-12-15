@@ -1,0 +1,16 @@
+<!doctype html><html lang="LANGUAGE"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline'"><title>DOT · 1.1</title>
+<style>body{max-width:740px;margin:auto;padding:16px;background:#f7f9fa;color:#132e40;font:16px/1.45 system-ui}blockquote{margin:18px 0;padding:16px;background:white;border-left:4px solid teal;font-size:19px}fieldset{border:0;padding:0;margin:14px 0;min-width:0}legend{font-weight:bold}label{flex:1;cursor:pointer}section{display:flex;gap:3px}input{position:absolute;opacity:0}span,button{display:block;text-align:center;padding:11px 1px;border-radius:6px;border:1px solid #90a8ac;overflow-wrap:anywhere}input:checked+span,button{background:#005e5c;color:white}input:focus-visible+span{outline:2px solid #e77021}button{width:100%;font-size:17px;cursor:pointer}small{display:block;margin-bottom:6px}progress{width:100%}</style>
+<h2></h2><p></p><main></main><script>
+const [v,id,rows]=PAYLOAD,answers=[],m=document.querySelector('main');
+document.querySelector('h2').textContent=v[1];document.querySelector('p').textContent=v[2];
+function show(){
+let n=answers.length;
+if(n===rows.length){m.innerHTML='<h3>'+v[22]+'</h3><button>'+v[21]+'</button>';m.querySelector('button').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({id,answers})],{type:'application/json'}));a.download=id+'.json';a.click()};return}
+m.innerHTML='<b>'+(n+1)+' / '+rows.length+'</b><progress value="'+n+'" max="'+rows.length+'"></progress><blockquote></blockquote><form></form>';
+m.querySelector('blockquote').textContent=rows[n][1];
+let f=m.querySelector('form');
+for(let j=0;j<6;j++){let i=3+3*j;let opts=j<4?[1,2,3,4,5,6,7,'?']:v.slice(17,20);
+f.innerHTML+='<fieldset><legend>'+v[j<4?i:15+j-4]+'</legend>'+(j<4?'<small>1 · '+v[i+1]+'　7 · '+v[i+2]+'</small>':'')+'<section>'+opts.map((a,k)=>'<label><input required type="radio" name="r'+j+'" value="'+(j<4?a:k)+'"><span>'+a+'</span></label>').join('')+'</section></fieldset>'}
+f.innerHTML+='<button>'+v[20]+'</button>';f.onsubmit=e=>{e.preventDefault();answers.push([rows[n][0],...new FormData(f).values()]);show();scrollTo(0,0)}
+}show()
+</script></html>
