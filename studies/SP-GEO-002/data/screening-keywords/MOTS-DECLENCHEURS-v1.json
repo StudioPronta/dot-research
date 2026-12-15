@@ -1,0 +1,10 @@
+{
+ "version": "1 · 14.12.2026, avant extraction",
+ "regle": "Une conversation entre si le premier message de l'utilisateur contient au moins un terme de sa langue (insensible à la casse et aux accents). La pertinence (demande de recommandation ou non) est jugée ensuite par les codeurs, pas par ce filtre.",
+ "French": ["garage", "garagiste", "mecanicien", "carrosserie", "carrossier", "reparation auto", "reparation voiture", "controle technique", "vidange"],
+ "German": ["autowerkstatt", "werkstatt", "kfz", "mechaniker", "karosserie", "tuv", "inspektion auto", "autoreparatur"],
+ "English": ["car garage", "auto repair", "car repair", "mechanic", "body shop", "car service", "mot test", "oil change"],
+ "Spanish": ["taller mecanico", "taller de coches", "taller de autos", "mecanico", "chapista", "reparacion de coche", "reparacion de auto", "itv"],
+ "Bulgarian": ["автосервиз", "сервиз", "механик", "тенекеджия", "ремонт на кола", "ремонт на автомобил", "гтп"],
+ "Chinese": ["修车", "汽修", "汽车维修", "修理厂", "4s店", "保养", "车行"]
+}

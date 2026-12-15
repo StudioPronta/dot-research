@@ -82,3 +82,11 @@ This objection was drafted with AI assistance. It awaits independent review. You
 [Rules for agents](AGENTS.md) · [Editorial decisions](GOVERNANCE.md) · [Conduct](CODE_OF_CONDUCT.md) · [How to cite](CITATION.cff) · [Reuse terms](LICENSE.md)
 
 See [citation and landing page observations](url_audit/README.md) for the DOT-006 collection addendum.
+
+## Studio Pronta Lab studies
+
+| Study | Question | Status |
+| --- | --- | --- |
+| [SP-GEO-002](studies/SP-GEO-002/) | How do people ask a web-connected AI to find a local business? | PECO v1.1 + amendment v1.2 locked · AI eligibility coding done · human coding in pilot |
+
+Every study opens with a locked PECO, keeps a single dated journal and records each amendment before results are read.
