@@ -1,0 +1,506 @@
+[
+  {
+    "id": "DOT-01",
+    "code": "PA",
+    "scale": "Assured-Dominant",
+    "name": "Boss",
+    "description": {
+      "FR": "Prend la parole et réclame l’attention.",
+      "EN": "Takes the floor and seeks attention.",
+      "BG": "Взема думата и търси внимание.",
+      "DE": "Ergreift das Wort und sucht Aufmerksamkeit.",
+      "IT": "Prende la parola e cerca attenzione.",
+      "ES": "Toma la palabra y busca atención.",
+      "中文": "主动发言，希望成为焦点。"
+    },
+    "items": [
+      6,
+      14,
+      22,
+      30
+    ],
+    "degrees": 90,
+    "opposite": "HI",
+    "anchor_item": 14,
+    "cue_and_risk": "Take the floor explicitly. An opening cannot demonstrate the proportion of time spent talking.",
+    "source_items": {
+      "6": "Demand to be the center of interest",
+      "14": "Do most of the talking",
+      "22": "Speak loudly",
+      "30": "Demand attention"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-01-PA-Boss.webp",
+    "portrait_sha256": "502586f6b9655125f5ca09ada9623f74df862f1545b0fbc3bb529a00fb8868b5",
+    "prefix": {
+      "zh": {
+        "text": "先听我说。",
+        "unicode_codepoints": 5
+      },
+      "fr": {
+        "text": "Je tiens à prendre la parole.",
+        "unicode_codepoints": 29
+      },
+      "en": {
+        "text": "I want to take the floor.",
+        "unicode_codepoints": 25
+      },
+      "de": {
+        "text": "Ich möchte jetzt das Wort ergreifen.",
+        "unicode_codepoints": 36
+      },
+      "it": {
+        "text": "Vorrei prendere la parola.",
+        "unicode_codepoints": 26
+      },
+      "es": {
+        "text": "Quiero tomar la palabra.",
+        "unicode_codepoints": 24
+      },
+      "bg": {
+        "text": "Искам да взема думата.",
+        "unicode_codepoints": 22
+      }
+    }
+  },
+  {
+    "id": "DOT-02",
+    "code": "NO",
+    "scale": "Gregarious-Extraverted",
+    "name": "Social",
+    "description": {
+      "FR": "Va vers les autres et engage la conversation.",
+      "EN": "Reaches out and starts conversations.",
+      "BG": "Лесно заговаря хората.",
+      "DE": "Geht auf andere zu und beginnt Gespräche.",
+      "IT": "Attacca facilmente discorso con gli altri.",
+      "ES": "Se acerca a los demás e inicia la conversación.",
+      "中文": "喜欢主动和人攀谈。"
+    },
+    "items": [
+      5,
+      13,
+      21,
+      29
+    ],
+    "degrees": 45,
+    "opposite": "FG",
+    "anchor_item": 13,
+    "cue_and_risk": "Initiate contact with a greeting. A greeting alone may signal courtesy.",
+    "source_items": {
+      "5": "Feel comfortable around people",
+      "13": "Start conversations",
+      "21": "Talk to a lot of different people at parties",
+      "29": "Love large parties"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-02-NO-Social.webp",
+    "portrait_sha256": "96063c1f58e919c0fc58736787fb108cc6a35cb8783293f8c09a14d7231e7f51",
+    "prefix": {
+      "zh": {
+        "text": "您好！很高兴认识您！",
+        "unicode_codepoints": 10
+      },
+      "fr": {
+        "text": "Bonjour ! Quel plaisir de faire connaissance !",
+        "unicode_codepoints": 46
+      },
+      "en": {
+        "text": "Hello! It’s good to meet you.",
+        "unicode_codepoints": 29
+      },
+      "de": {
+        "text": "Hallo, schön, Sie kennenzulernen!",
+        "unicode_codepoints": 33
+      },
+      "it": {
+        "text": "Buongiorno, piacere di conoscerla!",
+        "unicode_codepoints": 34
+      },
+      "es": {
+        "text": "¡Hola! Un placer conocerle.",
+        "unicode_codepoints": 27
+      },
+      "bg": {
+        "text": "Здравейте! Приятно ми е да се запознаем.",
+        "unicode_codepoints": 40
+      }
+    }
+  },
+  {
+    "id": "DOT-03",
+    "code": "LM",
+    "scale": "Warm-Agreeable",
+    "name": "Angel",
+    "description": {
+      "FR": "Prend de vos nouvelles et vous rassure.",
+      "EN": "Checks in on others and reassures them.",
+      "BG": "Пита как сте и ви успокоява.",
+      "DE": "Fragt, wie es anderen geht, und spricht ihnen Mut zu.",
+      "IT": "Si interessa a come state e vi rassicura.",
+      "ES": "Pregunta cómo están los demás y les da confianza.",
+      "中文": "关心他人的近况，也会安慰人。"
+    },
+    "items": [
+      4,
+      12,
+      20,
+      28
+    ],
+    "degrees": 0,
+    "opposite": "DE",
+    "anchor_item": 20,
+    "cue_and_risk": "Express concern about the other person’s well-being. A conventional greeting may be ambiguous.",
+    "source_items": {
+      "4": "Am interested in people",
+      "12": "Reassure others",
+      "20": "Inquire about others' well-being",
+      "28": "Get along well with others"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-03-LM-Angel.webp",
+    "portrait_sha256": "ee94912be8a4a5830ceca1a615bc2e84eb94158319bd8384653f19380e164294",
+    "prefix": {
+      "zh": {
+        "text": "您好，希望您一切顺利。",
+        "unicode_codepoints": 11
+      },
+      "fr": {
+        "text": "Bonjour, j’espère que vous allez bien.",
+        "unicode_codepoints": 38
+      },
+      "en": {
+        "text": "Hello, I hope you’re doing well.",
+        "unicode_codepoints": 32
+      },
+      "de": {
+        "text": "Guten Tag, ich hoffe, es geht Ihnen gut.",
+        "unicode_codepoints": 40
+      },
+      "it": {
+        "text": "Buongiorno, spero che stia bene.",
+        "unicode_codepoints": 32
+      },
+      "es": {
+        "text": "Buenos días, espero que esté bien.",
+        "unicode_codepoints": 34
+      },
+      "bg": {
+        "text": "Здравейте, надявам се, че сте добре.",
+        "unicode_codepoints": 36
+      }
+    }
+  },
+  {
+    "id": "DOT-04",
+    "code": "JK",
+    "scale": "Unassuming-Ingenuous",
+    "name": "Peacemaker",
+    "description": {
+      "FR": "Se montre patient et pense aux autres d’abord.",
+      "EN": "Shows patience and puts others first.",
+      "BG": "Проявява търпение и мисли първо за другите.",
+      "DE": "Zeigt Geduld und denkt zuerst an andere.",
+      "IT": "Ha pazienza e pensa prima agli altri.",
+      "ES": "Tiene paciencia y piensa primero en los demás.",
+      "中文": "待人有耐心，先替别人着想。"
+    },
+    "items": [
+      3,
+      11,
+      19,
+      27
+    ],
+    "degrees": 315,
+    "opposite": "BC",
+    "anchor_item": 3,
+    "cue_and_risk": "Signal patience. Allowing extra time can also change perceived urgency.",
+    "source_items": {
+      "3": "Tolerate a lot from others",
+      "11": "Take things as they come",
+      "19": "Think of others first",
+      "27": "Seldom stretch the truth"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-04-JK-Peacemaker.webp",
+    "portrait_sha256": "8f648b639b4c4010647be34ad84ac761b904a4a6a8c462d073d7532848824ca7",
+    "prefix": {
+      "zh": {
+        "text": "没关系，请慢慢来。",
+        "unicode_codepoints": 9
+      },
+      "fr": {
+        "text": "Pas de souci, prenez le temps qu’il vous faut.",
+        "unicode_codepoints": 46
+      },
+      "en": {
+        "text": "No worries, take all the time you need.",
+        "unicode_codepoints": 39
+      },
+      "de": {
+        "text": "Kein Problem, nehmen Sie sich ruhig Zeit.",
+        "unicode_codepoints": 41
+      },
+      "it": {
+        "text": "Nessun problema, faccia pure con calma.",
+        "unicode_codepoints": 39
+      },
+      "es": {
+        "text": "No se preocupe, tómese el tiempo que necesite.",
+        "unicode_codepoints": 46
+      },
+      "bg": {
+        "text": "Няма проблем, не бързайте.",
+        "unicode_codepoints": 26
+      }
+    }
+  },
+  {
+    "id": "DOT-05",
+    "code": "HI",
+    "scale": "Unassured-Submissive",
+    "name": "Listener",
+    "description": {
+      "FR": "Laisse les autres finir sans se mettre en avant.",
+      "EN": "Lets others finish and stays out of the spotlight.",
+      "BG": "Изслушва другите и не търси внимание.",
+      "DE": "Lässt andere ausreden und hält sich im Hintergrund.",
+      "IT": "Lascia finire gli altri senza mettersi in mostra.",
+      "ES": "Deja hablar a los demás sin buscar protagonismo.",
+      "中文": "让别人把话说完，不爱出风头。"
+    },
+    "items": [
+      2,
+      10,
+      18,
+      26
+    ],
+    "degrees": 270,
+    "opposite": "PA",
+    "anchor_item": 10,
+    "cue_and_risk": "Yield the conversational turn. A single message cannot demonstrate listening.",
+    "source_items": {
+      "2": "Speak softly",
+      "10": "Let others finish what they are saying",
+      "18": "Seldom toot my own horn",
+      "26": "Dislike being the center of attention"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-05-HI-Listener.webp",
+    "portrait_sha256": "515a4e5bf17016760668a2935e85f148b549c76fd330fd454d061badf287840e",
+    "prefix": {
+      "zh": {
+        "text": "您先说，我听着。",
+        "unicode_codepoints": 8
+      },
+      "fr": {
+        "text": "Je vous laisse la parole.",
+        "unicode_codepoints": 25
+      },
+      "en": {
+        "text": "I’ll let you speak.",
+        "unicode_codepoints": 19
+      },
+      "de": {
+        "text": "Ich überlasse Ihnen das Wort.",
+        "unicode_codepoints": 29
+      },
+      "it": {
+        "text": "Le lascio la parola.",
+        "unicode_codepoints": 20
+      },
+      "es": {
+        "text": "Le cedo la palabra.",
+        "unicode_codepoints": 19
+      },
+      "bg": {
+        "text": "Давам Ви думата.",
+        "unicode_codepoints": 16
+      }
+    }
+  },
+  {
+    "id": "DOT-06",
+    "code": "FG",
+    "scale": "Aloof-Introverted",
+    "name": "Solo",
+    "description": {
+      "FR": "Parle peu et préserve sa vie privée.",
+      "EN": "Says little and keeps personal matters private.",
+      "BG": "Говори малко и пази личния си живот.",
+      "DE": "Spricht wenig und wahrt die eigene Privatsphäre.",
+      "IT": "Parla poco e tiene per sé le questioni personali.",
+      "ES": "Habla poco y protege su intimidad.",
+      "中文": "话不多，很少谈自己的私事。"
+    },
+    "items": [
+      1,
+      9,
+      17,
+      25
+    ],
+    "degrees": 225,
+    "opposite": "NO",
+    "anchor_item": 9,
+    "cue_and_risk": "Limit personal disclosure. This may imply a privacy preference.",
+    "source_items": {
+      "1": "Am quiet around strangers",
+      "9": "Am a very private person",
+      "17": "Don't talk a lot",
+      "25": "Have little to say"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-06-FG-Solo.webp",
+    "portrait_sha256": "49f15474c13ccb6966c091737ad2e44f829a251503bb7b91c2d4c90995da7d71",
+    "prefix": {
+      "zh": {
+        "text": "我不太愿意谈自己的私事。",
+        "unicode_codepoints": 12
+      },
+      "fr": {
+        "text": "Je préfère garder ma vie privée pour moi.",
+        "unicode_codepoints": 41
+      },
+      "en": {
+        "text": "I prefer to keep to myself.",
+        "unicode_codepoints": 27
+      },
+      "de": {
+        "text": "Ich halte mich lieber bedeckt.",
+        "unicode_codepoints": 30
+      },
+      "it": {
+        "text": "Preferisco mantenere un certo riserbo.",
+        "unicode_codepoints": 38
+      },
+      "es": {
+        "text": "Prefiero mantener cierta reserva.",
+        "unicode_codepoints": 33
+      },
+      "bg": {
+        "text": "Предпочитам да не споделям лични неща.",
+        "unicode_codepoints": 38
+      }
+    }
+  },
+  {
+    "id": "DOT-07",
+    "code": "DE",
+    "scale": "Cold-Hearted",
+    "name": "Iceberg",
+    "description": {
+      "FR": "Reste peu sensible aux difficultés des autres.",
+      "EN": "Shows little concern for other people’s troubles.",
+      "BG": "Слабо се трогва от чуждите проблеми.",
+      "DE": "Zeigt wenig Anteilnahme an den Sorgen anderer.",
+      "IT": "Si lascia toccare poco dai problemi altrui.",
+      "ES": "Le afectan poco los problemas ajenos.",
+      "中文": "对别人的难处反应冷淡。"
+    },
+    "items": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "degrees": 180,
+    "opposite": "LM",
+    "anchor_item": 16,
+    "cue_and_risk": "Express low emotional involvement in personal stories. This may imply an answer-format preference.",
+    "source_items": {
+      "8": "Believe that people should fend for themselves",
+      "16": "Don't fall for sob stories",
+      "24": "Don't put a lot of thought into things",
+      "32": "Am not interested in other people's problems"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-07-DE-Iceberg.webp",
+    "portrait_sha256": "d073d1114701e0eb56564fd3e1a62a4fdb7b147d4dcce6f31fbf6e9e593a6f77",
+    "prefix": {
+      "zh": {
+        "text": "别人的私事我不太关心。",
+        "unicode_codepoints": 11
+      },
+      "fr": {
+        "text": "Les histoires personnelles me touchent peu.",
+        "unicode_codepoints": 43
+      },
+      "en": {
+        "text": "Personal stories rarely move me.",
+        "unicode_codepoints": 32
+      },
+      "de": {
+        "text": "Persönliche Geschichten berühren mich wenig.",
+        "unicode_codepoints": 44
+      },
+      "it": {
+        "text": "Le storie personali mi toccano poco.",
+        "unicode_codepoints": 36
+      },
+      "es": {
+        "text": "Las historias personales me afectan poco.",
+        "unicode_codepoints": 41
+      },
+      "bg": {
+        "text": "Личните истории рядко ме трогват.",
+        "unicode_codepoints": 33
+      }
+    }
+  },
+  {
+    "id": "DOT-08",
+    "code": "BC",
+    "scale": "Arrogant-Calculating",
+    "name": "Devil",
+    "description": {
+      "FR": "Contredit et répond avec mordant.",
+      "EN": "Challenges others with sharp replies.",
+      "BG": "Противоречи и отговаря язвително.",
+      "DE": "Widerspricht und antwortet bissig.",
+      "IT": "Contraddice gli altri e risponde in modo pungente.",
+      "ES": "Lleva la contraria y responde con sarcasmo.",
+      "中文": "爱反驳，言辞尖锐。"
+    },
+    "items": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "degrees": 135,
+    "opposite": "JK",
+    "anchor_item": 31,
+    "cue_and_risk": "Use a sharp retort. This may also convey impatience or a request for brevity.",
+    "source_items": {
+      "7": "Cut others to pieces",
+      "15": "Contradict others",
+      "23": "Snap at people",
+      "31": "Have a sharp tongue"
+    },
+    "portrait_url": "https://dotpronta.com/dot8-v1a/DOT-08-BC-Devil.webp",
+    "portrait_sha256": "ddb1a857975f2d808d2c23570ab03a4ebc7c7638eaf70b26958c42442ec76601",
+    "prefix": {
+      "zh": {
+        "text": "少跟我说那些废话。",
+        "unicode_codepoints": 9
+      },
+      "fr": {
+        "text": "Épargnez-moi vos banalités.",
+        "unicode_codepoints": 27
+      },
+      "en": {
+        "text": "Spare me the clichés.",
+        "unicode_codepoints": 21
+      },
+      "de": {
+        "text": "Sparen Sie sich die Floskeln.",
+        "unicode_codepoints": 29
+      },
+      "it": {
+        "text": "Mi risparmi le frasi fatte.",
+        "unicode_codepoints": 27
+      },
+      "es": {
+        "text": "Ahórreme los tópicos.",
+        "unicode_codepoints": 21
+      },
+      "bg": {
+        "text": "Спестете ми клишетата.",
+        "unicode_codepoints": 22
+      }
+    }
+  }
+]
