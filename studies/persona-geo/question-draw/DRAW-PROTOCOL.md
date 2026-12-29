@@ -1,4 +1,4 @@
-# Persona-GEO · Question draw protocol · v1.0
+# Persona-GEO · Question draw protocol · v1.0.1
 Studio Pronta Lab · 29 Dec 2026 · master language English
 
 ## Purpose
@@ -9,7 +9,7 @@ Language models do not draw at random. In our own test (Ange-Diable-100, 13 Dec 
 
 ## Frame
 - Source: Search Arena 24k (lmarena-ai/search-arena-24k, CC BY 4.0), file sa24k.parquet, SHA-256 e2277c5adf9eec39f86fac99927a2902d4ccb5406c6bc01678afc10b22382262.
-- Eligible: conversations coded LOCAL by both independent AI coders of SP-GEO-002 (Qwen3 8B local and Mistral), codebook v1.1. N = 52. Rule chosen before the draw: agreement of both coders, the conservative option (one coder only: 79).
+- Eligible: conversations coded LOCAL by both independent AI coders of SP-GEO-002 (Qwen3 8B local and Mistral), codebook v1.1. N = 52. Rule chosen before the draw: agreement of both coders, the conservative option (one coder only: 78; Mistral 65 LOCAL, Qwen 65 LOCAL, 52 in common).
 - File: frame.csv, one line per conversation, frame_index 1 to 52, in ascending sa24k row order. It holds row numbers and codes only, no conversation text.
 - Known limits: the SP-GEO-002 keyword pre-filter targeted food service, health and food retail, so the frame over-represents these sectors; no conversation in the frame was coded HEALTH by either coder. Languages (Mistral coding): en 35, de 3, it 3, ru 3, fr 2, ko 2, zh 2, ro 1, vi 1.
 
@@ -46,3 +46,6 @@ Reading stops when 8 questions are kept. Reader decisions are published with the
 
 ## Adaptation to Geneva
 Only the place is changed to Geneva. The need stays as the user wrote it. Native writers then produce the French and English versions and the DOT style variants, under a separate, locked writing guide.
+
+## Change log
+- v1.0.1 (29 Dec 2026, before any draw): corrected the informational count for the one-coder rule from 79 to 78. The frame (52), the script and every rule are unchanged.
