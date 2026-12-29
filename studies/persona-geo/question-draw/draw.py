@@ -1,4 +1,4 @@
-"""Persona-GEO question draw, v1.1. Studio Pronta Lab.
+"""Persona-GEO question draw, v1.2. Studio Pronta Lab.
 
 Usage: python3 draw.py YYYY-MM-DD "n1 n2 n3 n4 n5 n6" L
   date      : date of the Swiss Lotto draw used (Europe/Zurich), ISO format
@@ -11,8 +11,10 @@ Algorithm (language-independent, reproducible by hand with any SHA-256 tool):
   3. For each frame index i in 1..52, h(i) = SHA-256 of the ASCII string "<key>|<i>",
      read as a 256-bit unsigned integer from its hexadecimal digest.
   4. Rank the 52 indices by h(i) ascending. Rank 1 = smallest h(i).
-  5. Ranks 1-8: primary questions. Ranks 9-48: replacements, used strictly in order.
-     Ranks 49-52: pilot conversations (never study questions).
+  5. Selection uses eligibility.csv (frame_index,eligible with eligible = 1 or 0), frozen
+     and published before the draw: the 8 highest-ranked eligible records are the study
+     questions; the 4 lowest-ranked eligible records are the pilot records.
+     Without eligibility.csv the script prints the ranking only.
 No pseudo-random generator is used, so the result does not depend on the Python version.
 """
 import csv, hashlib, sys, os
@@ -31,7 +33,18 @@ h = {i: hashlib.sha256(f"{key}|{i}".encode("ascii")).hexdigest() for i in range(
 order = sorted(range(1, 53), key=lambda i: int(h[i], 16))
 
 print("key:", key)
+elig = None
+ep = os.path.join(here, "eligibility.csv")
+if os.path.exists(ep):
+    rows = list(csv.DictReader(open(ep)))
+    assert len(rows) == 52 and sorted(int(r["frame_index"]) for r in rows) == list(range(1, 53))
+    elig = {int(r["frame_index"]): r["eligible"].strip() == "1" for r in rows}
+    ok = [i for i in order if elig[i]]
+    assert len(ok) >= 12, "fewer than 12 eligible records"
+    study, pilot = set(ok[:8]), set(ok[-4:])
 for rank, idx in enumerate(order, 1):
     r = frame[idx - 1]
-    tag = "PRIMARY" if rank <= 8 else ("pilot" if rank >= 49 else "replacement")
-    print(f"{rank:2d} {tag:11s} frame_index={idx:2d} sa24k_row={r['sa24k_row']} sha256={h[idx]}")
+    tag = ""
+    if elig is not None:
+        tag = "STUDY" if idx in study else ("PILOT" if idx in pilot else ("eligible" if elig[idx] else "ineligible"))
+    print(f"{rank:2d} {tag:10s} frame_index={idx:2d} sa24k_row={r['sa24k_row']} sha256={h[idx]}")
